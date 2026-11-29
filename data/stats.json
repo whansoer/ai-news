@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T22:27:54Z",
-  "total": 201,
+  "updated": "2026-11-29T06:09:34Z",
+  "total": 202,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -11,12 +11,12 @@
       "count": 60
     },
     {
-      "name": "Hugging Face",
+      "name": "MarkTechPost",
       "count": 17
     },
     {
-      "name": "MarkTechPost",
-      "count": 16
+      "name": "Hugging Face",
+      "count": 17
     },
     {
       "name": "OpenAI",
@@ -85,6 +85,10 @@
       "count": 2
     },
     {
+      "name": "Llama",
+      "count": 2
+    },
+    {
       "name": "RAG",
       "count": 2
     },
@@ -101,10 +105,6 @@
       "count": 1
     },
     {
-      "name": "Llama",
-      "count": 1
-    },
-    {
       "name": "Anthropic",
       "count": 1
     }
@@ -112,7 +112,7 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 146
+      "count": 147
     },
     {
       "name": "模型发布",
@@ -124,10 +124,6 @@
     }
   ],
   "dailyTrend": [
-    {
-      "date": "11-22",
-      "count": 5
-    },
     {
       "date": "11-23",
       "count": 40
@@ -150,6 +146,10 @@
     },
     {
       "date": "11-28",
+      "count": 1
+    },
+    {
+      "date": "11-29",
       "count": 8
     }
   ],
@@ -197,6 +197,12 @@
       "source": "GitHub Trending"
     },
     {
+      "id": "db60e2579531",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
       "id": "61dbcd8dc9d1",
       "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
       "score": 5,
@@ -205,12 +211,6 @@
     {
       "id": "044457c3ba79",
       "title": "The Bundesrat corpus: A dataset of political discourse in the German Federal Council",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
-    },
-    {
-      "id": "3de171286ac5",
-      "title": "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory",
       "score": 5,
       "source": "ArXiv (cs.CL)"
     }
