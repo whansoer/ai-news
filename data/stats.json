@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-30T06:50:44Z",
-  "total": 168,
+  "updated": "2026-11-30T21:03:50Z",
+  "total": 200,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 45
+      "count": 60
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 45
+      "count": 60
     },
     {
       "name": "Hugging Face",
-      "count": 17
+      "count": 19
     },
     {
       "name": "OpenAI",
@@ -38,11 +38,11 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 30
+      "count": 37
     },
     {
       "name": "LLM",
-      "count": 13
+      "count": 18
     },
     {
       "name": "Benchmark",
@@ -50,14 +50,18 @@
     },
     {
       "name": "Gemini",
-      "count": 9
+      "count": 7
+    },
+    {
+      "name": "Prompt",
+      "count": 5
     },
     {
       "name": "Transformer",
       "count": 5
     },
     {
-      "name": "Prompt",
+      "name": "API",
       "count": 4
     },
     {
@@ -65,15 +69,11 @@
       "count": 4
     },
     {
-      "name": "Google",
-      "count": 4
-    },
-    {
-      "name": "API",
+      "name": "Meta",
       "count": 3
     },
     {
-      "name": "OpenAI",
+      "name": "Google",
       "count": 3
     },
     {
@@ -85,6 +85,10 @@
       "count": 2
     },
     {
+      "name": "GPU",
+      "count": 2
+    },
+    {
       "name": "Llama",
       "count": 2
     },
@@ -93,8 +97,12 @@
       "count": 2
     },
     {
-      "name": "Meta",
+      "name": "OpenAI",
       "count": 2
+    },
+    {
+      "name": "Qwen",
+      "count": 1
     },
     {
       "name": "Embedding",
@@ -103,16 +111,12 @@
     {
       "name": "Anthropic",
       "count": 1
-    },
-    {
-      "name": "GPU",
-      "count": 1
     }
   ],
   "categories": [
     {
       "name": "学术研究",
-      "count": 113
+      "count": 143
     },
     {
       "name": "模型发布",
@@ -120,7 +124,7 @@
     },
     {
       "name": "开源项目",
-      "count": 24
+      "count": 26
     }
   ],
   "dailyTrend": [
@@ -150,7 +154,7 @@
     },
     {
       "date": "11-30",
-      "count": 7
+      "count": 46
     }
   ],
   "top10": [
@@ -197,22 +201,22 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "db60e2579531",
-      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "id": "7304733235c1",
+      "title": "How agents are reshaping software engineering",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "Google AI"
     },
     {
-      "id": "61dbcd8dc9d1",
-      "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "id": "7365b8926bbb",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "Hugging Face"
     },
     {
-      "id": "044457c3ba79",
-      "title": "The Bundesrat corpus: A dataset of political discourse in the German Federal Council",
+      "id": "25f144e0fb24",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "Hugging Face"
     }
   ]
 }
