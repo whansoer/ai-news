@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-30T21:03:50Z",
-  "total": 200,
+  "updated": "2026-12-01T06:37:55Z",
+  "total": 196,
   "sources": [
-    {
-      "name": "ArXiv (cs.CL)",
-      "count": 60
-    },
     {
       "name": "ArXiv (cs.AI)",
       "count": 60
     },
     {
+      "name": "ArXiv (cs.CL)",
+      "count": 60
+    },
+    {
       "name": "Hugging Face",
-      "count": 19
+      "count": 18
     },
     {
       "name": "OpenAI",
@@ -24,7 +24,7 @@
     },
     {
       "name": "MarkTechPost",
-      "count": 13
+      "count": 10
     },
     {
       "name": "Synced",
@@ -57,19 +57,19 @@
       "count": 5
     },
     {
-      "name": "Transformer",
-      "count": 5
-    },
-    {
-      "name": "API",
-      "count": 4
-    },
-    {
       "name": "GPT",
       "count": 4
     },
     {
-      "name": "Meta",
+      "name": "Claude",
+      "count": 3
+    },
+    {
+      "name": "API",
+      "count": 3
+    },
+    {
+      "name": "Transformer",
       "count": 3
     },
     {
@@ -81,11 +81,7 @@
       "count": 3
     },
     {
-      "name": "Claude",
-      "count": 2
-    },
-    {
-      "name": "GPU",
+      "name": "Meta",
       "count": 2
     },
     {
@@ -99,6 +95,10 @@
     {
       "name": "OpenAI",
       "count": 2
+    },
+    {
+      "name": "GPU",
+      "count": 1
     },
     {
       "name": "Qwen",
@@ -116,7 +116,7 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 143
+      "count": 140
     },
     {
       "name": "模型发布",
@@ -124,14 +124,10 @@
     },
     {
       "name": "开源项目",
-      "count": 26
+      "count": 25
     }
   ],
   "dailyTrend": [
-    {
-      "date": "11-24",
-      "count": 41
-    },
     {
       "date": "11-25",
       "count": 34
@@ -154,7 +150,11 @@
     },
     {
       "date": "11-30",
-      "count": 46
+      "count": 25
+    },
+    {
+      "date": "12-01",
+      "count": 23
     }
   ],
   "top10": [
@@ -201,22 +201,22 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "7304733235c1",
-      "title": "How agents are reshaping software engineering",
+      "id": "b2e24d772b7a",
+      "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
       "score": 5,
-      "source": "Google AI"
+      "source": "MarkTechPost"
     },
     {
-      "id": "7365b8926bbb",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "id": "5b8d383c6af1",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "score": 5,
-      "source": "Hugging Face"
+      "source": "ArXiv (cs.AI)"
     },
     {
-      "id": "25f144e0fb24",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "id": "8f2caa8b3ba1",
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
       "score": 5,
-      "source": "Hugging Face"
+      "source": "ArXiv (cs.AI)"
     }
   ]
 }
