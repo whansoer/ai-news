@@ -1,7 +1,7 @@
 {
   "name": "briefing",
-  "updated": "2026-12-02T05:37:22Z",
-  "count": 618,
+  "updated": "2026-12-02T13:44:48Z",
+  "count": 619,
   "entries": {
     "bf73caeaeacf250e": {
       "v": {
@@ -39550,6 +39550,70 @@
         }
       },
       "_ts": 1796189842
+    },
+    "3e76acad25bc61dd": {
+      "v": {
+        "headline": "今日AI速览：学术研究最活跃",
+        "narrative": "今日共收录200篇AI新闻，分类分布：学术研究144篇, 模型发布30篇, 开源项目26篇。热门标签：Agent（31篇）。其中4%的文章有多来源交叉验证。\n\n▸ obra /superpowers：An agentic skills framework & software development methodology that works.\n\n▸ HKUDS /CLI-Anything：\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/\n\n▸ jingyaogong /minimind：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.\n\n▸ firecrawl /firecrawl：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th\n\n▸ openvinotoolkit /openvino：OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "trends": [],
+        "hot_projects": [
+          {
+            "full_name": "mvanhorn/last30days-skill",
+            "url": "https://github.com/mvanhorn/last30days-skill",
+            "why_hot": "单日691星，Python项目",
+            "stars_today": 691,
+            "total_stars": 79322
+          },
+          {
+            "full_name": "google-labs-code/stitch-skills",
+            "url": "https://github.com/google-labs-code/stitch-skills",
+            "why_hot": "单日399星，TypeScript项目",
+            "stars_today": 399,
+            "total_stars": 15504
+          },
+          {
+            "full_name": "elementalsouls/Claude-BugHunter",
+            "url": "https://github.com/elementalsouls/Claude-BugHunter",
+            "why_hot": "单日1593星，Python项目",
+            "stars_today": 1593,
+            "total_stars": 32589
+          }
+        ],
+        "key_numbers": [
+          {
+            "label": "文章总数",
+            "value": "200"
+          },
+          {
+            "label": "多源验证率",
+            "value": "4%"
+          },
+          {
+            "label": "GitHub星增",
+            "value": "+6100"
+          }
+        ],
+        "must_read_ids": [
+          "c3257d531a3c",
+          "12e952795179",
+          "73c10ecbf681",
+          "49a1c7e387a4",
+          "713e9e5ca938"
+        ],
+        "text": "今日共收录200篇AI新闻，分类分布：学术研究144篇, 模型发布30篇, 开源项目26篇。热门标签：Agent（31篇）。其中4%的文章有多来源交叉验证。",
+        "top_items": [
+          "obra /superpowers",
+          "HKUDS /CLI-Anything",
+          "jingyaogong /minimind",
+          "firecrawl /firecrawl",
+          "openvinotoolkit /openvino"
+        ],
+        "meta": {
+          "total_articles": 200,
+          "multi_source_pct": 4
+        }
+      },
+      "_ts": 1796219088
     }
   }
 }

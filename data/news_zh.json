@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:37:22Z",
+  "updated": "2026-12-02T13:44:48Z",
   "total": 20,
   "items": [
     {
@@ -92,6 +92,58 @@
         "Agent"
       ],
       "oneliner": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - th",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "43e7d8669d20",
+      "title_zh": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
+      "summary_zh": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page images into structured DocLang in one pass. The 2B scores 95.8 across 20,502 pages; the 500M runs 18.5 pages/s on 1 H100.\nThe post Meet IBM...",
+      "tags_zh": [],
+      "oneliner": "IBM released Granite Docling V2, 2 Apache 2.0 vision-language models (2B and 500M) that convert page",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "c21bcd2b4d49",
+      "title_zh": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+      "summary_zh": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027.\nThe post Prior Labs Releases TabPFN-4: A...",
+      "tags_zh": [],
+      "oneliner": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context ",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "723457add080",
+      "title_zh": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+      "summary_zh": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits.\nThe post Google DeepMind Releases...",
+      "tags_zh": [
+        "Google"
+      ],
+      "oneliner": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "0a25d7ebca4e",
+      "title_zh": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "summary_zh": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-token context, built for agentic coding. It scores 74.2% on DeepSWE and runs on Bedrock or self-hosted vLLM and SGLang.\nThe post Amazon Releases...",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "Amazon released Ergo, a 1.1T-parameter open-weight MoE model with 55B active parameters and a 1M-tok",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -208,56 +260,6 @@
       "summary_zh": "arXiv:2611.38214v1 Announce Type: new \nAbstract: High-quality surveys are expensive, and language models are increasingly used as simulators to stretch fieldwork budgets. To determine where they save interviews, we measure any simulator in units...",
       "tags_zh": [],
       "oneliner": "arXiv:2611.38214v1 Announce Type: new \nAbstract: High-quality surveys are expensive, and language mo",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "c688707d79e1",
-      "title_zh": "TesseraKV: KV Paging via Co-retrieval",
-      "summary_zh": "arXiv:2611.38220v1 Announce Type: new \nAbstract: Agentic workloads increasingly operate over long contexts, causing KV caches to grow rapidly and making memory bandwidth a major bottleneck during generation. KV paging alleviates this cost by...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2611.38220v1 Announce Type: new \nAbstract: Agentic workloads increasingly operate over long co",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "c3679e418bf7",
-      "title_zh": "Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks",
-      "summary_zh": "arXiv:2611.38228v1 Announce Type: new \nAbstract: Projecting a direction from the residual stream can suppress refusal in instruction-tuned language models. We ask whether representation matching during fine-tuning delays suppression while keeping...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2611.38228v1 Announce Type: new \nAbstract: Projecting a direction from the residual stream can",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "d44f9fd6c8e2",
-      "title_zh": "Similar patients make language models predict death less often, not better",
-      "summary_zh": "arXiv:2611.38231v1 Announce Type: new \nAbstract: Large language models can estimate prognosis from clinical notes without task-specific training, and showing them the notes and outcomes of similar patients, a strategy known as dynamic few-shot...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2611.38231v1 Announce Type: new \nAbstract: Large language models can estimate prognosis from c",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "3b7c3c29c9d3",
-      "title_zh": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
-      "summary_zh": "arXiv:2611.38242v1 Announce Type: new \nAbstract: On-policy distillation (OPD) has emerged as an effective approach for transferring the capabilities of large language models to smaller students by providing dense token-level supervision on...",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "arXiv:2611.38242v1 Announce Type: new \nAbstract: On-policy distillation (OPD) has emerged as an effe",
       "key_facts": [],
       "notable_quote": {
         "text": "",
