@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-02T20:36:31Z",
-  "total": 203,
+  "updated": "2026-12-03T10:03:44Z",
+  "total": 234,
   "sources": [
     {
-      "name": "ArXiv (cs.AI)",
-      "count": 60
-    },
-    {
       "name": "ArXiv (cs.CL)",
-      "count": 60
+      "count": 75
     },
     {
-      "name": "Hugging Face",
-      "count": 19
+      "name": "ArXiv (cs.AI)",
+      "count": 75
     },
     {
       "name": "MarkTechPost",
-      "count": 17
+      "count": 19
+    },
+    {
+      "name": "Hugging Face",
+      "count": 18
     },
     {
       "name": "OpenAI",
@@ -38,27 +38,35 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 32
+      "count": 35
     },
     {
       "name": "LLM",
-      "count": 23
+      "count": 25
     },
     {
       "name": "Benchmark",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Gemini",
       "count": 7
     },
     {
+      "name": "GPT",
+      "count": 5
+    },
+    {
+      "name": "Prompt",
+      "count": 4
+    },
+    {
       "name": "Google",
       "count": 4
     },
     {
-      "name": "GPT",
-      "count": 4
+      "name": "OpenAI",
+      "count": 3
     },
     {
       "name": "API",
@@ -81,15 +89,7 @@
       "count": 2
     },
     {
-      "name": "Prompt",
-      "count": 2
-    },
-    {
       "name": "RAG",
-      "count": 2
-    },
-    {
-      "name": "OpenAI",
       "count": 2
     },
     {
@@ -116,7 +116,7 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 147
+      "count": 179
     },
     {
       "name": "模型发布",
@@ -124,14 +124,10 @@
     },
     {
       "name": "开源项目",
-      "count": 26
+      "count": 25
     }
   ],
   "dailyTrend": [
-    {
-      "date": "11-26",
-      "count": 4
-    },
     {
       "date": "11-27",
       "count": 33
@@ -154,7 +150,11 @@
     },
     {
       "date": "12-02",
-      "count": 65
+      "count": 64
+    },
+    {
+      "date": "12-03",
+      "count": 40
     }
   ],
   "top10": [
@@ -201,20 +201,20 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "900c53a18697",
-      "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+      "id": "e9d87931ec89",
+      "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
       "score": 5,
       "source": "MarkTechPost"
     },
     {
-      "id": "676fa2e45a4f",
-      "title": "The demand for frontier intelligence",
+      "id": "e4304ca123b8",
+      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
       "score": 5,
-      "source": "OpenAI"
+      "source": "MarkTechPost"
     },
     {
-      "id": "4e9c7b8fbd45",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "id": "0ac63e0ae002",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "score": 5,
       "source": "Hugging Face"
     }
