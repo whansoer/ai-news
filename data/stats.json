@@ -1,60 +1,68 @@
 {
-  "updated": "2026-12-04T00:12:13Z",
-  "total": 235,
+  "updated": "2026-12-04T16:47:57Z",
+  "total": 272,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "MarkTechPost",
-      "count": 20
+      "count": 22
     },
     {
       "name": "Hugging Face",
       "count": 18
     },
     {
-      "name": "Google AI",
-      "count": 15
-    },
-    {
       "name": "OpenAI",
       "count": 15
     },
     {
-      "name": "Synced",
-      "count": 10
+      "name": "Google AI",
+      "count": 15
     },
     {
       "name": "GitHub Trending",
-      "count": 7
+      "count": 12
+    },
+    {
+      "name": "Synced",
+      "count": 10
     }
   ],
   "tags": [
     {
       "name": "Agent",
-      "count": 35
+      "count": 46
     },
     {
       "name": "LLM",
-      "count": 25
+      "count": 30
+    },
+    {
+      "name": "Benchmark",
+      "count": 11
     },
     {
       "name": "Gemini",
       "count": 8
     },
     {
-      "name": "Benchmark",
-      "count": 8
+      "name": "Qwen",
+      "count": 5
     },
     {
       "name": "Prompt",
       "count": 5
+    },
+    {
+      "name": "Google",
+      "count": 4
     },
     {
       "name": "API",
@@ -65,11 +73,11 @@
       "count": 4
     },
     {
-      "name": "GPT",
-      "count": 4
+      "name": "Transformer",
+      "count": 3
     },
     {
-      "name": "Google",
+      "name": "GPT",
       "count": 3
     },
     {
@@ -81,20 +89,16 @@
       "count": 2
     },
     {
-      "name": "Qwen",
-      "count": 2
-    },
-    {
-      "name": "Transformer",
-      "count": 2
-    },
-    {
       "name": "RAG",
       "count": 2
     },
     {
       "name": "Llama",
       "count": 2
+    },
+    {
+      "name": "Diffusion",
+      "count": 1
     },
     {
       "name": "Mistral",
@@ -116,15 +120,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 180
+      "count": 212
+    },
+    {
+      "name": "开源项目",
+      "count": 30
     },
     {
       "name": "模型发布",
       "count": 30
-    },
-    {
-      "name": "开源项目",
-      "count": 25
     }
   ],
   "dailyTrend": [
@@ -154,67 +158,67 @@
     },
     {
       "date": "12-04",
-      "count": 7
+      "count": 48
     }
   ],
   "top10": [
     {
-      "id": "c3257d531a3c",
-      "title": "obra /superpowers",
+      "id": "1ae169fb23a9",
+      "title": "mattpocock /skills",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "12e952795179",
-      "title": "HKUDS /CLI-Anything",
+      "id": "83b21638f735",
+      "title": "ravindu644 /Droidspaces-OSS",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "73c10ecbf681",
-      "title": "jingyaogong /minimind",
+      "id": "e342feb7810d",
+      "title": "Infisical /infisical",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "49a1c7e387a4",
-      "title": "firecrawl /firecrawl",
+      "id": "b4212d4b4d44",
+      "title": "ChromeDevTools /chrome-devtools-mcp",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "713e9e5ca938",
-      "title": "openvinotoolkit /openvino",
+      "id": "afdace39e749",
+      "title": "TauricResearch /TradingAgents",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "f0faec98f86e",
-      "title": "cathrynlavery /diagram-design",
+      "id": "36c9e1ec4903",
+      "title": "Expanding AI access for California’s public servants",
       "score": 5,
-      "source": "GitHub Trending"
+      "source": "OpenAI"
     },
     {
-      "id": "cb3eddfe11b5",
-      "title": "mvanhorn /last30days-skill",
+      "id": "aab698177d58",
+      "title": "Ash: a leading Physical AI model built for the edge",
       "score": 5,
-      "source": "GitHub Trending"
+      "source": "Hugging Face"
     },
     {
-      "id": "d93e55103b99",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "id": "aa66d6e2b236",
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
       "score": 5,
-      "source": "Google AI"
+      "source": "MarkTechPost"
     },
     {
-      "id": "2832213402be",
-      "title": "The latest AI news we announced in November 2026",
+      "id": "7218451dd3a6",
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
       "score": 5,
-      "source": "Google AI"
+      "source": "MarkTechPost"
     },
     {
-      "id": "4dda4f76da05",
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+      "id": "661c521c0c1d",
+      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
       "score": 5,
       "source": "MarkTechPost"
     }
