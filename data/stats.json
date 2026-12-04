@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:00:06Z",
+  "updated": "2026-12-04T00:12:13Z",
   "total": 235,
   "sources": [
     {
@@ -19,11 +19,11 @@
       "count": 18
     },
     {
-      "name": "OpenAI",
+      "name": "Google AI",
       "count": 15
     },
     {
-      "name": "Google AI",
+      "name": "OpenAI",
       "count": 15
     },
     {
@@ -45,23 +45,23 @@
       "count": 25
     },
     {
+      "name": "Gemini",
+      "count": 8
+    },
+    {
       "name": "Benchmark",
       "count": 8
     },
     {
-      "name": "Gemini",
-      "count": 7
+      "name": "Prompt",
+      "count": 5
+    },
+    {
+      "name": "API",
+      "count": 4
     },
     {
       "name": "OpenAI",
-      "count": 4
-    },
-    {
-      "name": "Prompt",
-      "count": 4
-    },
-    {
-      "name": "Google",
       "count": 4
     },
     {
@@ -69,7 +69,7 @@
       "count": 4
     },
     {
-      "name": "API",
+      "name": "Google",
       "count": 3
     },
     {
@@ -129,10 +129,6 @@
   ],
   "dailyTrend": [
     {
-      "date": "11-27",
-      "count": 33
-    },
-    {
       "date": "11-28",
       "count": 2
     },
@@ -154,7 +150,11 @@
     },
     {
       "date": "12-03",
-      "count": 43
+      "count": 41
+    },
+    {
+      "date": "12-04",
+      "count": 7
     }
   ],
   "top10": [
@@ -201,22 +201,22 @@
       "source": "GitHub Trending"
     },
     {
+      "id": "d93e55103b99",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "score": 5,
+      "source": "Google AI"
+    },
+    {
+      "id": "2832213402be",
+      "title": "The latest AI news we announced in November 2026",
+      "score": 5,
+      "source": "Google AI"
+    },
+    {
       "id": "4dda4f76da05",
       "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
       "score": 5,
       "source": "MarkTechPost"
-    },
-    {
-      "id": "d88b69406a3f",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "score": 5,
-      "source": "Hugging Face"
-    },
-    {
-      "id": "a0f109730caa",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "score": 5,
-      "source": "OpenAI"
     }
   ]
 }
