@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T06:35:12Z",
-  "total": 243,
+  "updated": "2026-12-05T16:58:13Z",
+  "total": 248,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -12,11 +12,15 @@
     },
     {
       "name": "MarkTechPost",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Hugging Face",
       "count": 18
+    },
+    {
+      "name": "GitHub Trending",
+      "count": 17
     },
     {
       "name": "OpenAI",
@@ -25,10 +29,6 @@
     {
       "name": "Google AI",
       "count": 15
-    },
-    {
-      "name": "GitHub Trending",
-      "count": 13
     },
     {
       "name": "Synced",
@@ -42,7 +42,7 @@
     },
     {
       "name": "LLM",
-      "count": 28
+      "count": 31
     },
     {
       "name": "Benchmark",
@@ -54,11 +54,15 @@
     },
     {
       "name": "Qwen",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Prompt",
       "count": 5
+    },
+    {
+      "name": "DeepSeek",
+      "count": 4
     },
     {
       "name": "Google",
@@ -73,12 +77,16 @@
       "count": 4
     },
     {
+      "name": "Llama",
+      "count": 3
+    },
+    {
       "name": "GPT",
       "count": 3
     },
     {
-      "name": "DeepSeek",
-      "count": 3
+      "name": "Diffusion",
+      "count": 2
     },
     {
       "name": "Mistral",
@@ -91,14 +99,6 @@
     {
       "name": "Claude",
       "count": 2
-    },
-    {
-      "name": "Llama",
-      "count": 2
-    },
-    {
-      "name": "Diffusion",
-      "count": 1
     },
     {
       "name": "RAG",
@@ -116,11 +116,11 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 181
+      "count": 182
     },
     {
       "name": "开源项目",
-      "count": 31
+      "count": 35
     },
     {
       "name": "模型发布",
@@ -154,15 +154,51 @@
     },
     {
       "date": "12-05",
-      "count": 5
+      "count": 10
     }
   ],
   "top10": [
+    {
+      "id": "e342feb7810d",
+      "title": "Infisical /infisical",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "f4f993b4bf74",
+      "title": "jundot /omlx",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "4242e51e337a",
+      "title": "unslothai /unsloth",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
     {
       "id": "1ae169fb23a9",
       "title": "mattpocock /skills",
       "score": 5,
       "source": "GitHub Trending"
+    },
+    {
+      "id": "cbba30503920",
+      "title": "Niko1221 /Strata",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "087dae28b6e3",
+      "title": "ggml-org /llama.cpp",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "c96713cb80e5",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "score": 5,
+      "source": "MarkTechPost"
     },
     {
       "id": "83b21638f735",
@@ -177,46 +213,10 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "e342feb7810d",
-      "title": "Infisical /infisical",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
       "id": "b4212d4b4d44",
       "title": "ChromeDevTools /chrome-devtools-mcp",
       "score": 5,
       "source": "GitHub Trending"
-    },
-    {
-      "id": "afdace39e749",
-      "title": "TauricResearch /TradingAgents",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "bae9bff50c7c",
-      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "score": 5,
-      "source": "MarkTechPost"
-    },
-    {
-      "id": "36c9e1ec4903",
-      "title": "Expanding AI access for California’s public servants",
-      "score": 5,
-      "source": "OpenAI"
-    },
-    {
-      "id": "aab698177d58",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "score": 5,
-      "source": "Hugging Face"
-    },
-    {
-      "id": "aa66d6e2b236",
-      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "score": 5,
-      "source": "MarkTechPost"
     }
   ]
 }
