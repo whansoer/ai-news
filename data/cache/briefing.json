@@ -1,7 +1,7 @@
 {
   "name": "briefing",
-  "updated": "2026-12-05T22:41:05Z",
-  "count": 628,
+  "updated": "2026-12-06T06:22:25Z",
+  "count": 629,
   "entries": {
     "bf73caeaeacf250e": {
       "v": {
@@ -40190,6 +40190,70 @@
         }
       },
       "_ts": 1796510465
+    },
+    "9311d2aa2fa5b7c9": {
+      "v": {
+        "headline": "今日AI速览：学术研究最活跃",
+        "narrative": "今日共收录249篇AI新闻，分类分布：学术研究182篇, 开源项目35篇, 模型发布32篇。热门标签：Agent（44篇）。其中12%的文章有多来源交叉验证。\n\n▸ Infisical /infisical：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.\n\n▸ jundot /omlx：LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the mac\n\n▸ unslothai /unsloth：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniM\n\n▸ mattpocock /skills：Skills for Real Engineers. Straight from my .agents directory.\n\n▸ Niko1221 /Strata：Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inferenc",
+        "trends": [],
+        "hot_projects": [
+          {
+            "full_name": "VoltAgent/awesome-design-md",
+            "url": "https://github.com/VoltAgent/awesome-design-md",
+            "why_hot": "单日1600星，项目",
+            "stars_today": 1600,
+            "total_stars": 135090
+          },
+          {
+            "full_name": "mattpocock/skills",
+            "url": "https://github.com/mattpocock/skills",
+            "why_hot": "单日1125星，Shell项目",
+            "stars_today": 1125,
+            "total_stars": 340671
+          },
+          {
+            "full_name": "Niko1221/Strata",
+            "url": "https://github.com/Niko1221/Strata",
+            "why_hot": "单日804星，C++项目",
+            "stars_today": 804,
+            "total_stars": 52278
+          }
+        ],
+        "key_numbers": [
+          {
+            "label": "文章总数",
+            "value": "249"
+          },
+          {
+            "label": "多源验证率",
+            "value": "12%"
+          },
+          {
+            "label": "GitHub星增",
+            "value": "+4028"
+          }
+        ],
+        "must_read_ids": [
+          "e342feb7810d",
+          "f4f993b4bf74",
+          "4242e51e337a",
+          "1ae169fb23a9",
+          "cbba30503920"
+        ],
+        "text": "今日共收录249篇AI新闻，分类分布：学术研究182篇, 开源项目35篇, 模型发布32篇。热门标签：Agent（44篇）。其中12%的文章有多来源交叉验证。",
+        "top_items": [
+          "Infisical /infisical",
+          "jundot /omlx",
+          "unslothai /unsloth",
+          "mattpocock /skills",
+          "Niko1221 /Strata"
+        ],
+        "meta": {
+          "total_articles": 249,
+          "multi_source_pct": 12
+        }
+      },
+      "_ts": 1796538145
     }
   }
 }
