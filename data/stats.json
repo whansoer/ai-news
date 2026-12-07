@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-06T22:44:10Z",
-  "total": 249,
+  "updated": "2026-12-07T06:37:50Z",
+  "total": 279,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "MarkTechPost",
@@ -38,15 +38,15 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 45
+      "count": 52
     },
     {
       "name": "LLM",
-      "count": 31
+      "count": 36
     },
     {
       "name": "Benchmark",
-      "count": 9
+      "count": 11
     },
     {
       "name": "Gemini",
@@ -54,6 +54,10 @@
     },
     {
       "name": "Qwen",
+      "count": 7
+    },
+    {
+      "name": "Prompt",
       "count": 6
     },
     {
@@ -61,11 +65,11 @@
       "count": 5
     },
     {
-      "name": "Prompt",
-      "count": 5
+      "name": "DeepSeek",
+      "count": 4
     },
     {
-      "name": "DeepSeek",
+      "name": "GPT",
       "count": 4
     },
     {
@@ -77,11 +81,11 @@
       "count": 4
     },
     {
-      "name": "GPT",
-      "count": 3
+      "name": "Diffusion",
+      "count": 2
     },
     {
-      "name": "Diffusion",
+      "name": "RAG",
       "count": 2
     },
     {
@@ -101,11 +105,11 @@
       "count": 2
     },
     {
-      "name": "Anthropic",
+      "name": "Embedding",
       "count": 1
     },
     {
-      "name": "RAG",
+      "name": "Anthropic",
       "count": 1
     },
     {
@@ -120,7 +124,7 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 181
+      "count": 211
     },
     {
       "name": "开源项目",
@@ -132,10 +136,6 @@
     }
   ],
   "dailyTrend": [
-    {
-      "date": "11-30",
-      "count": 25
-    },
     {
       "date": "12-01",
       "count": 36
@@ -158,7 +158,11 @@
     },
     {
       "date": "12-06",
-      "count": 9
+      "count": 3
+    },
+    {
+      "date": "12-07",
+      "count": 36
     }
   ],
   "top10": [
@@ -199,28 +203,28 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "1ae169fb23a9",
-      "title": "mattpocock /skills",
+      "id": "aec90e1233c0",
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
       "score": 5,
-      "source": "GitHub Trending"
+      "source": "ArXiv (cs.CL)"
     },
     {
-      "id": "087dae28b6e3",
-      "title": "ggml-org /llama.cpp",
+      "id": "be97a7a85533",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
       "score": 5,
-      "source": "GitHub Trending"
+      "source": "ArXiv (cs.CL)"
     },
     {
-      "id": "6b7b724753e7",
-      "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "id": "b2dfcb7e5f49",
+      "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "ArXiv (cs.CL)"
     },
     {
-      "id": "c96713cb80e5",
-      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "id": "7368b3566351",
+      "title": "Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "ArXiv (cs.CL)"
     }
   ]
 }
