@@ -1,8 +1,111 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-08T10:12:09Z",
-  "total": 32,
+  "updated": "2026-12-08T20:11:15Z",
+  "total": 36,
   "items": [
+    {
+      "id": "a9a14baf8353",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published": "2026-12-01T16:30:00Z",
+      "tags": [
+        "OpenAI"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "395ef68e91e7",
+          "681a0ed62878"
+        ],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9e60013b7a9e",
+      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.\nThe post Mistral AI...",
+      "published": "2026-12-01T16:09:13Z",
+      "tags": [
+        "Mistral"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b7ddbf9e8695",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "category": "oss",
+      "summary": "",
+      "published": "2026-12-01T15:56:55Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "b8c7834929df"
+        ],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "dbc3a09183ff",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face",
+      "category": "oss",
+      "summary": "",
+      "published": "2026-12-01T15:50:26Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
     {
       "id": "dd8c66de9c56",
       "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",

@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-08T10:12:00Z",
-  "total": 291,
+  "updated": "2026-12-08T20:11:05Z",
+  "total": 263,
   "sources": [
     {
       "name": "ArXiv (cs.AI)",
-      "count": 105
-    },
-    {
-      "name": "ArXiv (cs.CL)",
       "count": 90
     },
     {
-      "name": "MarkTechPost",
-      "count": 21
+      "name": "ArXiv (cs.CL)",
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 18
+      "count": 20
+    },
+    {
+      "name": "MarkTechPost",
+      "count": 19
     },
     {
       "name": "Hugging Face",
-      "count": 17
-    },
-    {
-      "name": "Google AI",
-      "count": 15
+      "count": 18
     },
     {
       "name": "OpenAI",
+      "count": 16
+    },
+    {
+      "name": "Google AI",
       "count": 15
     },
     {
@@ -38,51 +38,59 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 57
+      "count": 52
     },
     {
       "name": "LLM",
-      "count": 40
+      "count": 33
     },
     {
       "name": "Benchmark",
-      "count": 12
-    },
-    {
-      "name": "Gemini",
-      "count": 8
-    },
-    {
-      "name": "Qwen",
-      "count": 7
-    },
-    {
-      "name": "Prompt",
-      "count": 7
+      "count": 11
     },
     {
       "name": "Google",
       "count": 6
     },
     {
+      "name": "Qwen",
+      "count": 6
+    },
+    {
+      "name": "Prompt",
+      "count": 6
+    },
+    {
       "name": "OpenAI",
-      "count": 5
+      "count": 6
+    },
+    {
+      "name": "Gemini",
+      "count": 6
+    },
+    {
+      "name": "RAG",
+      "count": 4
     },
     {
       "name": "DeepSeek",
       "count": 4
     },
     {
-      "name": "API",
-      "count": 4
-    },
-    {
-      "name": "RAG",
-      "count": 3
-    },
-    {
       "name": "GPT",
       "count": 3
+    },
+    {
+      "name": "API",
+      "count": 3
+    },
+    {
+      "name": "Claude",
+      "count": 2
+    },
+    {
+      "name": "Embedding",
+      "count": 2
     },
     {
       "name": "Diffusion",
@@ -97,38 +105,26 @@
       "count": 2
     },
     {
-      "name": "Claude",
-      "count": 2
-    },
-    {
-      "name": "Embedding",
-      "count": 1
-    },
-    {
       "name": "Llama",
       "count": 1
     },
     {
       "name": "Anthropic",
       "count": 1
-    },
-    {
-      "name": "GPU",
-      "count": 1
     }
   ],
   "categories": [
     {
       "name": "学术研究",
-      "count": 226
+      "count": 194
     },
     {
       "name": "开源项目",
-      "count": 35
+      "count": 38
     },
     {
       "name": "模型发布",
-      "count": 30
+      "count": 31
     }
   ],
   "dailyTrend": [
@@ -154,19 +150,55 @@
     },
     {
       "date": "12-07",
-      "count": 33
+      "count": 32
     },
     {
       "date": "12-08",
-      "count": 36
+      "count": 44
     }
   ],
   "top10": [
+    {
+      "id": "b4212d4b4d44",
+      "title": "ChromeDevTools /chrome-devtools-mcp",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
     {
       "id": "bb8d66ca1238",
       "title": "RinDig /icm-architect",
       "score": 5,
       "source": "GitHub Trending"
+    },
+    {
+      "id": "9a16f8b0667e",
+      "title": "ruvnet /ruflo",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "4d8e922de101",
+      "title": "rohitg00 /ai-engineering-from-scratch",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "8d5e00338e0e",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "score": 5,
+      "source": "Hugging Face"
+    },
+    {
+      "id": "fc74bcb569eb",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "score": 5,
+      "source": "Google AI"
+    },
+    {
+      "id": "2baa29c64fd8",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "score": 5,
+      "source": "Google AI"
     },
     {
       "id": "cbba30503920",
@@ -185,42 +217,6 @@
       "title": "unslothai /unsloth",
       "score": 5,
       "source": "GitHub Trending"
-    },
-    {
-      "id": "f4f993b4bf74",
-      "title": "jundot /omlx",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "2784d130cdf1",
-      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
-    },
-    {
-      "id": "066d4179fe4b",
-      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
-    },
-    {
-      "id": "7df02816b856",
-      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
-    },
-    {
-      "id": "9c4498e89e01",
-      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
-    },
-    {
-      "id": "38fdd077a8ea",
-      "title": "Corpora Generation for Urdu Grammatical Error Correction",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
     }
   ]
 }
