@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-09T10:12:15Z",
-  "total": 290,
+  "updated": "2026-12-09T23:17:31Z",
+  "total": 248,
   "sources": [
     {
-      "name": "ArXiv (cs.AI)",
-      "count": 105
+      "name": "ArXiv (cs.CL)",
+      "count": 75
     },
     {
-      "name": "ArXiv (cs.CL)",
-      "count": 90
+      "name": "ArXiv (cs.AI)",
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 20
-    },
-    {
-      "name": "MarkTechPost",
-      "count": 18
+      "count": 26
     },
     {
       "name": "Hugging Face",
       "count": 17
     },
     {
+      "name": "Google AI",
+      "count": 15
+    },
+    {
       "name": "OpenAI",
       "count": 15
     },
     {
-      "name": "Google AI",
+      "name": "MarkTechPost",
       "count": 15
     },
     {
@@ -38,43 +38,51 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 61
+      "count": 59
     },
     {
       "name": "LLM",
-      "count": 42
+      "count": 32
     },
     {
       "name": "Benchmark",
-      "count": 13
+      "count": 11
     },
     {
-      "name": "Prompt",
+      "name": "Gemini",
       "count": 8
     },
     {
       "name": "Google",
-      "count": 6
+      "count": 7
+    },
+    {
+      "name": "Prompt",
+      "count": 7
     },
     {
       "name": "Qwen",
       "count": 6
     },
     {
-      "name": "Gemini",
+      "name": "OpenAI",
       "count": 6
     },
     {
-      "name": "OpenAI",
+      "name": "DeepSeek",
       "count": 5
     },
     {
-      "name": "RAG",
+      "name": "Claude",
+      "count": 5
+    },
+    {
+      "name": "GPT",
       "count": 4
     },
     {
-      "name": "DeepSeek",
-      "count": 4
+      "name": "RAG",
+      "count": 3
     },
     {
       "name": "Embedding",
@@ -85,28 +93,16 @@
       "count": 3
     },
     {
-      "name": "Claude",
-      "count": 2
-    },
-    {
       "name": "Diffusion",
       "count": 2
     },
     {
-      "name": "GPT",
-      "count": 2
-    },
-    {
-      "name": "Transformer",
+      "name": "Llama",
       "count": 2
     },
     {
       "name": "Meta",
-      "count": 1
-    },
-    {
-      "name": "Llama",
-      "count": 1
+      "count": 2
     },
     {
       "name": "Anthropic",
@@ -115,16 +111,20 @@
     {
       "name": "Mistral",
       "count": 1
+    },
+    {
+      "name": "Transformer",
+      "count": 1
     }
   ],
   "categories": [
     {
       "name": "学术研究",
-      "count": 223
+      "count": 175
     },
     {
       "name": "开源项目",
-      "count": 37
+      "count": 43
     },
     {
       "name": "模型发布",
@@ -142,7 +142,7 @@
     },
     {
       "date": "12-05",
-      "count": 4
+      "count": 3
     },
     {
       "date": "12-06",
@@ -154,23 +154,29 @@
     },
     {
       "date": "12-08",
-      "count": 41
+      "count": 40
     },
     {
       "date": "12-09",
-      "count": 34
+      "count": 52
     }
   ],
   "top10": [
     {
-      "id": "b4212d4b4d44",
-      "title": "ChromeDevTools /chrome-devtools-mcp",
+      "id": "c1274a372826",
+      "title": "BitterSecurity /Decepticon",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "bb8d66ca1238",
-      "title": "RinDig /icm-architect",
+      "id": "4242e51e337a",
+      "title": "unslothai /unsloth",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "dbc76199fd74",
+      "title": "hindsightai /hindsight",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -181,46 +187,40 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "4d8e922de101",
-      "title": "rohitg00 /ai-engineering-from-scratch",
+      "id": "1bcf0237559d",
+      "title": "mksglu /context-mode",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "f41a1526c4a3",
-      "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "id": "7d21b207d761",
+      "title": "PurpleDoubleD /locally-uncensored",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "49f77b5cc28d",
-      "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+      "id": "3b662f9e64a3",
+      "title": "langbot-app /LangBot",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "c68fa326298a",
-      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "id": "1122a5d8f5e5",
+      "title": "ethanplusai /sellbird",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "84c9c2328614",
-      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+      "id": "4904be9e5493",
+      "title": "rancher /rancher",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "3b9d8aafc28a",
-      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "id": "2b63d57366f0",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
-    },
-    {
-      "id": "f275da9d3c12",
-      "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "Google AI"
     }
   ]
 }
