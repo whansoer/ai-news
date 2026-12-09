@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T20:11:05Z",
-  "total": 263,
+  "updated": "2026-12-09T01:46:36Z",
+  "total": 261,
   "sources": [
     {
       "name": "ArXiv (cs.AI)",
@@ -16,11 +16,11 @@
     },
     {
       "name": "MarkTechPost",
-      "count": 19
+      "count": 18
     },
     {
       "name": "Hugging Face",
-      "count": 18
+      "count": 17
     },
     {
       "name": "OpenAI",
@@ -38,7 +38,7 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 52
+      "count": 51
     },
     {
       "name": "LLM",
@@ -61,12 +61,12 @@
       "count": 6
     },
     {
-      "name": "OpenAI",
+      "name": "Gemini",
       "count": 6
     },
     {
-      "name": "Gemini",
-      "count": 6
+      "name": "OpenAI",
+      "count": 5
     },
     {
       "name": "RAG",
@@ -97,10 +97,6 @@
       "count": 2
     },
     {
-      "name": "Mistral",
-      "count": 2
-    },
-    {
       "name": "Transformer",
       "count": 2
     },
@@ -111,16 +107,20 @@
     {
       "name": "Anthropic",
       "count": 1
+    },
+    {
+      "name": "Mistral",
+      "count": 1
     }
   ],
   "categories": [
     {
       "name": "学术研究",
-      "count": 194
+      "count": 193
     },
     {
       "name": "开源项目",
-      "count": 38
+      "count": 37
     },
     {
       "name": "模型发布",
@@ -128,10 +128,6 @@
     }
   ],
   "dailyTrend": [
-    {
-      "date": "12-02",
-      "count": 64
-    },
     {
       "date": "12-03",
       "count": 41
@@ -154,7 +150,11 @@
     },
     {
       "date": "12-08",
-      "count": 44
+      "count": 41
+    },
+    {
+      "date": "12-09",
+      "count": 4
     }
   ],
   "top10": [
@@ -189,6 +189,12 @@
       "source": "Hugging Face"
     },
     {
+      "id": "87fce9454cc6",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "score": 5,
+      "source": "OpenAI"
+    },
+    {
       "id": "fc74bcb569eb",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "score": 5,
@@ -209,12 +215,6 @@
     {
       "id": "e342feb7810d",
       "title": "Infisical /infisical",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "4242e51e337a",
-      "title": "unslothai /unsloth",
       "score": 5,
       "source": "GitHub Trending"
     }

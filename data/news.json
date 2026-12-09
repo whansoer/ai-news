@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T20:11:15Z",
-  "total": 234,
-  "new_count": 32,
+  "updated": "2026-12-09T01:46:46Z",
+  "total": 230,
+  "new_count": 27,
   "items": [
     {
       "id": "b4212d4b4d44",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Chrome DevTools for coding agents",
-      "published": "2026-12-08T20:09:11Z",
+      "published": "2026-12-09T01:44:43Z",
       "tags": [
         "Agent"
       ],
@@ -37,7 +37,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "published": "2026-12-08T20:09:11Z",
+      "published": "2026-12-09T01:44:43Z",
       "tags": [
         "Agent"
       ],
@@ -64,7 +64,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native...",
-      "published": "2026-12-08T20:09:11Z",
+      "published": "2026-12-09T01:44:43Z",
       "tags": [
         "Claude",
         "Agent",
@@ -95,7 +95,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "published": "2026-12-08T20:09:11Z",
+      "published": "2026-12-09T01:44:43Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -137,6 +137,29 @@
         "Embedding"
       ],
       "oneliner": ""
+    },
+    {
+      "id": "87fce9454cc6",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published": "2026-12-08T18:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "Scaling a coordinated response to critical vulnerabilities",
+      "summary_zh": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "tags_zh": [],
+      "oneliner": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software produ"
     },
     {
       "id": "fc74bcb569eb",
@@ -524,10 +547,10 @@
         "corroborating_ids": [],
         "score": 6
       },
-      "title_zh": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
-      "summary_zh": "arXiv:2612.08326v1 Announce Type: new \nAbstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.08326v1 Announce Type: new \nAbstract: Conventional language-model inference treats each r"
+      "oneliner": ""
     },
     {
       "id": "e065d6eb8e59",
@@ -3542,11 +3565,9 @@
       "difficulty": "intermediate",
       "narrative_angles": [],
       "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "b7ddbf9e8695"
-        ],
-        "score": 5
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5556,114 +5577,6 @@
           "e3c09dd90021"
         ],
         "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "395ef68e91e7",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "published": "2026-12-02T01:05:00Z",
-      "tags": [
-        "GPT",
-        "OpenAI"
-      ],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "681a0ed62878",
-          "a9a14baf8353"
-        ],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "a9ce47e4af7f",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "GPT"
-      ],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "1d81f83e24e1",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-02T00:00:00Z",
-      "tags": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "681a0ed62878",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-      "published": "2026-12-02T00:00:00Z",
-      "tags": [
-        "OpenAI"
-      ],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "395ef68e91e7",
-          "a9a14baf8353"
-        ],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "cda41b693589",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "published": "2026-12-02T00:00:00Z",
-      "tags": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
       },
       "title_zh": "",
       "summary_zh": "",
