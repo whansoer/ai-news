@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-10T06:11:05Z",
-  "total": 275,
+  "updated": "2026-12-10T13:31:59Z",
+  "total": 251,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 26
+      "count": 31
     },
     {
       "name": "Hugging Face",
@@ -28,7 +28,7 @@
     },
     {
       "name": "MarkTechPost",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Synced",
@@ -38,22 +38,18 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 66
+      "count": 65
     },
     {
       "name": "LLM",
-      "count": 38
+      "count": 36
     },
     {
       "name": "Benchmark",
-      "count": 13
+      "count": 12
     },
     {
       "name": "Gemini",
-      "count": 8
-    },
-    {
-      "name": "Prompt",
       "count": 8
     },
     {
@@ -61,11 +57,23 @@
       "count": 7
     },
     {
+      "name": "Prompt",
+      "count": 6
+    },
+    {
       "name": "OpenAI",
       "count": 6
     },
     {
+      "name": "Claude",
+      "count": 5
+    },
+    {
       "name": "DeepSeek",
+      "count": 5
+    },
+    {
+      "name": "RAG",
       "count": 5
     },
     {
@@ -73,16 +81,12 @@
       "count": 5
     },
     {
-      "name": "Claude",
-      "count": 5
-    },
-    {
-      "name": "RAG",
-      "count": 4
-    },
-    {
       "name": "GPT",
       "count": 4
+    },
+    {
+      "name": "Meta",
+      "count": 3
     },
     {
       "name": "Diffusion",
@@ -101,11 +105,11 @@
       "count": 2
     },
     {
-      "name": "Transformer",
+      "name": "GPU",
       "count": 2
     },
     {
-      "name": "Meta",
+      "name": "Transformer",
       "count": 2
     },
     {
@@ -120,11 +124,11 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 203
+      "count": 174
     },
     {
       "name": "开源项目",
-      "count": 42
+      "count": 47
     },
     {
       "name": "模型发布",
@@ -158,31 +162,13 @@
     },
     {
       "date": "12-10",
-      "count": 40
+      "count": 47
     }
   ],
   "top10": [
     {
-      "id": "c1274a372826",
-      "title": "BitterSecurity /Decepticon",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "4242e51e337a",
-      "title": "unslothai /unsloth",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "dbc76199fd74",
-      "title": "hindsightai /hindsight",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "9a16f8b0667e",
-      "title": "ruvnet /ruflo",
+      "id": "3b662f9e64a3",
+      "title": "langbot-app /LangBot",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -193,34 +179,52 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "7d21b207d761",
-      "title": "PurpleDoubleD /locally-uncensored",
+      "id": "a12a554de577",
+      "title": "forcedotcom /sf-skills",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "3b662f9e64a3",
-      "title": "langbot-app /LangBot",
+      "id": "978e35c60717",
+      "title": "NousResearch /hermes-agent",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "1122a5d8f5e5",
-      "title": "ethanplusai /sellbird",
+      "id": "dbc76199fd74",
+      "title": "hindsightai /hindsight",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "4904be9e5493",
-      "title": "rancher /rancher",
+      "id": "253be66364f5",
+      "title": "XiaomingX /ai-money-maker-handbook",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "cd084e57d589",
-      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "id": "c5535432c4b2",
+      "title": "zed-industries /gpui",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "2e57f17a56cc",
+      "title": "MiniMax-AI /minimax-code",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "1e8eda90c094",
+      "title": "Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "97b2d5c69774",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "score": 5,
+      "source": "Hugging Face"
     }
   ]
 }
