@@ -1,7 +1,7 @@
 {
   "name": "briefing",
-  "updated": "2026-12-09T23:17:40Z",
-  "count": 639,
+  "updated": "2026-12-10T06:11:15Z",
+  "count": 640,
   "entries": {
     "bf73caeaeacf250e": {
       "v": {
@@ -40894,6 +40894,70 @@
         }
       },
       "_ts": 1796858260
+    },
+    "3850d53f63381033": {
+      "v": {
+        "headline": "今日AI速览：学术研究最活跃",
+        "narrative": "今日共收录275篇AI新闻，分类分布：学术研究203篇, 开源项目42篇, 模型发布30篇。热门标签：Agent（66篇）。其中9%的文章有多来源交叉验证。\n\n▸ BitterSecurity /Decepticon：Autonomous Hacking Agent for Red Team\n\n▸ unslothai /unsloth：Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniM\n\n▸ hindsightai /hindsight：Hindsight: Agent Memory That Learns\n\n▸ ruvnet /ruflo：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflow\n\n▸ mksglu /context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
+        "trends": [],
+        "hot_projects": [
+          {
+            "full_name": "BitterSecurity/Decepticon",
+            "url": "https://github.com/BitterSecurity/Decepticon",
+            "why_hot": "单日601星，Python项目",
+            "stars_today": 601,
+            "total_stars": 10163
+          },
+          {
+            "full_name": "PurpleDoubleD/locally-uncensored",
+            "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+            "why_hot": "单日504星，TypeScript项目",
+            "stars_today": 504,
+            "total_stars": 6587
+          },
+          {
+            "full_name": "hindsightai/hindsight",
+            "url": "https://github.com/hindsightai/hindsight",
+            "why_hot": "单日1573星，Python项目",
+            "stars_today": 1573,
+            "total_stars": 68693
+          }
+        ],
+        "key_numbers": [
+          {
+            "label": "文章总数",
+            "value": "275"
+          },
+          {
+            "label": "多源验证率",
+            "value": "9%"
+          },
+          {
+            "label": "GitHub星增",
+            "value": "+2678"
+          }
+        ],
+        "must_read_ids": [
+          "c1274a372826",
+          "4242e51e337a",
+          "dbc76199fd74",
+          "9a16f8b0667e",
+          "1bcf0237559d"
+        ],
+        "text": "今日共收录275篇AI新闻，分类分布：学术研究203篇, 开源项目42篇, 模型发布30篇。热门标签：Agent（66篇）。其中9%的文章有多来源交叉验证。",
+        "top_items": [
+          "BitterSecurity /Decepticon",
+          "unslothai /unsloth",
+          "hindsightai /hindsight",
+          "ruvnet /ruflo",
+          "mksglu /context-mode"
+        ],
+        "meta": {
+          "total_articles": 275,
+          "multi_source_pct": 9
+        }
+      },
+      "_ts": 1796883075
     }
   }
 }
