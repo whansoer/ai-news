@@ -1,8 +1,760 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-11T01:22:02Z",
-  "total": 9,
+  "updated": "2026-12-11T08:00:39Z",
+  "total": 40,
   "items": [
+    {
+      "id": "661c521c0c1d",
+      "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+      "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.\nThe post Meet...",
+      "published": "2026-12-04T05:28:03Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "aa66d6e2b236"
+        ],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "aeaef6887206",
+      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "url": "https://arxiv.org/abs/2612.04365",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04365v1 Announce Type: new \nAbstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sounding as natural as possible. We ask whether...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "909ee783dfee",
+      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+      "url": "https://arxiv.org/abs/2612.04461",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04461v1 Announce Type: new \nAbstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "8639849bcb8f",
+      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+      "url": "https://arxiv.org/abs/2612.04520",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04520v1 Announce Type: new \nAbstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Transformer"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "07d5bdff18f3",
+      "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
+      "url": "https://arxiv.org/abs/2612.04579",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04579v1 Announce Type: new \nAbstract: Large language models (LLMs) consistently outperform humans on tasks that strain working memory, a gap commonly attributed to their far larger working memory capacity. To test this hypothesis, we...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "ad856777f627",
+      "title": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
+      "url": "https://arxiv.org/abs/2612.04587",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04587v1 Announce Type: new \nAbstract: In a 2026 KFF poll, 16% of U.S. adults said they had used an AI tool in the past year to help decide whether to see a doctor or seek medical care. The choice they face is whether to call 911, go to...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "8477ee439c4b",
+      "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.04683",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04683v1 Announce Type: new \nAbstract: Looped language models reuse one block of layers several times per token, thus the usual way to give them more compute is running another loop. Unfortunately, each extra loop helps less as models...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "bab5f5901a1a",
+      "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+      "url": "https://arxiv.org/abs/2612.04691",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04691v1 Announce Type: new \nAbstract: Synthetic data generation is a common approach for obtaining supervised finetuning (SFT) data for multilingual language models (LMs). It typically involves prompting a teacher LM to generate data...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "2891b8f11b12",
+      "title": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+      "url": "https://arxiv.org/abs/2612.04731",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04731v1 Announce Type: new \nAbstract: Large Language Models have recently shown to be able to generate fluent and consistent triples from text. However, the Knowledge Graph Construction task remains challenging with an underlying...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "a58046912b8a",
+      "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
+      "url": "https://arxiv.org/abs/2612.04743",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04743v1 Announce Type: new \nAbstract: Fongbe (Fon) now has dozens of public speech recognition checkpoints, but until now there was no shared way to compare them. We present FonBench, an open leaderboard that ranks 87 system...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "084b77767127",
+      "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
+      "url": "https://arxiv.org/abs/2612.04768",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04768v1 Announce Type: new \nAbstract: Large language model (LLM)-based agents increasingly rely on external tools to solve complex tasks, making accurate tool retrieval from large-scale repositories essential. Existing retrieval...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "8e47e1f3b85f",
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "url": "https://arxiv.org/abs/2612.04814",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04814v1 Announce Type: new \nAbstract: Long-form generation is increasingly the dominant cost in high-throughput LLM serving and online reinforcement learning with verifiable rewards (RLVR). Speculative decoding increases token progress...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Diffusion"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "f031d9b99605",
+      "title": "Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid",
+      "url": "https://arxiv.org/abs/2612.04818",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04818v1 Announce Type: new \nAbstract: Hybrid-Recast converts a pretrained Transformer into a hybrid attention and state-space model. Starting from Qwen3-8B, we replace grouped-query attention (GQA) with Mamba2 in 17 of its 36 decoder...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Qwen"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "f74c428183f9",
+      "title": "A Token Rendering Perspective on Large Language Model Unlearning",
+      "url": "https://arxiv.org/abs/2612.04837",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04837v1 Announce Type: new \nAbstract: LLM unlearning seeks to remove targeted knowledge without disrupting retained capabilities. We argue that many existing output-based methods control which predictions to suppress without explicitly...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "4bd377824963",
+      "title": "A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding",
+      "url": "https://arxiv.org/abs/2612.04878",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04878v1 Announce Type: new \nAbstract: Existing semantic communication systems are powerful but limited by their task-specific design, requiring costly retraining for new applications and lacking the ability to interpret high-level...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b01a40d799cc",
+      "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+      "url": "https://arxiv.org/abs/2612.04885",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.04885v1 Announce Type: new \nAbstract: Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "2a7db44873d2",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "url": "https://arxiv.org/abs/2612.04372",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04372v1 Announce Type: new \nAbstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "bf44cd62e560",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04420v1 Announce Type: new \nAbstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "6fd37cd6487a",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "url": "https://arxiv.org/abs/2612.04441",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04441v1 Announce Type: new \nAbstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures,...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "c9f0f4697644",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04464v1 Announce Type: new \nAbstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "5f089acfe13c",
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "url": "https://arxiv.org/abs/2612.04470",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04470v1 Announce Type: new \nAbstract: AI agents often run in restricted sessions where some tools must stay off, like a temporary chat without memory or a read-only mode. Banning an attached tool in the prompt often causes models to...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "64e039ef1b18",
+      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "url": "https://arxiv.org/abs/2612.04538",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04538v1 Announce Type: new \nAbstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "f35fe96156a0",
+      "title": "Intelligence as a Resource",
+      "url": "https://arxiv.org/abs/2612.04545",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04545v1 Announce Type: new \nAbstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "b41f08f488b6"
+        ],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "95bbe0302414",
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "url": "https://arxiv.org/abs/2612.04571",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04571v1 Announce Type: new \nAbstract: An LLM agent can report success even when a database update, shell command, or online purchase falls short of the user's request. We introduce TURF (Trajectory Uncertainty via Risk Fusion), a...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "0035b344abc2",
+      "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+      "url": "https://arxiv.org/abs/2612.04583",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04583v1 Announce Type: new \nAbstract: Discrete event systems governed by synchronization and delays are linear in the max-plus algebra, and switched max-plus linear once resource conflicts are resolved. Prior work used this recursion...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "a4d56d7ae4a8",
+      "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+      "url": "https://arxiv.org/abs/2612.04590",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04590v1 Announce Type: new \nAbstract: An assistant asks a tool for a report. The reply is correct, but it does not say whether the tool read the file, joined another request already reading it, or reused an older result. Those are...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "f00931b1946c",
+      "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+      "url": "https://arxiv.org/abs/2612.04593",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04593v1 Announce Type: new \nAbstract: This position paper argues that: \"scholarly communication should transition from static PDFs to Scientific World Models (SWMs).\" Recent advances in foundation models have significantly improved the...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "5d1194f6bc31",
+      "title": "A Game-Integrated On-Device Gaming Assistant",
+      "url": "https://arxiv.org/abs/2612.04595",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04595v1 Announce Type: new \nAbstract: Strategy games layer many complex, interconnected mechanics, resulting in steep learning curves for new players. Traditional onboarding approaches can alleviate some of these learning barriers, but...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9df397627bee",
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "url": "https://arxiv.org/abs/2612.04598",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04598v1 Announce Type: new \nAbstract: Realtime voice agents increasingly support appointment scheduling, grocery orders, and event planning. Reliable deployment requires accurate listening, grounded tool use, state tracking, knowledge...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "3e8ab065723d",
+      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+      "url": "https://arxiv.org/abs/2612.04639",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04639v1 Announce Type: new \nAbstract: Large language model (LLM) agents that revise engineering designs are evaluated against simulators, yet scores rarely state the task demand measured or the budget spent. This paper presents the...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "ea2e88191eae",
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "url": "https://arxiv.org/abs/2612.04688",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.04688v1 Announce Type: new \nAbstract: LLM agents can turn the algorithm from a research paper into working code. Existing paper-to-code systems generate a separate standalone repository for each algorithm, while researchers collect and...",
+      "published": "2026-12-04T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
     {
       "id": "c3257d531a3c",
       "title": "obra /superpowers",

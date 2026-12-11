@@ -1,7 +1,7 @@
 {
   "name": "briefing",
-  "updated": "2026-12-11T01:22:02Z",
-  "count": 642,
+  "updated": "2026-12-11T08:00:39Z",
+  "count": 643,
   "entries": {
     "bf73caeaeacf250e": {
       "v": {
@@ -41086,6 +41086,70 @@
         }
       },
       "_ts": 1796952122
+    },
+    "d6ebb7c1788dbef3": {
+      "v": {
+        "headline": "今日AI速览：学术研究最活跃",
+        "narrative": "今日共收录273篇AI新闻，分类分布：学术研究203篇, 开源项目40篇, 模型发布30篇。热门标签：Agent（64篇）。其中8%的文章有多来源交叉验证。\n\n▸ langbot-app /LangBot：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Sla\n\n▸ mksglu /context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL\n\n▸ forcedotcom /sf-skills：Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce \n\n▸ NousResearch /hermes-agent：The agent that grows with you\n\n▸ hindsightai /hindsight：Hindsight: Agent Memory That Learns",
+        "trends": [],
+        "hot_projects": [
+          {
+            "full_name": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot",
+            "why_hot": "单日832星，Python项目",
+            "stars_today": 832,
+            "total_stars": 22357
+          },
+          {
+            "full_name": "zed-industries/gpui",
+            "url": "https://github.com/zed-industries/gpui",
+            "why_hot": "单日948星，Rust项目",
+            "stars_today": 948,
+            "total_stars": 4891
+          },
+          {
+            "full_name": "PurpleDoubleD/locally-uncensored",
+            "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+            "why_hot": "单日1102星，TypeScript项目",
+            "stars_today": 1102,
+            "total_stars": 7697
+          }
+        ],
+        "key_numbers": [
+          {
+            "label": "文章总数",
+            "value": "273"
+          },
+          {
+            "label": "多源验证率",
+            "value": "8%"
+          },
+          {
+            "label": "GitHub星增",
+            "value": "+6502"
+          }
+        ],
+        "must_read_ids": [
+          "3b662f9e64a3",
+          "1bcf0237559d",
+          "a12a554de577",
+          "978e35c60717",
+          "dbc76199fd74"
+        ],
+        "text": "今日共收录273篇AI新闻，分类分布：学术研究203篇, 开源项目40篇, 模型发布30篇。热门标签：Agent（64篇）。其中8%的文章有多来源交叉验证。",
+        "top_items": [
+          "langbot-app /LangBot",
+          "mksglu /context-mode",
+          "forcedotcom /sf-skills",
+          "NousResearch /hermes-agent",
+          "hindsightai /hindsight"
+        ],
+        "meta": {
+          "total_articles": 273,
+          "multi_source_pct": 8
+        }
+      },
+      "_ts": 1796976039
     }
   }
 }
