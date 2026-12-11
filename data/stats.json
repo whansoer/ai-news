@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-11T08:00:29Z",
-  "total": 273,
+  "updated": "2026-12-11T14:03:25Z",
+  "total": 247,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 24
+      "count": 28
     },
     {
       "name": "Hugging Face",
@@ -38,19 +38,19 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 64
+      "count": 60
     },
     {
       "name": "LLM",
-      "count": 44
+      "count": 40
     },
     {
       "name": "Benchmark",
-      "count": 14
+      "count": 11
     },
     {
       "name": "RAG",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Prompt",
@@ -65,11 +65,15 @@
       "count": 6
     },
     {
-      "name": "Qwen",
-      "count": 6
+      "name": "Claude",
+      "count": 5
     },
     {
       "name": "DeepSeek",
+      "count": 5
+    },
+    {
+      "name": "Qwen",
       "count": 5
     },
     {
@@ -77,23 +81,15 @@
       "count": 5
     },
     {
-      "name": "Claude",
-      "count": 4
-    },
-    {
       "name": "GPT",
       "count": 3
     },
     {
-      "name": "Transformer",
+      "name": "Diffusion",
       "count": 3
     },
     {
       "name": "Meta",
-      "count": 3
-    },
-    {
-      "name": "Diffusion",
       "count": 3
     },
     {
@@ -109,8 +105,16 @@
       "count": 2
     },
     {
+      "name": "Transformer",
+      "count": 2
+    },
+    {
       "name": "API",
       "count": 2
+    },
+    {
+      "name": "开源",
+      "count": 1
     },
     {
       "name": "Anthropic",
@@ -124,11 +128,11 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 203
+      "count": 173
     },
     {
       "name": "开源项目",
-      "count": 40
+      "count": 44
     },
     {
       "name": "模型发布",
@@ -162,16 +166,10 @@
     },
     {
       "date": "12-11",
-      "count": 39
+      "count": 46
     }
   ],
   "top10": [
-    {
-      "id": "3b662f9e64a3",
-      "title": "langbot-app /LangBot",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
     {
       "id": "1bcf0237559d",
       "title": "mksglu /context-mode",
@@ -179,14 +177,20 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "a12a554de577",
-      "title": "forcedotcom /sf-skills",
+      "id": "1a92f63bf14a",
+      "title": "cloudflare /security-audit-skill",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "978e35c60717",
-      "title": "NousResearch /hermes-agent",
+      "id": "3b662f9e64a3",
+      "title": "langbot-app /LangBot",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "b64d7857a339",
+      "title": "KKKKhazix /khazix-skills",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -197,14 +201,8 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "253be66364f5",
-      "title": "XiaomingX /ai-money-maker-handbook",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "c5535432c4b2",
-      "title": "zed-industries /gpui",
+      "id": "a12a554de577",
+      "title": "forcedotcom /sf-skills",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -215,16 +213,22 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "375dabb0faac",
-      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "id": "6af72d02d1f1",
+      "title": "MervinPraison /PraisonAI",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "2a4e2fca2626",
-      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "id": "2526d3aeeaaf",
+      "title": "DietrichGebert /ponytail",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "df5fc9f755c9",
+      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+      "score": 5,
+      "source": "MarkTechPost"
     }
   ]
 }
