@@ -1,7 +1,7 @@
 {
   "name": "briefing",
-  "updated": "2026-12-12T08:08:27Z",
-  "count": 646,
+  "updated": "2026-12-12T14:01:13Z",
+  "count": 647,
   "entries": {
     "bf73caeaeacf250e": {
       "v": {
@@ -41342,6 +41342,70 @@
         }
       },
       "_ts": 1797062907
+    },
+    "883d18146189820e": {
+      "v": {
+        "headline": "今日AI速览：学术研究最活跃",
+        "narrative": "今日共收录245篇AI新闻，分类分布：学术研究171篇, 开源项目44篇, 模型发布30篇。热门标签：Agent（60篇）。其中8%的文章有多来源交叉验证。\n\n▸ mksglu /context-mode：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL\n\n▸ zed-industries /gpui：A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀\n\n▸ langbot-app /LangBot：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Sla\n\n▸ BaaRai /ARTEX：ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin\n\n▸ cloudflare /security-audit-skill：A coding-agent skill for multi-phase security audits with independently verified, machine-readable f",
+        "trends": [],
+        "hot_projects": [
+          {
+            "full_name": "langbot-app/LangBot",
+            "url": "https://github.com/langbot-app/LangBot",
+            "why_hot": "单日926星，Python项目",
+            "stars_today": 926,
+            "total_stars": 23586
+          },
+          {
+            "full_name": "mksglu/context-mode",
+            "url": "https://github.com/mksglu/context-mode",
+            "why_hot": "单日1273星，JavaScript项目",
+            "stars_today": 1273,
+            "total_stars": 37466
+          },
+          {
+            "full_name": "twobirdsfly/Hentai-Park",
+            "url": "https://github.com/twobirdsfly/Hentai-Park",
+            "why_hot": "单日1638星，TypeScript项目",
+            "stars_today": 1638,
+            "total_stars": 9196
+          }
+        ],
+        "key_numbers": [
+          {
+            "label": "文章总数",
+            "value": "245"
+          },
+          {
+            "label": "多源验证率",
+            "value": "8%"
+          },
+          {
+            "label": "GitHub星增",
+            "value": "+8514"
+          }
+        ],
+        "must_read_ids": [
+          "1bcf0237559d",
+          "c5535432c4b2",
+          "3b662f9e64a3",
+          "b38a1040027f",
+          "1a92f63bf14a"
+        ],
+        "text": "今日共收录245篇AI新闻，分类分布：学术研究171篇, 开源项目44篇, 模型发布30篇。热门标签：Agent（60篇）。其中8%的文章有多来源交叉验证。",
+        "top_items": [
+          "mksglu /context-mode",
+          "zed-industries /gpui",
+          "langbot-app /LangBot",
+          "BaaRai /ARTEX",
+          "cloudflare /security-audit-skill"
+        ],
+        "meta": {
+          "total_articles": 245,
+          "multi_source_pct": 8
+        }
+      },
+      "_ts": 1797084073
     }
   }
 }
