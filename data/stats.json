@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-14T06:16:06Z",
-  "total": 279,
+  "updated": "2026-12-14T12:48:00Z",
+  "total": 251,
   "sources": [
     {
       "name": "ArXiv (cs.AI)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "ArXiv (cs.CL)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 29
+      "count": 31
     },
     {
       "name": "Hugging Face",
@@ -38,42 +38,46 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 63
+      "count": 56
     },
     {
       "name": "LLM",
-      "count": 44
+      "count": 39
     },
     {
       "name": "Benchmark",
-      "count": 12
-    },
-    {
-      "name": "RAG",
-      "count": 8
+      "count": 10
     },
     {
       "name": "Google",
       "count": 7
     },
     {
-      "name": "Prompt",
+      "name": "RAG",
       "count": 7
+    },
+    {
+      "name": "Claude",
+      "count": 6
     },
     {
       "name": "Gemini",
       "count": 6
     },
     {
-      "name": "GPT",
+      "name": "OpenAI",
       "count": 6
     },
     {
-      "name": "Claude",
-      "count": 5
+      "name": "Prompt",
+      "count": 6
     },
     {
       "name": "Meta",
+      "count": 5
+    },
+    {
+      "name": "GPT",
       "count": 5
     },
     {
@@ -81,23 +85,15 @@
       "count": 5
     },
     {
-      "name": "OpenAI",
-      "count": 5
-    },
-    {
-      "name": "Qwen",
-      "count": 4
-    },
-    {
       "name": "API",
       "count": 3
     },
     {
-      "name": "Diffusion",
+      "name": "Qwen",
       "count": 3
     },
     {
-      "name": "Embedding",
+      "name": "Diffusion",
       "count": 3
     },
     {
@@ -113,6 +109,10 @@
       "count": 2
     },
     {
+      "name": "Embedding",
+      "count": 2
+    },
+    {
       "name": "Llama",
       "count": 1
     },
@@ -124,11 +124,11 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 204
+      "count": 174
     },
     {
       "name": "开源项目",
-      "count": 45
+      "count": 47
     },
     {
       "name": "模型发布",
@@ -162,13 +162,49 @@
     },
     {
       "date": "12-14",
-      "count": 38
+      "count": 40
     }
   ],
   "top10": [
     {
+      "id": "1c708e2373ce",
+      "title": "heygen-com /hyperframes",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
       "id": "1bcf0237559d",
       "title": "mksglu /context-mode",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "e60f6498c318",
+      "title": "openai /skills",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "7c37d77bb090",
+      "title": "twobirdsfly /Hentai-Park",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "018703fab583",
+      "title": "AlexsJones /llmfit",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "8578f89662f6",
+      "title": "KeygraphHQ /shannon",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "978e35c60717",
+      "title": "NousResearch /hermes-agent",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -185,46 +221,10 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "7c37d77bb090",
-      "title": "twobirdsfly /Hentai-Park",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "8578f89662f6",
-      "title": "KeygraphHQ /shannon",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "018703fab583",
-      "title": "AlexsJones /llmfit",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "978e35c60717",
-      "title": "NousResearch /hermes-agent",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
       "id": "6af72d02d1f1",
       "title": "MervinPraison /PraisonAI",
       "score": 5,
       "source": "GitHub Trending"
-    },
-    {
-      "id": "3931013865b9",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "score": 5,
-      "source": "ArXiv (cs.AI)"
-    },
-    {
-      "id": "5f43663dd3d2",
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "score": 5,
-      "source": "ArXiv (cs.AI)"
     }
   ]
 }
