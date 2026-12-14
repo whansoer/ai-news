@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-13T23:39:31Z",
-  "total": 249,
+  "updated": "2026-12-14T06:16:06Z",
+  "total": 279,
   "sources": [
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "GitHub Trending",
@@ -38,15 +38,15 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 59
+      "count": 63
     },
     {
       "name": "LLM",
-      "count": 41
+      "count": 44
     },
     {
       "name": "Benchmark",
-      "count": 11
+      "count": 12
     },
     {
       "name": "RAG",
@@ -73,6 +73,10 @@
       "count": 5
     },
     {
+      "name": "Meta",
+      "count": 5
+    },
+    {
       "name": "DeepSeek",
       "count": 5
     },
@@ -93,12 +97,12 @@
       "count": 3
     },
     {
-      "name": "Meta",
+      "name": "Embedding",
       "count": 3
     },
     {
-      "name": "Embedding",
-      "count": 3
+      "name": "Anthropic",
+      "count": 2
     },
     {
       "name": "GPU",
@@ -115,16 +119,12 @@
     {
       "name": "开源",
       "count": 1
-    },
-    {
-      "name": "Anthropic",
-      "count": 1
     }
   ],
   "categories": [
     {
       "name": "学术研究",
-      "count": 174
+      "count": 204
     },
     {
       "name": "开源项目",
@@ -136,10 +136,6 @@
     }
   ],
   "dailyTrend": [
-    {
-      "date": "12-07",
-      "count": 32
-    },
     {
       "date": "12-08",
       "count": 40
@@ -162,7 +158,11 @@
     },
     {
       "date": "12-13",
-      "count": 17
+      "count": 9
+    },
+    {
+      "date": "12-14",
+      "count": 38
     }
   ],
   "top10": [
@@ -215,16 +215,16 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "32aa5d71c010",
-      "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "id": "3931013865b9",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "ArXiv (cs.AI)"
     },
     {
-      "id": "bfd72c049839",
-      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "id": "5f43663dd3d2",
+      "title": "LLMs as Automated Trading Strategy Generators",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "ArXiv (cs.AI)"
     }
   ]
 }
