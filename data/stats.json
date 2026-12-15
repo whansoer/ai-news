@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-15T04:48:05Z",
-  "total": 258,
+  "updated": "2026-12-15T12:34:06Z",
+  "total": 292,
   "sources": [
     {
-      "name": "ArXiv (cs.AI)",
-      "count": 75
+      "name": "ArXiv (cs.CL)",
+      "count": 90
     },
     {
-      "name": "ArXiv (cs.CL)",
-      "count": 75
+      "name": "ArXiv (cs.AI)",
+      "count": 90
     },
     {
       "name": "GitHub Trending",
-      "count": 31
+      "count": 33
     },
     {
       "name": "OpenAI",
       "count": 19
     },
     {
-      "name": "Hugging Face",
-      "count": 17
+      "name": "MarkTechPost",
+      "count": 18
     },
     {
-      "name": "MarkTechPost",
-      "count": 16
+      "name": "Hugging Face",
+      "count": 17
     },
     {
       "name": "Google AI",
@@ -38,15 +38,27 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 57
+      "count": 64
     },
     {
       "name": "LLM",
-      "count": 39
+      "count": 46
     },
     {
       "name": "Benchmark",
-      "count": 10
+      "count": 12
+    },
+    {
+      "name": "RAG",
+      "count": 9
+    },
+    {
+      "name": "OpenAI",
+      "count": 7
+    },
+    {
+      "name": "Prompt",
+      "count": 7
     },
     {
       "name": "DeepSeek",
@@ -54,10 +66,6 @@
     },
     {
       "name": "Google",
-      "count": 7
-    },
-    {
-      "name": "RAG",
       "count": 7
     },
     {
@@ -69,24 +77,16 @@
       "count": 6
     },
     {
-      "name": "OpenAI",
+      "name": "GPT",
       "count": 6
     },
     {
-      "name": "Prompt",
-      "count": 6
+      "name": "API",
+      "count": 5
     },
     {
       "name": "Meta",
       "count": 5
-    },
-    {
-      "name": "GPT",
-      "count": 5
-    },
-    {
-      "name": "API",
-      "count": 4
     },
     {
       "name": "Qwen",
@@ -124,11 +124,11 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 176
+      "count": 208
     },
     {
       "name": "开源项目",
-      "count": 48
+      "count": 50
     },
     {
       "name": "模型发布",
@@ -142,7 +142,7 @@
     },
     {
       "date": "12-10",
-      "count": 53
+      "count": 52
     },
     {
       "date": "12-11",
@@ -162,43 +162,19 @@
     },
     {
       "date": "12-15",
-      "count": 8
+      "count": 43
     }
   ],
   "top10": [
     {
+      "id": "c1274a372826",
+      "title": "BitterSecurity /Decepticon",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
       "id": "1c708e2373ce",
       "title": "heygen-com /hyperframes",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "1bcf0237559d",
-      "title": "mksglu /context-mode",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "e60f6498c318",
-      "title": "openai /skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "7c37d77bb090",
-      "title": "twobirdsfly /Hentai-Park",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "018703fab583",
-      "title": "AlexsJones /llmfit",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "8578f89662f6",
-      "title": "KeygraphHQ /shannon",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -209,22 +185,46 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "85178ba60e39",
-      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "id": "7c37d77bb090",
+      "title": "twobirdsfly /Hentai-Park",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "c3257d531a3c",
+      "title": "obra /superpowers",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "1bcf0237559d",
+      "title": "mksglu /context-mode",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "1ae169fb23a9",
+      "title": "mattpocock /skills",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "946e5fbb51d2",
+      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
       "score": 5,
       "source": "MarkTechPost"
     },
     {
-      "id": "ca8574c144c4",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "id": "0dc5e581af6a",
+      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
       "score": 5,
-      "source": "Hugging Face"
+      "source": "MarkTechPost"
     },
     {
-      "id": "384a148c8c34",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "id": "2ffa8e02d18a",
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
       "score": 5,
-      "source": "OpenAI"
+      "source": "ArXiv (cs.CL)"
     }
   ]
 }
