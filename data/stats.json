@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-15T12:34:06Z",
-  "total": 292,
+  "updated": "2026-12-15T18:48:47Z",
+  "total": 263,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 33
+      "count": 30
     },
     {
       "name": "OpenAI",
+      "count": 21
+    },
+    {
+      "name": "Hugging Face",
       "count": 19
     },
     {
       "name": "MarkTechPost",
       "count": 18
-    },
-    {
-      "name": "Hugging Face",
-      "count": 17
     },
     {
       "name": "Google AI",
@@ -38,26 +38,22 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 64
+      "count": 56
     },
     {
       "name": "LLM",
-      "count": 46
+      "count": 40
     },
     {
       "name": "Benchmark",
-      "count": 12
+      "count": 10
     },
     {
       "name": "RAG",
-      "count": 9
+      "count": 8
     },
     {
-      "name": "OpenAI",
-      "count": 7
-    },
-    {
-      "name": "Prompt",
+      "name": "Google",
       "count": 7
     },
     {
@@ -65,15 +61,7 @@
       "count": 7
     },
     {
-      "name": "Google",
-      "count": 7
-    },
-    {
       "name": "Claude",
-      "count": 6
-    },
-    {
-      "name": "Gemini",
       "count": 6
     },
     {
@@ -81,7 +69,15 @@
       "count": 6
     },
     {
-      "name": "API",
+      "name": "OpenAI",
+      "count": 6
+    },
+    {
+      "name": "Gemini",
+      "count": 5
+    },
+    {
+      "name": "Prompt",
       "count": 5
     },
     {
@@ -89,8 +85,8 @@
       "count": 5
     },
     {
-      "name": "Qwen",
-      "count": 3
+      "name": "API",
+      "count": 4
     },
     {
       "name": "Diffusion",
@@ -98,6 +94,10 @@
     },
     {
       "name": "GPU",
+      "count": 2
+    },
+    {
+      "name": "Qwen",
       "count": 2
     },
     {
@@ -124,15 +124,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 208
+      "count": 178
     },
     {
       "name": "开源项目",
-      "count": 50
+      "count": 49
     },
     {
       "name": "模型发布",
-      "count": 34
+      "count": 36
     }
   ],
   "dailyTrend": [
@@ -162,7 +162,7 @@
     },
     {
       "date": "12-15",
-      "count": 43
+      "count": 56
     }
   ],
   "top10": [
@@ -209,22 +209,22 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "946e5fbb51d2",
-      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+      "id": "ef464003f511",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "Hugging Face"
     },
     {
-      "id": "0dc5e581af6a",
-      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "id": "61961e365163",
+      "title": "A more helpful creative agent in Google Flow",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "Google AI"
     },
     {
-      "id": "2ffa8e02d18a",
-      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "id": "37f7608a38e3",
+      "title": "The judgement bubble",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "OpenAI"
     }
   ]
 }
