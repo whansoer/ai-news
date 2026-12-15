@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14T12:59:39Z",
-  "total": 229,
-  "new_count": 22,
+  "updated": "2026-12-15T04:48:14Z",
+  "total": 237,
+  "new_count": 29,
   "items": [
     {
       "id": "1c708e2373ce",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [
         "Claude"
       ],
@@ -37,7 +37,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero...",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [
         "Claude",
         "Gemini",
@@ -68,7 +68,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills Catalog for Codex",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [
         "OpenAI"
       ],
@@ -77,9 +77,11 @@
       "difficulty": "intermediate",
       "narrative_angles": [],
       "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
+        "level": "multi-source",
+        "corroborating_ids": [
+          "384a148c8c34"
+        ],
+        "score": 5
       },
       "title_zh": "openai /skills",
       "summary_zh": "Skills Catalog for Codex",
@@ -95,7 +97,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -118,7 +120,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [
         "LLM"
       ],
@@ -145,7 +147,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [
         "API"
       ],
@@ -172,7 +174,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "The agent that grows with you",
-      "published": "2026-12-14T12:57:41Z",
+      "published": "2026-12-15T04:46:08Z",
       "tags": [
         "Agent"
       ],
@@ -191,6 +193,187 @@
         "Agent"
       ],
       "oneliner": "The agent that grows with you"
+    },
+    {
+      "id": "85178ba60e39",
+      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.\nThe post Best Inference...",
+      "published": "2026-12-15T00:10:03Z",
+      "tags": [
+        "DeepSeek"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "4b5203c14ce9"
+        ],
+        "score": 5
+      },
+      "title_zh": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "summary_zh": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.\nThe post Best Inference...",
+      "tags_zh": [
+        "DeepSeek"
+      ],
+      "oneliner": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, "
+    },
+    {
+      "id": "ca8574c144c4",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face",
+      "category": "oss",
+      "summary": "",
+      "published": "2026-12-14T21:49:44Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "cf7091a60ecb"
+        ],
+        "score": 5
+      },
+      "title_zh": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "384a148c8c34",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "published": "2026-12-14T20:00:00Z",
+      "tags": [
+        "OpenAI"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "e60f6498c318"
+        ],
+        "score": 5
+      },
+      "title_zh": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary_zh": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "tags_zh": [
+        "OpenAI"
+      ],
+      "oneliner": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, des"
+    },
+    {
+      "id": "4b5203c14ce9",
+      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices.\nThe post DeepSeek-V4.1-Flash-1214 Adds Computer...",
+      "published": "2026-12-14T18:23:33Z",
+      "tags": [
+        "DeepSeek"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "85178ba60e39"
+        ],
+        "score": 5
+      },
+      "title_zh": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "summary_zh": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices.\nThe post DeepSeek-V4.1-Flash-1214 Adds Computer...",
+      "tags_zh": [
+        "DeepSeek"
+      ],
+      "oneliner": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and "
+    },
+    {
+      "id": "7f95edc1fb2b",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "published": "2026-12-14T18:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "Meet Skydive",
+      "summary_zh": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "tags_zh": [],
+      "oneliner": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and "
+    },
+    {
+      "id": "6ed95464f460",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "published": "2026-12-14T18:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "Is insurance the answer?",
+      "summary_zh": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "tags_zh": [],
+      "oneliner": "Dean Ball explores how insurers could use independent assessments to price the risk of losing contro"
+    },
+    {
+      "id": "920a014b607f",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "published": "2026-12-14T12:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "Preserving human understanding in the age of superintelligence",
+      "summary_zh": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "tags_zh": [],
+      "oneliner": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue fu"
     },
     {
       "id": "2526d3aeeaaf",
@@ -368,10 +551,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "summary_zh": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physic"
+      "oneliner": ""
     },
     {
       "id": "7c7b2ef447db",
@@ -391,10 +574,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "summary_zh": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing,...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean,"
+      "oneliner": ""
     },
     {
       "id": "99ac5be2c408",
@@ -416,12 +599,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "summary_zh": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model...",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures the"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "b97946915d50",
@@ -441,10 +622,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "summary_zh": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit st"
+      "oneliner": ""
     },
     {
       "id": "32289b1457c7",
@@ -464,10 +645,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "summary_zh": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly"
+      "oneliner": ""
     },
     {
       "id": "93af852a8f65",
@@ -489,12 +670,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "When Should Agents Build Reusable Tools?",
-      "summary_zh": "arXiv:2612.17463v1 Announce Type: new \nAbstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an...",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "arXiv:2612.17463v1 Announce Type: new \nAbstract: Modern agents can improve over time by turning solv"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "9dcfdfd8d496",
@@ -518,12 +697,10 @@
         ],
         "score": 5
       },
-      "title_zh": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "summary_zh": "arXiv:2612.17495v1 Announce Type: new \nAbstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity,...",
-      "tags_zh": [
-        "Meta"
-      ],
-      "oneliner": "arXiv:2612.17495v1 Announce Type: new \nAbstract: Training tool-use agents built on large language mo"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "f00d936b0a3d",
@@ -992,6 +1169,78 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "cd69c02bcf74",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "7acefc725aae",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "24823641bb55",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "published": "2026-12-14T00:00:00Z",
+      "tags": [
+        "Agent",
+        "API"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
       },
       "title_zh": "",
       "summary_zh": "",
@@ -4986,9 +5235,11 @@
       "difficulty": "intermediate",
       "narrative_angles": [],
       "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 6
+        "level": "multi-source",
+        "corroborating_ids": [
+          "ca8574c144c4"
+        ],
+        "score": 5
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5547,57 +5798,6 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "9a0752ca76ac",
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-08T00:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "973675289a8d",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI",
-      "category": "model",
-      "summary": "Abstract intersecting boxes",
-      "published": "2026-12-07T18:00:00Z",
-      "tags": [
-        "Google"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "2baa29c64fd8",
-          "066d4179fe4b"
-        ],
-        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
