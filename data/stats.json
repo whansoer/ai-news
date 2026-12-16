@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T18:48:47Z",
-  "total": 263,
+  "updated": "2026-12-16T03:38:08Z",
+  "total": 264,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -15,16 +15,16 @@
       "count": 30
     },
     {
+      "name": "MarkTechPost",
+      "count": 20
+    },
+    {
       "name": "OpenAI",
-      "count": 21
+      "count": 20
     },
     {
       "name": "Hugging Face",
       "count": 19
-    },
-    {
-      "name": "MarkTechPost",
-      "count": 18
     },
     {
       "name": "Google AI",
@@ -38,7 +38,7 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 56
+      "count": 57
     },
     {
       "name": "LLM",
@@ -124,7 +124,7 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 178
+      "count": 180
     },
     {
       "name": "开源项目",
@@ -132,14 +132,10 @@
     },
     {
       "name": "模型发布",
-      "count": 36
+      "count": 35
     }
   ],
   "dailyTrend": [
-    {
-      "date": "12-09",
-      "count": 44
-    },
     {
       "date": "12-10",
       "count": 52
@@ -162,7 +158,11 @@
     },
     {
       "date": "12-15",
-      "count": 56
+      "count": 49
+    },
+    {
+      "date": "12-16",
+      "count": 9
     }
   ],
   "top10": [
@@ -209,22 +209,22 @@
       "source": "GitHub Trending"
     },
     {
+      "id": "2a17fcb55687",
+      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "1b9697c46eef",
+      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
       "id": "ef464003f511",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "score": 5,
       "source": "Hugging Face"
-    },
-    {
-      "id": "61961e365163",
-      "title": "A more helpful creative agent in Google Flow",
-      "score": 5,
-      "source": "Google AI"
-    },
-    {
-      "id": "37f7608a38e3",
-      "title": "The judgement bubble",
-      "score": 5,
-      "source": "OpenAI"
     }
   ]
 }
