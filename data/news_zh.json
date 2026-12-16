@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:38:16Z",
+  "updated": "2026-12-16T07:41:15Z",
   "total": 20,
   "items": [
     {
@@ -101,11 +101,13 @@
       }
     },
     {
-      "id": "2a17fcb55687",
-      "title_zh": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-      "summary_zh": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.\nThe post Base Labs Releases...",
-      "tags_zh": [],
-      "oneliner": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It sc",
+      "id": "288de14cd370",
+      "title_zh": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "summary_zh": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities...",
+      "tags_zh": [
+        "Transformer"
+      ],
+      "oneliner": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROM",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -113,13 +115,13 @@
       }
     },
     {
-      "id": "1b9697c46eef",
-      "title_zh": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-      "summary_zh": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.\nThe...",
+      "id": "b4534a85ecc8",
+      "title_zh": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "summary_zh": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts...",
       "tags_zh": [
         "Agent"
       ],
-      "oneliner": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DE",
+      "oneliner": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly bec",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -127,13 +129,13 @@
       }
     },
     {
-      "id": "ef464003f511",
-      "title_zh": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary_zh": "",
+      "id": "cb47755ce5fd",
+      "title_zh": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "summary_zh": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor...",
       "tags_zh": [
         "LLM"
       ],
-      "oneliner": "",
+      "oneliner": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments,",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -141,14 +143,80 @@
       }
     },
     {
-      "id": "61961e365163",
-      "title_zh": "A more helpful creative agent in Google Flow",
-      "summary_zh": "a video showing the flow launch film",
+      "id": "fa5ff0a61bcd",
+      "title_zh": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "summary_zh": "arXiv:2612.23283v1 Announce Type: new \nAbstract: Applying large language models (LLMs) to legal applications has significant social implications. While law is a domain that could significantly benefit from recent advances in LLMs, evaluating...",
       "tags_zh": [
-        "Google",
+        "Benchmark"
+      ],
+      "oneliner": "arXiv:2612.23283v1 Announce Type: new \nAbstract: Applying large language models (LLMs) to legal appl",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "cf18f4f65da3",
+      "title_zh": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+      "summary_zh": "arXiv:2612.23415v1 Announce Type: new \nAbstract: Automated International Classification of Diseases (ICD) coding balances precision on common codes with coverage of rare and unseen codes. Supervised discriminative classifiers perform well on...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23415v1 Announce Type: new \nAbstract: Automated International Classification of Diseases ",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "c6adaa68e1ee",
+      "title_zh": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+      "summary_zh": "arXiv:2612.23441v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to...",
+      "tags_zh": [
+        "API"
+      ],
+      "oneliner": "arXiv:2612.23441v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards impr",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "dcbdadcd1243",
+      "title_zh": "Note to Self: Grounded Entity Memory for Conversational ASR",
+      "summary_zh": "arXiv:2612.23471v1 Announce Type: new \nAbstract: Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not. Conversational ASR is open-world: useful entities are unknown in advance and new ones emerge...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23471v1 Announce Type: new \nAbstract: Human listeners adapt to a conversation's recurring",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "1a8f53511b01",
+      "title_zh": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+      "summary_zh": "arXiv:2612.23488v1 Announce Type: new \nAbstract: Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these...",
+      "tags_zh": [
+        "Embedding"
+      ],
+      "oneliner": "arXiv:2612.23488v1 Announce Type: new \nAbstract: Embedding-based retrieval of scientific documents p",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "dfc2a757cef0",
+      "title_zh": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "summary_zh": "arXiv:2612.23508v1 Announce Type: new \nAbstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be...",
+      "tags_zh": [
+        "LLM",
         "Agent"
       ],
-      "oneliner": "a video showing the flow launch film",
+      "oneliner": "arXiv:2612.23508v1 Announce Type: new \nAbstract: Recent advances in large language models (LLMs) hav",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -156,37 +224,13 @@
       }
     },
     {
-      "id": "37f7608a38e3",
-      "title_zh": "The judgement bubble",
-      "summary_zh": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "tags_zh": [],
-      "oneliner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human ju",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "d270f1b1fec6",
-      "title_zh": "Dynamic Weird Machine Programming",
-      "summary_zh": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "tags_zh": [],
-      "oneliner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerabilit",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "2c8b16221969",
-      "title_zh": "How Gemini 4 is helping scientists accelerate their research",
-      "summary_zh": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "id": "0e1853dd6306",
+      "title_zh": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+      "summary_zh": "arXiv:2612.23512v1 Announce Type: new \nAbstract: Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have...",
       "tags_zh": [
-        "Gemini"
+        "RAG"
       ],
-      "oneliner": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue m",
+      "oneliner": "arXiv:2612.23512v1 Announce Type: new \nAbstract: Question answering over long-horizon dialogues is i",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -194,11 +238,11 @@
       }
     },
     {
-      "id": "f2cc550cf54d",
-      "title_zh": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "summary_zh": "",
+      "id": "c32628335de6",
+      "title_zh": "Which Correct Answers Survive Quantisation? Paired Evidence from Ukrainian and English Questions in Small GGUF Language Models",
+      "summary_zh": "arXiv:2612.23549v1 Announce Type: new \nAbstract: Small open language models are often run locally in quantised form, and a developer who replaces a full-precision model by a smaller file wants to know which answers will change. This study...",
       "tags_zh": [],
-      "oneliner": "",
+      "oneliner": "arXiv:2612.23549v1 Announce Type: new \nAbstract: Small open language models are often run locally in",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -206,11 +250,11 @@
       }
     },
     {
-      "id": "d027c1ff9cab",
-      "title_zh": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "summary_zh": "",
+      "id": "8176d2a6a1ae",
+      "title_zh": "Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue",
+      "summary_zh": "arXiv:2612.23558v1 Announce Type: new \nAbstract: Full-duplex speech-to-speech (S2S) dialogue requires dialogue-level semantic processing to remain coordinated with continuous frame-wise generation as conversational evidence evolves. Existing...",
       "tags_zh": [],
-      "oneliner": "",
+      "oneliner": "arXiv:2612.23558v1 Announce Type: new \nAbstract: Full-duplex speech-to-speech (S2S) dialogue require",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -218,50 +262,11 @@
       }
     },
     {
-      "id": "4d213521725e",
-      "title_zh": "How scientists really use AI, according to new data",
-      "summary_zh": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "id": "d4b9f9262289",
+      "title_zh": "VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale",
+      "summary_zh": "arXiv:2612.23568v1 Announce Type: new \nAbstract: Monitoring vaccine discourse at internet scale could help detect emerging narratives and understand shifts in vaccine concerns to inform public health communication. Online vaccine concerns may...",
       "tags_zh": [],
-      "oneliner": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Sci",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "8e10f9bd78b7",
-      "title_zh": "3 things we learned from 60 million AI interactions",
-      "summary_zh": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "tags_zh": [],
-      "oneliner": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "946e5fbb51d2",
-      "title_zh": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-      "summary_zh": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.\nThe post Genmo Introduces Mochi 2: A 45B World Model...",
-      "tags_zh": [],
-      "oneliner": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them z",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "0dc5e581af6a",
-      "title_zh": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-      "summary_zh": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice...",
-      "tags_zh": [
-        "GPT",
-        "OpenAI"
-      ],
-      "oneliner": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the",
+      "oneliner": "arXiv:2612.23568v1 Announce Type: new \nAbstract: Monitoring vaccine discourse at internet scale coul",
       "key_facts": [],
       "notable_quote": {
         "text": "",

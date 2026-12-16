@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T03:38:16Z",
+  "updated": "2026-12-16T07:41:15Z",
   "total": 246,
-  "new_count": 18,
+  "new_count": 47,
   "items": [
     {
       "id": "c1274a372826",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Autonomous Hacking Agent for Red Team",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [
         "Agent"
       ],
@@ -37,7 +37,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [
         "Claude"
       ],
@@ -64,7 +64,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "The agent that grows with you",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [
         "Agent"
       ],
@@ -91,7 +91,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -114,7 +114,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [
         "Agent"
       ],
@@ -141,7 +141,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero...",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [
         "Claude",
         "Gemini",
@@ -172,7 +172,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "published": "2026-12-16T03:36:12Z",
+      "published": "2026-12-16T07:39:10Z",
       "tags": [
         "Agent"
       ],
@@ -181,11 +181,9 @@
       "difficulty": "intermediate",
       "narrative_angles": [],
       "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "e60f6498c318"
-        ],
-        "score": 5
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
       },
       "title_zh": "mattpocock /skills",
       "summary_zh": "Skills for Real Engineers. Straight from my .agents directory.",
@@ -193,6 +191,744 @@
         "Agent"
       ],
       "oneliner": "Skills for Real Engineers. Straight from my .agents directory."
+    },
+    {
+      "id": "288de14cd370",
+      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "url": "https://arxiv.org/abs/2612.23052",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Transformer"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 4
+      },
+      "title_zh": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "summary_zh": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities...",
+      "tags_zh": [
+        "Transformer"
+      ],
+      "oneliner": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROM"
+    },
+    {
+      "id": "b4534a85ecc8",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.23090",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "summary_zh": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts...",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly bec"
+    },
+    {
+      "id": "cb47755ce5fd",
+      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "url": "https://arxiv.org/abs/2612.23275",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "summary_zh": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor...",
+      "tags_zh": [
+        "LLM"
+      ],
+      "oneliner": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments,"
+    },
+    {
+      "id": "fa5ff0a61bcd",
+      "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "url": "https://arxiv.org/abs/2612.23283",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23283v1 Announce Type: new \nAbstract: Applying large language models (LLMs) to legal applications has significant social implications. While law is a domain that could significantly benefit from recent advances in LLMs, evaluating...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "summary_zh": "arXiv:2612.23283v1 Announce Type: new \nAbstract: Applying large language models (LLMs) to legal applications has significant social implications. While law is a domain that could significantly benefit from recent advances in LLMs, evaluating...",
+      "tags_zh": [
+        "Benchmark"
+      ],
+      "oneliner": "arXiv:2612.23283v1 Announce Type: new \nAbstract: Applying large language models (LLMs) to legal appl"
+    },
+    {
+      "id": "cf18f4f65da3",
+      "title": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+      "url": "https://arxiv.org/abs/2612.23415",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23415v1 Announce Type: new \nAbstract: Automated International Classification of Diseases (ICD) coding balances precision on common codes with coverage of rare and unseen codes. Supervised discriminative classifiers perform well on...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "Mind the Gap: A Diagnostic Study of Hybrid ICD Coding",
+      "summary_zh": "arXiv:2612.23415v1 Announce Type: new \nAbstract: Automated International Classification of Diseases (ICD) coding balances precision on common codes with coverage of rare and unseen codes. Supervised discriminative classifiers perform well on...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23415v1 Announce Type: new \nAbstract: Automated International Classification of Diseases "
+    },
+    {
+      "id": "c6adaa68e1ee",
+      "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2612.23441",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23441v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "API"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+      "summary_zh": "arXiv:2612.23441v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards improves the mathematical reasoning of language models, but a reward that only checks whether the final answer is correct gives the model no reason to...",
+      "tags_zh": [
+        "API"
+      ],
+      "oneliner": "arXiv:2612.23441v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards impr"
+    },
+    {
+      "id": "dcbdadcd1243",
+      "title": "Note to Self: Grounded Entity Memory for Conversational ASR",
+      "url": "https://arxiv.org/abs/2612.23471",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23471v1 Announce Type: new \nAbstract: Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not. Conversational ASR is open-world: useful entities are unknown in advance and new ones emerge...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "Note to Self: Grounded Entity Memory for Conversational ASR",
+      "summary_zh": "arXiv:2612.23471v1 Announce Type: new \nAbstract: Human listeners adapt to a conversation's recurring vocabulary as a call unfolds; ASR systems do not. Conversational ASR is open-world: useful entities are unknown in advance and new ones emerge...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23471v1 Announce Type: new \nAbstract: Human listeners adapt to a conversation's recurring"
+    },
+    {
+      "id": "1a8f53511b01",
+      "title": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+      "url": "https://arxiv.org/abs/2612.23488",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23488v1 Announce Type: new \nAbstract: Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Embedding"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
+      "summary_zh": "arXiv:2612.23488v1 Announce Type: new \nAbstract: Embedding-based retrieval of scientific documents powers literature search, recommendation, and reviewer matching. SPECTER2, released in 2023, is still one of the most popular models for these...",
+      "tags_zh": [
+        "Embedding"
+      ],
+      "oneliner": "arXiv:2612.23488v1 Announce Type: new \nAbstract: Embedding-based retrieval of scientific documents p"
+    },
+    {
+      "id": "dfc2a757cef0",
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "url": "https://arxiv.org/abs/2612.23508",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23508v1 Announce Type: new \nAbstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "summary_zh": "arXiv:2612.23508v1 Announce Type: new \nAbstract: Recent advances in large language models (LLMs) have substantially improved agents' ability to solve complex tasks through tool using. However, even an otherwise valid tool-use trajectory can be...",
+      "tags_zh": [
+        "LLM",
+        "Agent"
+      ],
+      "oneliner": "arXiv:2612.23508v1 Announce Type: new \nAbstract: Recent advances in large language models (LLMs) hav"
+    },
+    {
+      "id": "0e1853dd6306",
+      "title": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.23512",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23512v1 Announce Type: new \nAbstract: Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "RAG"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "MemForage: Learning to Forage in Structured Memory via Reinforcement Learning",
+      "summary_zh": "arXiv:2612.23512v1 Announce Type: new \nAbstract: Question answering over long-horizon dialogues is inherently challenging, as it demands tracking information accumulated across thousands of conversational turns. External memory architectures have...",
+      "tags_zh": [
+        "RAG"
+      ],
+      "oneliner": "arXiv:2612.23512v1 Announce Type: new \nAbstract: Question answering over long-horizon dialogues is i"
+    },
+    {
+      "id": "c32628335de6",
+      "title": "Which Correct Answers Survive Quantisation? Paired Evidence from Ukrainian and English Questions in Small GGUF Language Models",
+      "url": "https://arxiv.org/abs/2612.23549",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23549v1 Announce Type: new \nAbstract: Small open language models are often run locally in quantised form, and a developer who replaces a full-precision model by a smaller file wants to know which answers will change. This study...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "Which Correct Answers Survive Quantisation? Paired Evidence from Ukrainian and English Questions in Small GGUF Language Models",
+      "summary_zh": "arXiv:2612.23549v1 Announce Type: new \nAbstract: Small open language models are often run locally in quantised form, and a developer who replaces a full-precision model by a smaller file wants to know which answers will change. This study...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23549v1 Announce Type: new \nAbstract: Small open language models are often run locally in"
+    },
+    {
+      "id": "8176d2a6a1ae",
+      "title": "Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue",
+      "url": "https://arxiv.org/abs/2612.23558",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23558v1 Announce Type: new \nAbstract: Full-duplex speech-to-speech (S2S) dialogue requires dialogue-level semantic processing to remain coordinated with continuous frame-wise generation as conversational evidence evolves. Existing...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue",
+      "summary_zh": "arXiv:2612.23558v1 Announce Type: new \nAbstract: Full-duplex speech-to-speech (S2S) dialogue requires dialogue-level semantic processing to remain coordinated with continuous frame-wise generation as conversational evidence evolves. Existing...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23558v1 Announce Type: new \nAbstract: Full-duplex speech-to-speech (S2S) dialogue require"
+    },
+    {
+      "id": "d4b9f9262289",
+      "title": "VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale",
+      "url": "https://arxiv.org/abs/2612.23568",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23568v1 Announce Type: new \nAbstract: Monitoring vaccine discourse at internet scale could help detect emerging narratives and understand shifts in vaccine concerns to inform public health communication. Online vaccine concerns may...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "VaxCC: Mapping the Evolution of Vaccine Discourse at Internet Scale",
+      "summary_zh": "arXiv:2612.23568v1 Announce Type: new \nAbstract: Monitoring vaccine discourse at internet scale could help detect emerging narratives and understand shifts in vaccine concerns to inform public health communication. Online vaccine concerns may...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.23568v1 Announce Type: new \nAbstract: Monitoring vaccine discourse at internet scale coul"
+    },
+    {
+      "id": "2d3d4927b3f8",
+      "title": "Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores",
+      "url": "https://arxiv.org/abs/2612.23581",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23581v1 Announce Type: new \nAbstract: Small local language models can produce valid-looking records that disagree with benchmark annotations. Signals available at inference were compared for selecting such records for review. First,...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "7f127bf4f6e5",
+      "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+      "url": "https://arxiv.org/abs/2612.23642",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.23642v1 Announce Type: new \nAbstract: Large language models generate fluent long-form answers, but these answers often contain factual errors. Most factuality evaluators decompose a response into atomic claims and verify each claim...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "84d6e10b1978",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "url": "https://arxiv.org/abs/2612.22966",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.22966v1 Announce Type: new \nAbstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 4
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "a301dbcae8f4",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://arxiv.org/abs/2612.22969",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.22969v1 Announce Type: new \nAbstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9adab7c63dc3",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "url": "https://arxiv.org/abs/2612.22981",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.22981v1 Announce Type: new \nAbstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "6464ea19beb2",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "url": "https://arxiv.org/abs/2612.22994",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.22994v1 Announce Type: new \nAbstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9db4a9eff5cb",
+      "title": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+      "url": "https://arxiv.org/abs/2612.22997",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.22997v1 Announce Type: new \nAbstract: A prevailing hypothesis in chain-of-thought (CoT) monitorability, the ability of a monitor to determine whether a model is taking an undesirable action, is that models are more monitorable when...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b30f5fceff2a",
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "url": "https://arxiv.org/abs/2612.23011",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23011v1 Announce Type: new \nAbstract: An AI score alone is not a contract. The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check. We set out an Industrial...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "bdcbefdc3510",
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "url": "https://arxiv.org/abs/2612.23020",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23020v1 Announce Type: new \nAbstract: Much of numerical optimization research develops and evaluates individual algorithms or solver components within fixed problem settings. As a result, continued advances in numerical optimization...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "780f806f09c5",
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "url": "https://arxiv.org/abs/2612.23041",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23041v1 Announce Type: new \nAbstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "fd668a35dc2a",
+      "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+      "url": "https://arxiv.org/abs/2612.23085",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23085v1 Announce Type: new \nAbstract: Most language-model reasoning methods have the model write. We ask how far a frozen 4B decision model, which returns only a calibrated distribution over caller-supplied options and generates no...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "e9ff614fae2b",
+      "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
+      "url": "https://arxiv.org/abs/2612.23123",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23123v1 Announce Type: new \nAbstract: Subliminal learning transfers a behavioral trait from a teacher model to a student model through semantically unrelated data, such as number sequences, but the transfer typically requires more than...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "782c532e26ea",
+      "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+      "url": "https://arxiv.org/abs/2612.23208",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23208v1 Announce Type: new \nAbstract: Fraud systems compress boosted tree ensembles to reduce scoring cost, but analysts can review only a small fraction of incoming transactions. Compression is often assessed by label agreement or the...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "af912c075134",
+      "title": "Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions",
+      "url": "https://arxiv.org/abs/2612.23274",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23274v1 Announce Type: new \nAbstract: In this paper, we focus on qualitative temporal sequences of topological information about constant-size moving regions and on the multi-algebra framework from which it is de- fined. We start by...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "RAG"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "416992ef1c43",
+      "title": "Tractability of Multi-Scale Mereological Relations",
+      "url": "https://arxiv.org/abs/2612.23278",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23278v1 Announce Type: new \nAbstract: In this paper, we formalize multi-scale mereological relations and study the tractability of the satisfiability decision for qualitative constraint networks based on such relations.",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "c55e3cb47926",
+      "title": "Forecasting AI Adoption Across U.S. States",
+      "url": "https://arxiv.org/abs/2612.23309",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23309v1 Announce Type: new \nAbstract: As Artificial Intelligence (AI) adoption expands across sectors, understanding where and how adoption occurs has become an important research and policy question. However, AI adoption forecasting...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "951bb41aa79e",
+      "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+      "url": "https://arxiv.org/abs/2612.23324",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.23324v1 Announce Type: new \nAbstract: AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages...",
+      "published": "2026-12-16T05:00:00Z",
+      "tags": [
+        "Agent",
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "2a17fcb55687",
@@ -212,10 +948,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
-      "summary_zh": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial.\nThe post Base Labs Releases...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It sc"
+      "oneliner": ""
     },
     {
       "id": "1b9697c46eef",
@@ -237,12 +973,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-      "summary_zh": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks.\nThe...",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DE"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "ef464003f511",
@@ -264,11 +998,9 @@
         "corroborating_ids": [],
         "score": 6
       },
-      "title_zh": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "title_zh": "",
       "summary_zh": "",
-      "tags_zh": [
-        "LLM"
-      ],
+      "tags_zh": [],
       "oneliner": ""
     },
     {
@@ -292,13 +1024,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "A more helpful creative agent in Google Flow",
-      "summary_zh": "a video showing the flow launch film",
-      "tags_zh": [
-        "Google",
-        "Agent"
-      ],
-      "oneliner": "a video showing the flow launch film"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "37f7608a38e3",
@@ -318,10 +1047,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "The judgement bubble",
-      "summary_zh": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human ju"
+      "oneliner": ""
     },
     {
       "id": "d270f1b1fec6",
@@ -341,10 +1070,10 @@
         "corroborating_ids": [],
         "score": 9
       },
-      "title_zh": "Dynamic Weird Machine Programming",
-      "summary_zh": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerabilit"
+      "oneliner": ""
     },
     {
       "id": "2c8b16221969",
@@ -366,12 +1095,10 @@
         "corroborating_ids": [],
         "score": 9
       },
-      "title_zh": "How Gemini 4 is helping scientists accelerate their research",
-      "summary_zh": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "tags_zh": [
-        "Gemini"
-      ],
-      "oneliner": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue m"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "f2cc550cf54d",
@@ -391,7 +1118,7 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "title_zh": "",
       "summary_zh": "",
       "tags_zh": [],
       "oneliner": ""
@@ -414,7 +1141,7 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "title_zh": "",
       "summary_zh": "",
       "tags_zh": [],
       "oneliner": ""
@@ -437,10 +1164,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "How scientists really use AI, according to new data",
-      "summary_zh": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Sci"
+      "oneliner": ""
     },
     {
       "id": "8e10f9bd78b7",
@@ -460,10 +1187,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "3 things we learned from 60 million AI interactions",
-      "summary_zh": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G"
+      "oneliner": ""
     },
     {
       "id": "946e5fbb51d2",
@@ -483,10 +1210,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-      "summary_zh": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.\nThe post Genmo Introduces Mochi 2: A 45B World Model...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them z"
+      "oneliner": ""
     },
     {
       "id": "0dc5e581af6a",
@@ -512,13 +1239,10 @@
         ],
         "score": 7
       },
-      "title_zh": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-      "summary_zh": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice...",
-      "tags_zh": [
-        "GPT",
-        "OpenAI"
-      ],
-      "oneliner": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "d059abd9c049",
@@ -1322,11 +2046,10 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "1ae169fb23a9",
           "0dc5e581af6a",
           "384a148c8c34"
         ],
-        "score": 9
+        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5276,739 +5999,6 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "f41a1526c4a3",
-      "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
-      "url": "https://arxiv.org/abs/2612.11742",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11742v1 Announce Type: new \nAbstract: Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs,...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Prompt",
-        "Embedding"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "49f77b5cc28d",
-      "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
-      "url": "https://arxiv.org/abs/2612.11743",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11743v1 Announce Type: new \nAbstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "c68fa326298a",
-      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-      "url": "https://arxiv.org/abs/2612.11744",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11744v1 Announce Type: new \nAbstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call,...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 6
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "84c9c2328614",
-      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-      "url": "https://arxiv.org/abs/2612.11745",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11745v1 Announce Type: new \nAbstract: Decision models answer a typed question in one forward pass and return a probability for every option. I tested one hosted decision model, Jev, ten open decision models and one general-purpose...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "3b9d8aafc28a",
-      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
-      "url": "https://arxiv.org/abs/2612.11747",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11747v1 Announce Type: new \nAbstract: Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "f275da9d3c12",
-      "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
-      "url": "https://arxiv.org/abs/2612.11774",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11774v1 Announce Type: new \nAbstract: When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "2091b1e7b2b7",
-      "title": "Interpretable Specifications for Sequential Refinement of LLM Output",
-      "url": "https://arxiv.org/abs/2612.11784",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11784v1 Announce Type: new \nAbstract: Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "1b824af126c7",
-      "title": "fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija",
-      "url": "https://arxiv.org/abs/2612.11785",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11785v1 Announce Type: new \nAbstract: Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "461cb9165622",
-      "title": "Breadth or Depth? Toward Adaptive Search in Reflective Prompt Optimization",
-      "url": "https://arxiv.org/abs/2612.11786",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11786v1 Announce Type: new \nAbstract: Reflective prompt optimizers combine three potential sources of improvement: generating many feedback-guided prompt candidates, carrying feedback information across rounds, and allowing later...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Prompt"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "fc7afd1416ab",
-      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
-      "url": "https://arxiv.org/abs/2612.11792",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11792v1 Announce Type: new \nAbstract: Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate....",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "5c9fbe8c3c0b",
-      "title": "Coreference Signals in Pretrained Language Model Attention",
-      "url": "https://arxiv.org/abs/2612.11810",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11810v1 Announce Type: new \nAbstract: Coreference can be read from frozen language models through pooled span representations or through attention between mentions. We ask whether attention adds to span representations, in models with...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "948bdcd2f616",
-      "title": "Coding2Anything",
-      "url": "https://arxiv.org/abs/2612.11844",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11844v1 Announce Type: new \nAbstract: Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "c04273821678",
-      "title": "Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning",
-      "url": "https://arxiv.org/abs/2612.11852",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11852v1 Announce Type: new \nAbstract: Chain-of-thought (CoT) prompting treats each reasoning step as causally building on the last, yet the statistical structure of step-level errors remains uncharacterized. We adopt an AR(1)...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "7ef57363407b",
-      "title": "Beyond Reduction: Formalizing Undecidability Via Effective Inseparability",
-      "url": "https://arxiv.org/abs/2612.11972",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11972v1 Announce Type: new \nAbstract: Proving the undecidability of a problem is often most easily accomplished by the method of reduction: provide a computable translation from a known undecidable problem into the one of interest....",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "14899919b44a",
-      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
-      "url": "https://arxiv.org/abs/2612.11982",
-      "source": "ArXiv (cs.CL)",
-      "category": "research",
-      "summary": "arXiv:2612.11982v1 Announce Type: new \nAbstract: LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "827ae29d7540",
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However,...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Benchmark"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "5f1ec060b643",
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "296dd7e0bb51",
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&amp;M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "983654077796",
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11771v1 Announce Type: new \nAbstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "c5e9d87cfcdf",
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11820v1 Announce Type: new \nAbstract: When a large language model proposes any action, a supervisor can decide either to release its current intention, request a revision, or escalate the action to a secondary model. Is it possible for...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "1a77fdf123ff",
-      "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "url": "https://arxiv.org/abs/2612.11826",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11826v1 Announce Type: new \nAbstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "f7e9295135e3",
-      "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
-      "url": "https://arxiv.org/abs/2612.11856",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11856v1 Announce Type: new \nAbstract: Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary,...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Meta"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "faf9b5875933"
-        ],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "5adc6f677a46",
-      "title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "url": "https://arxiv.org/abs/2612.11870",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11870v1 Announce Type: new \nAbstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "0d43c410ca9c",
-      "title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
-      "url": "https://arxiv.org/abs/2612.11929",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11929v1 Announce Type: new \nAbstract: Modern Water Distribution Networks(WDNs) are critical infrastructures with dynamic conditions, and state estimation of these complex distributed network systems is inherently challenging,...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 6
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "1f9f1673c8f6",
-      "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
-      "url": "https://arxiv.org/abs/2612.11933",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11933v1 Announce Type: new \nAbstract: Weight-space programming instills a capability in a trained network by executing a \\emph{weight program} that reads the current weights and returns an update to the weights. Once several programs...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "ace897a81a60",
-      "title": "Debugging Tools for Reward Misalignment",
-      "url": "https://arxiv.org/abs/2612.11961",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11961v1 Announce Type: new \nAbstract: Training a reinforcement learning (RL) agent with a misspecified reward function can induce undesirable behavior, and writing a reward function that fully captures a designer's true objectives is...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "cac6f2fec9ea",
-      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
-      "url": "https://arxiv.org/abs/2612.11965",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11965v1 Announce Type: new \nAbstract: Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "Agent",
-        "Benchmark"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "f726f9f845ca",
-      "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
-      "url": "https://arxiv.org/abs/2612.11970",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11970v1 Announce Type: new \nAbstract: A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate Patch) tests that update using one...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 6
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "72d45cbe37d2",
-      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
-      "url": "https://arxiv.org/abs/2612.11983",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11983v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [
-        "LLM"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "f9f234080268",
-      "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.11986",
-      "source": "ArXiv (cs.AI)",
-      "category": "research",
-      "summary": "arXiv:2612.11986v1 Announce Type: new \nAbstract: Thousands of benchmarks are used to evaluate AI systems and support consequential claims about capabilities and risks. Yet these capabilities and risks are often constructs (i.e., abstract concepts...",
-      "published": "2026-12-09T05:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
       },
       "title_zh": "",
       "summary_zh": "",
