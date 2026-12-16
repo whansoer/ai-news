@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T07:41:05Z",
-  "total": 293,
+  "updated": "2026-12-16T11:18:21Z",
+  "total": 270,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 90
+      "count": 75
     },
     {
       "name": "GitHub Trending",
-      "count": 30
+      "count": 35
     },
     {
       "name": "MarkTechPost",
-      "count": 20
+      "count": 21
     },
     {
       "name": "OpenAI",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Hugging Face",
@@ -38,19 +38,27 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 64
+      "count": 58
     },
     {
       "name": "LLM",
-      "count": 43
-    },
-    {
-      "name": "Benchmark",
-      "count": 12
+      "count": 35
     },
     {
       "name": "RAG",
+      "count": 11
+    },
+    {
+      "name": "Benchmark",
       "count": 10
+    },
+    {
+      "name": "OpenAI",
+      "count": 7
+    },
+    {
+      "name": "Claude",
+      "count": 7
     },
     {
       "name": "Google",
@@ -61,15 +69,7 @@
       "count": 7
     },
     {
-      "name": "Claude",
-      "count": 6
-    },
-    {
       "name": "GPT",
-      "count": 6
-    },
-    {
-      "name": "OpenAI",
       "count": 6
     },
     {
@@ -81,24 +81,20 @@
       "count": 5
     },
     {
-      "name": "Prompt",
-      "count": 5
-    },
-    {
       "name": "Meta",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Transformer",
       "count": 3
     },
     {
-      "name": "Diffusion",
+      "name": "Prompt",
       "count": 3
     },
     {
-      "name": "Embedding",
-      "count": 2
+      "name": "Diffusion",
+      "count": 3
     },
     {
       "name": "GPU",
@@ -107,6 +103,10 @@
     {
       "name": "Qwen",
       "count": 2
+    },
+    {
+      "name": "Embedding",
+      "count": 1
     },
     {
       "name": "Anthropic",
@@ -124,15 +124,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 210
+      "count": 181
     },
     {
       "name": "开源项目",
-      "count": 48
+      "count": 53
     },
     {
       "name": "模型发布",
-      "count": 35
+      "count": 36
     }
   ],
   "dailyTrend": [
@@ -162,13 +162,13 @@
     },
     {
       "date": "12-16",
-      "count": 39
+      "count": 46
     }
   ],
   "top10": [
     {
-      "id": "c1274a372826",
-      "title": "BitterSecurity /Decepticon",
+      "id": "8c9e20fc0efe",
+      "title": "openai /plugins",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -179,26 +179,8 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "978e35c60717",
-      "title": "NousResearch /hermes-agent",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "7c37d77bb090",
-      "title": "twobirdsfly /Hentai-Park",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "c3257d531a3c",
-      "title": "obra /superpowers",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "1bcf0237559d",
-      "title": "mksglu /context-mode",
+      "id": "26ea52d56cf5",
+      "title": "shanraisshan /claude-code-best-practice",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -209,22 +191,40 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "288de14cd370",
-      "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+      "id": "c1274a372826",
+      "title": "BitterSecurity /Decepticon",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "b4534a85ecc8",
-      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "id": "08c5eba970f6",
+      "title": "Zaneris /passenger",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
     },
     {
-      "id": "cb47755ce5fd",
-      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "id": "e7969addf9dd",
+      "title": "jamwithai /production-agentic-rag-course",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "b71d2e6df84c",
+      "title": "vllm-project /vllm-ascend",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "7fdd6ad70b13",
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "978e35c60717",
+      "title": "NousResearch /hermes-agent",
+      "score": 5,
+      "source": "GitHub Trending"
     }
   ]
 }
