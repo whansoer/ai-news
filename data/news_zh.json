@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:00:53Z",
+  "updated": "2026-12-17T15:00:20Z",
   "total": 20,
   "items": [
     {
@@ -17,13 +17,13 @@
       }
     },
     {
-      "id": "1c708e2373ce",
-      "title_zh": "heygen-com /hyperframes",
-      "summary_zh": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "id": "1ae169fb23a9",
+      "title_zh": "mattpocock /skills",
+      "summary_zh": "Skills for Real Engineers. Straight from my .agents directory.",
       "tags_zh": [
-        "Claude"
+        "Agent"
       ],
-      "oneliner": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code,",
+      "oneliner": "Skills for Real Engineers. Straight from my .agents directory.",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -46,13 +46,16 @@
       }
     },
     {
-      "id": "1ae169fb23a9",
-      "title_zh": "mattpocock /skills",
-      "summary_zh": "Skills for Real Engineers. Straight from my .agents directory.",
+      "id": "bccd4b4a288c",
+      "title_zh": "google-gemini /gemini-skills",
+      "summary_zh": "Skills for the Gemini API, SDK and model/agent interactions",
       "tags_zh": [
-        "Agent"
+        "Gemini",
+        "Google",
+        "Agent",
+        "API"
       ],
-      "oneliner": "Skills for Real Engineers. Straight from my .agents directory.",
+      "oneliner": "Skills for the Gemini API, SDK and model/agent interactions",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -60,13 +63,23 @@
       }
     },
     {
-      "id": "c1274a372826",
-      "title_zh": "BitterSecurity /Decepticon",
-      "summary_zh": "Autonomous Hacking Agent for Red Team",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "Autonomous Hacking Agent for Red Team",
+      "id": "09f8f4783352",
+      "title_zh": "commaai /openpilot",
+      "summary_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "tags_zh": [],
+      "oneliner": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system o",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "7fdb3d2f4950",
+      "title_zh": "aquasecurity /trivy",
+      "summary_zh": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "tags_zh": [],
+      "oneliner": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories,",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -88,14 +101,75 @@
       }
     },
     {
-      "id": "e7969addf9dd",
-      "title_zh": "jamwithai /production-agentic-rag-course",
-      "summary_zh": "",
+      "id": "c1274a372826",
+      "title_zh": "BitterSecurity /Decepticon",
+      "summary_zh": "Autonomous Hacking Agent for Red Team",
       "tags_zh": [
-        "Agent",
+        "Agent"
+      ],
+      "oneliner": "Autonomous Hacking Agent for Red Team",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "fb71108c4ac5",
+      "title_zh": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
+      "summary_zh": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR...",
+      "tags_zh": [],
+      "oneliner": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "f5b26058b040",
+      "title_zh": "What artists taught us about creative tools in 2026",
+      "summary_zh": "Scrolling collage of various artistic works",
+      "tags_zh": [],
+      "oneliner": "Scrolling collage of various artistic works",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "b7eb7959dca1",
+      "title_zh": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+      "summary_zh": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.\nThe post TypeSafe AI Releases Jev 1.16...",
+      "tags_zh": [],
+      "oneliner": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. I",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "6b9d882a63f8",
+      "title_zh": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "summary_zh": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.\nThe post Perplexity AI...",
+      "tags_zh": [],
+      "oneliner": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent se",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "07bd899b2d60",
+      "title_zh": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "summary_zh": "arXiv:2612.25259v1 Announce Type: new \nAbstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied to a...",
+      "tags_zh": [
         "RAG"
       ],
-      "oneliner": "",
+      "oneliner": "arXiv:2612.25259v1 Announce Type: new \nAbstract: RAG systems often verify citations only after retri",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -103,25 +177,11 @@
       }
     },
     {
-      "id": "b71d2e6df84c",
-      "title_zh": "vllm-project /vllm-ascend",
-      "summary_zh": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "4423eaba0dcc",
-      "title_zh": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
-      "summary_zh": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.\nThe post Best AI Decision Models in...",
+      "id": "32448365fde7",
+      "title_zh": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "summary_zh": "arXiv:2612.25428v1 Announce Type: new \nAbstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small...",
       "tags_zh": [],
-      "oneliner": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compar",
+      "oneliner": "arXiv:2612.25428v1 Announce Type: new \nAbstract: Open language models are trained mostly on English ",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -129,14 +189,14 @@
       }
     },
     {
-      "id": "62c66f00bb66",
-      "title_zh": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-      "summary_zh": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.\nThe post Google Releases...",
+      "id": "b492249559e4",
+      "title_zh": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "summary_zh": "arXiv:2612.25438v1 Announce Type: new \nAbstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from...",
       "tags_zh": [
-        "Gemini",
-        "Google"
+        "LLM",
+        "Prompt"
       ],
-      "oneliner": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instea",
+      "oneliner": "arXiv:2612.25438v1 Announce Type: new \nAbstract: A later-to-earlier accuracy ratio, termed the Drift",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -144,39 +204,11 @@
       }
     },
     {
-      "id": "cc6d3e1dfc0d",
-      "title_zh": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary_zh": "Gemini Titanium logo on a metallic blue background",
-      "tags_zh": [
-        "Gemini"
-      ],
-      "oneliner": "Gemini Titanium logo on a metallic blue background",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "cb9747854df7",
-      "title_zh": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
-      "summary_zh": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.\nThe post Google Releases Lyria 4: Music Model With Stem...",
-      "tags_zh": [
-        "Google"
-      ],
-      "oneliner": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "0dc695fb327b",
-      "title_zh": "Hugging Face Memo Series",
-      "summary_zh": "",
+      "id": "4ee6b7e00c8d",
+      "title_zh": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
+      "summary_zh": "arXiv:2612.25443v1 Announce Type: new \nAbstract: A deployed named entity recognition (NER) system's misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured from predictions alone. We run several...",
       "tags_zh": [],
-      "oneliner": "",
+      "oneliner": "arXiv:2612.25443v1 Announce Type: new \nAbstract: A deployed named entity recognition (NER) system's ",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -184,13 +216,14 @@
       }
     },
     {
-      "id": "7fdd6ad70b13",
-      "title_zh": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-      "summary_zh": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.\nThe post NVIDIA Releases Nemotron 3.5...",
+      "id": "2d7e1fb91fa6",
+      "title_zh": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "summary_zh": "arXiv:2612.25450v1 Announce Type: new \nAbstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We created a...",
       "tags_zh": [
-        "Agent"
+        "LLM",
+        "Embedding"
       ],
-      "oneliner": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a pro",
+      "oneliner": "arXiv:2612.25450v1 Announce Type: new \nAbstract: Does agreement at an embedded verb location depend ",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -198,25 +231,11 @@
       }
     },
     {
-      "id": "978e35c60717",
-      "title_zh": "NousResearch /hermes-agent",
-      "summary_zh": "The agent that grows with you",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "The agent that grows with you",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "7c37d77bb090",
-      "title_zh": "twobirdsfly /Hentai-Park",
-      "summary_zh": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "id": "7294d4821168",
+      "title_zh": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
+      "summary_zh": "arXiv:2612.25461v1 Announce Type: new \nAbstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning...",
       "tags_zh": [],
-      "oneliner": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client f",
+      "oneliner": "arXiv:2612.25461v1 Announce Type: new \nAbstract: Hybrid reasoning models leave it to the user whethe",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -224,13 +243,13 @@
       }
     },
     {
-      "id": "c3257d531a3c",
-      "title_zh": "obra /superpowers",
-      "summary_zh": "An agentic skills framework & software development methodology that works.",
+      "id": "572d71362cee",
+      "title_zh": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+      "summary_zh": "arXiv:2612.25477v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and...",
       "tags_zh": [
-        "Agent"
+        "Benchmark"
       ],
-      "oneliner": "An agentic skills framework & software development methodology that works.",
+      "oneliner": "arXiv:2612.25477v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated prom",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -238,43 +257,11 @@
       }
     },
     {
-      "id": "1bcf0237559d",
-      "title_zh": "mksglu /context-mode",
-      "summary_zh": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero...",
-      "tags_zh": [
-        "Claude",
-        "Gemini",
-        "Agent"
-      ],
-      "oneliner": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQL",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "288de14cd370",
-      "title_zh": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
-      "summary_zh": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities...",
-      "tags_zh": [
-        "Transformer"
-      ],
-      "oneliner": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROM",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "b4534a85ecc8",
-      "title_zh": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
-      "summary_zh": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts...",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly bec",
+      "id": "eac89cf4a945",
+      "title_zh": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+      "summary_zh": "arXiv:2612.25566v1 Announce Type: new \nAbstract: We describe the Chana (PUCP) submissions to the Puno Quechua ASR shared task at SIMBig 2026. A LoRA-adapted 7B LLM-ASR teacher (yachachiq), trained on gold transcripts, labels extra audio and...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.25566v1 Announce Type: new \nAbstract: We describe the Chana (PUCP) submissions to the Pun",
       "key_facts": [],
       "notable_quote": {
         "text": "",
