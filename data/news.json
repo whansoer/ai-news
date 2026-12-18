@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T20:26:52Z",
-  "total": 240,
-  "new_count": 22,
+  "updated": "2026-12-18T04:25:01Z",
+  "total": 238,
+  "new_count": 21,
   "items": [
     {
       "id": "8c9e20fc0efe",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "OpenAI Plugins",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [
         "OpenAI"
       ],
@@ -39,7 +39,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [
         "Agent"
       ],
@@ -66,7 +66,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [
         "Claude",
         "Agent"
@@ -95,7 +95,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills for the Gemini API, SDK and model/agent interactions",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [
         "Gemini",
         "Google",
@@ -109,10 +109,9 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "68f78e444117",
-          "62c66f00bb66"
+          "68f78e444117"
         ],
-        "score": 7
+        "score": 5
       },
       "title_zh": "google-gemini /gemini-skills",
       "summary_zh": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -131,7 +130,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -154,7 +153,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -177,7 +176,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [
         "Agent"
       ],
@@ -204,7 +203,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Autonomous Hacking Agent for Red Team",
-      "published": "2026-12-17T20:24:50Z",
+      "published": "2026-12-18T04:22:58Z",
       "tags": [
         "Agent"
       ],
@@ -223,6 +222,58 @@
         "Agent"
       ],
       "oneliner": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "id": "7c2d97dd444e",
+      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.\nThe post CopilotKit Releases...",
+      "published": "2026-12-18T02:26:21Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "summary_zh": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.\nThe post CopilotKit Releases...",
+      "tags_zh": [],
+      "oneliner": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed c"
+    },
+    {
+      "id": "757955c213b1",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "category": "oss",
+      "summary": "",
+      "published": "2026-12-17T22:51:03Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "7fdd6ad70b13"
+        ],
+        "score": 5
+      },
+      "title_zh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary_zh": "",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": ""
     },
     {
       "id": "ee648e07b25f",
@@ -495,10 +546,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
-      "summary_zh": "arXiv:2612.25428v1 Announce Type: new \nAbstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.25428v1 Announce Type: new \nAbstract: Open language models are trained mostly on English "
+      "oneliner": ""
     },
     {
       "id": "b492249559e4",
@@ -521,13 +572,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
-      "summary_zh": "arXiv:2612.25438v1 Announce Type: new \nAbstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from...",
-      "tags_zh": [
-        "LLM",
-        "Prompt"
-      ],
-      "oneliner": "arXiv:2612.25438v1 Announce Type: new \nAbstract: A later-to-earlier accuracy ratio, termed the Drift"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "4ee6b7e00c8d",
@@ -1299,11 +1347,10 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "bccd4b4a288c",
           "68f78e444117",
           "cb9747854df7"
         ],
-        "score": 9
+        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
@@ -1465,9 +1512,10 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "757955c213b1",
           "ef464003f511"
         ],
-        "score": 5
+        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5761,100 +5809,6 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "b2d19677b025",
-      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
-      "url": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
-      "source": "MarkTechPost",
-      "category": "research",
-      "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO.\nThe post Sakana AI AutoSim Turns...",
-      "published": "2026-12-11T03:32:19Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "2e7622819152",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-11T00:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "831fea8e766d",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-11T00:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "0dc765870755",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "published": "2026-12-11T00:00:00Z",
-      "tags": [
-        "GPT"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
       },
       "title_zh": "",
       "summary_zh": "",
