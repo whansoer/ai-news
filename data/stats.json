@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-18T04:24:51Z",
-  "total": 261,
+  "updated": "2026-12-18T14:51:14Z",
+  "total": 296,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "GitHub Trending",
-      "count": 30
+      "count": 33
     },
     {
       "name": "MarkTechPost",
-      "count": 22
+      "count": 24
     },
     {
       "name": "Hugging Face",
-      "count": 17
+      "count": 18
     },
     {
       "name": "OpenAI",
-      "count": 17
+      "count": 16
     },
     {
       "name": "Google AI",
@@ -38,23 +38,23 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 53
+      "count": 65
     },
     {
       "name": "LLM",
-      "count": 34
+      "count": 39
     },
     {
       "name": "RAG",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Benchmark",
-      "count": 10
+      "count": 12
     },
     {
       "name": "Google",
-      "count": 7
+      "count": 8
     },
     {
       "name": "Gemini",
@@ -69,24 +69,32 @@
       "count": 5
     },
     {
-      "name": "Claude",
-      "count": 5
-    },
-    {
       "name": "API",
       "count": 5
     },
     {
-      "name": "GPT",
+      "name": "Claude",
       "count": 5
     },
     {
       "name": "Embedding",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Prompt",
+      "count": 5
+    },
+    {
+      "name": "GPT",
       "count": 4
+    },
+    {
+      "name": "GPU",
+      "count": 3
+    },
+    {
+      "name": "Qwen",
+      "count": 2
     },
     {
       "name": "Transformer",
@@ -97,8 +105,8 @@
       "count": 2
     },
     {
-      "name": "GPU",
-      "count": 2
+      "name": "Mistral",
+      "count": 1
     },
     {
       "name": "Anthropic",
@@ -113,10 +121,6 @@
       "count": 1
     },
     {
-      "name": "Qwen",
-      "count": 1
-    },
-    {
       "name": "Diffusion",
       "count": 1
     }
@@ -124,15 +128,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 182
+      "count": 214
     },
     {
       "name": "开源项目",
-      "count": 47
+      "count": 51
     },
     {
       "name": "模型发布",
-      "count": 32
+      "count": 31
     }
   ],
   "dailyTrend": [
@@ -154,7 +158,7 @@
     },
     {
       "date": "12-16",
-      "count": 43
+      "count": 42
     },
     {
       "date": "12-17",
@@ -162,16 +166,10 @@
     },
     {
       "date": "12-18",
-      "count": 9
+      "count": 48
     }
   ],
   "top10": [
-    {
-      "id": "8c9e20fc0efe",
-      "title": "openai /plugins",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
     {
       "id": "1ae169fb23a9",
       "title": "mattpocock /skills",
@@ -179,8 +177,14 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "26ea52d56cf5",
-      "title": "shanraisshan /claude-code-best-practice",
+      "id": "b396c7653e12",
+      "title": "Leonxlnx /cinetic",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "8c9e20fc0efe",
+      "title": "openai /plugins",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -197,34 +201,34 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "7fdb3d2f4950",
-      "title": "aquasecurity /trivy",
+      "id": "26ea52d56cf5",
+      "title": "shanraisshan /claude-code-best-practice",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "08c5eba970f6",
-      "title": "Zaneris /passenger",
+      "id": "c3257d531a3c",
+      "title": "obra /superpowers",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "c1274a372826",
-      "title": "BitterSecurity /Decepticon",
+      "id": "e62dc3fcff83",
+      "title": "unitycatalog /unitycatalog",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "7c2d97dd444e",
-      "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+      "id": "c7ac67186a6f",
+      "title": "fastrepl /anarlog",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "9e9fcab5df8b",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
       "score": 5,
       "source": "MarkTechPost"
-    },
-    {
-      "id": "757955c213b1",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "score": 5,
-      "source": "Hugging Face"
     }
   ]
 }

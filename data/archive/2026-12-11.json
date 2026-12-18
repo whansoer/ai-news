@@ -1,8 +1,426 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-18T04:25:01Z",
-  "total": 4,
+  "updated": "2026-12-18T14:51:24Z",
+  "total": 21,
   "items": [
+    {
+      "id": "df5fc9f755c9",
+      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+      "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.\nThe post Zyphra Releases...",
+      "published": "2026-12-11T12:02:45Z",
+      "tags": [
+        "LLM",
+        "Diffusion"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "253be66364f5",
+      "title": "XiaomingX /ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "published": "2026-12-11T07:58:35Z",
+      "tags": [
+        "RAG"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "375dabb0faac",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "url": "https://arxiv.org/abs/2612.15506",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15506v1 Announce Type: new \nAbstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA),...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "2a4e2fca2626",
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15508v1 Announce Type: new \nAbstract: Every production tool-calling stack validates tool names against a registry, so \"check\n  the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery\n  agent over an...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b8625410b82b",
+      "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+      "url": "https://arxiv.org/abs/2612.15511",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15511v1 Announce Type: new \nAbstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "RAG"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "c26dcdab7b19",
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "url": "https://arxiv.org/abs/2612.15514",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15514v1 Announce Type: new \nAbstract: During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs....",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "8aacbc0cce29",
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "url": "https://arxiv.org/abs/2612.15517",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15517v1 Announce Type: new \nAbstract: Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "85928f8743b9",
+      "title": "Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026",
+      "url": "https://arxiv.org/abs/2612.15518",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15518v1 Announce Type: new \nAbstract: With the FIFA World Cup 2026 now concluded, global focus has shifted from pre-tournament excitement to evaluating the predictive tools that attempted to forecast the tournament. This work...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9b3c8419dca7",
+      "title": "SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.15525",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15525v1 Announce Type: new \nAbstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "23976bab49f6",
+      "title": "Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG",
+      "url": "https://arxiv.org/abs/2612.15528",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15528v1 Announce Type: new \nAbstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "RAG"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "a6f6b48cf88f",
+      "title": "The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is",
+      "url": "https://arxiv.org/abs/2612.15573",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15573v1 Announce Type: new \nAbstract: When an agent writes a note, something has to decide which folder it goes in. Recent work scores that decision with a single accuracy number. We show that number is an average over two very...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b21567897e88",
+      "title": "The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?",
+      "url": "https://arxiv.org/abs/2612.15575",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15575v1 Announce Type: new \nAbstract: Authorship verification (AV) plays a central role in trust and safety applications, where high-stakes decisions and large volumes of text demand both accuracy and efficiency. Yet AV research has...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "e81b8f0c7d08",
+      "title": "Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification",
+      "url": "https://arxiv.org/abs/2612.15576",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15576v1 Announce Type: new \nAbstract: Algerian Darija is a low-resource language for NLP: it has no standardized orthography and is written with a constant mix of Arabic script, French, and arabizi (Latin-script Arabic with digits...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "Transformer"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "d16fb43017a6",
+      "title": "Evaluation of Safety Behavior in Large Audio-Language Models under Linguistic Framing and Acoustic Perturbations",
+      "url": "https://arxiv.org/abs/2612.15578",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15578v1 Announce Type: new \nAbstract: Large audio-language models (LALMs) may respond differently to the same underlying request depending on how it is framed and spoken. However, existing audio-safety evaluations primarily measure...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "fad34936e7cb",
+      "title": "Possible Words: Morphological Productivity of LLM Italian Neologisms",
+      "url": "https://arxiv.org/abs/2612.15722",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15722v1 Announce Type: new \nAbstract: We assess morphological productivity of LLM Italian neologisms in a Reverse Dictionary task, using human evaluation to assess the plausibility of the generated words, in an attempt to correlate...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "a1bdfb8ad35e",
+      "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
+      "url": "https://arxiv.org/abs/2612.15725",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15725v1 Announce Type: new \nAbstract: LLM-based information systems in regulated domains must produce answers that auditors can verify. This calls for claim-level auditing, where each response is split into atomic claims that are...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "2bef1fa2f5ba",
+      "title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
+      "url": "https://arxiv.org/abs/2612.15729",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.15729v1 Announce Type: new \nAbstract: A dialogue judge can identify a factual error yet miss what the user reported about the answer. We tested whether judges follow explicit rules for four observable outcomes in scripted dialogues...",
+      "published": "2026-12-11T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
     {
       "id": "b2d19677b025",
       "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
