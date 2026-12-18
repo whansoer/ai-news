@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T14:51:24Z",
-  "total": 259,
-  "new_count": 58,
+  "updated": "2026-12-18T20:27:25Z",
+  "total": 263,
+  "new_count": 24,
   "items": [
     {
       "id": "1ae169fb23a9",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "Agent"
       ],
@@ -37,7 +37,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "Agent"
       ],
@@ -64,7 +64,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "OpenAI Plugins",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "OpenAI"
       ],
@@ -93,7 +93,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills for the Gemini API, SDK and model/agent interactions",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "Gemini",
         "Google",
@@ -107,8 +107,8 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "9e9fcab5df8b",
-          "68f78e444117"
+          "03c64c58fb9b",
+          "9e9fcab5df8b"
         ],
         "score": 7
       },
@@ -129,7 +129,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -152,7 +152,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "Claude",
         "Agent"
@@ -181,7 +181,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "An agentic skills framework & software development methodology that works.",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "Agent"
       ],
@@ -208,7 +208,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Open, Multi-modal Catalog for Data & AI",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -231,7 +231,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "published": "2026-12-18T14:49:19Z",
+      "published": "2026-12-18T20:25:20Z",
       "tags": [
         "GPU"
       ],
@@ -250,6 +250,39 @@
         "GPU"
       ],
       "oneliner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust"
+    },
+    {
+      "id": "03c64c58fb9b",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "category": "model",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "published": "2026-12-18T16:00:00Z",
+      "tags": [
+        "Google",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "bccd4b4a288c",
+          "9e9fcab5df8b",
+          "68f78e444117"
+        ],
+        "score": 9
+      },
+      "title_zh": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary_zh": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "tags_zh": [
+        "Google",
+        "Agent"
+      ],
+      "oneliner": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemin"
     },
     {
       "id": "9e9fcab5df8b",
@@ -271,6 +304,7 @@
         "level": "multi-source",
         "corroborating_ids": [
           "bccd4b4a288c",
+          "03c64c58fb9b",
           "659b5fc02768",
           "68f78e444117",
           "6cb9980d4f35"
@@ -313,6 +347,33 @@
       "oneliner": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with "
     },
     {
+      "id": "eb26097c6113",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "published": "2026-12-18T11:30:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary_zh": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing ex"
+    },
+    {
       "id": "19c85195825b",
       "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
       "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
@@ -340,6 +401,60 @@
         "Mistral"
       ],
       "oneliner": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B act"
+    },
+    {
+      "id": "f001ab0ca8b9",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published": "2026-12-18T08:00:00Z",
+      "tags": [
+        "GPT"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "How we built Intelligent UI in ChatGPT",
+      "summary_zh": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tags_zh": [
+        "GPT"
+      ],
+      "oneliner": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, "
+    },
+    {
+      "id": "e451cf926491",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "published": "2026-12-18T08:00:00Z",
+      "tags": [
+        "GPT"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary_zh": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tags_zh": [
+        "GPT"
+      ],
+      "oneliner": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while"
     },
     {
       "id": "ebca92d3eca8",
@@ -464,13 +579,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
-      "summary_zh": "arXiv:2612.27409v1 Announce Type: new \nAbstract: Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated...",
-      "tags_zh": [
-        "LLM",
-        "RAG"
-      ],
-      "oneliner": "arXiv:2612.27409v1 Announce Type: new \nAbstract: Large language models (LLMs) can analyze textualize"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "121a20d5bceb",
@@ -494,12 +606,10 @@
         ],
         "score": 5
       },
-      "title_zh": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
-      "summary_zh": "arXiv:2612.27474v1 Announce Type: new \nAbstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act of an LLM directly reading, editing, and...",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.27474v1 Announce Type: new \nAbstract: Recent research has added another skill to the list"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "c539f4485c93",
@@ -519,10 +629,10 @@
         "corroborating_ids": [],
         "score": 6
       },
-      "title_zh": "Keep or Fold? Routed Memory in a Small Speech Encoder, and Two Pitfalls of Small Architecture Comparisons",
-      "summary_zh": "arXiv:2612.27501v1 Announce Type: new \nAbstract: Routed memory lets a sequence layer decide, token by token, whether to keep a token in an exact key-value cache or fold it into a fixed-size recurrent state. We test it in speech recognition with...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.27501v1 Announce Type: new \nAbstract: Routed memory lets a sequence layer decide, token b"
+      "oneliner": ""
     },
     {
       "id": "56259bfd977e",
@@ -542,10 +652,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-      "summary_zh": "arXiv:2612.27532v1 Announce Type: new \nAbstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference cost. Enlarging the context...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.27532v1 Announce Type: new \nAbstract: In a standard agent loop, context grows continuousl"
+      "oneliner": ""
     },
     {
       "id": "7e8db17e78db",
@@ -1224,6 +1334,25 @@
       "oneliner": ""
     },
     {
+      "id": "ec98f1bb126a",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published": "2026-12-18T00:00:00Z",
+      "tags": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
       "id": "757955c213b1",
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -1344,7 +1473,7 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "bccd4b4a288c",
+          "03c64c58fb9b",
           "9e9fcab5df8b",
           "62c66f00bb66"
         ],
@@ -6317,31 +6446,6 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "041adb55434a",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "published": "2026-12-11T19:00:00Z",
-      "tags": [
-        "GPT"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
       },
       "title_zh": "",
       "summary_zh": "",
