@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-20T04:01:34Z",
+  "updated": "2026-12-20T14:14:45Z",
   "total": 20,
   "items": [
+    {
+      "id": "096f75ff35d4",
+      "title_zh": "HiveForensics-AI /knolo-core",
+      "summary_zh": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
     {
       "id": "b396c7653e12",
       "title_zh": "Leonxlnx /cinetic",
@@ -10,6 +24,34 @@
         "Agent"
       ],
       "oneliner": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "dc6cbbda1a8c",
+      "title_zh": "ag-ui-protocol /ag-ui",
+      "summary_zh": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "7d0e9c89c3e6",
+      "title_zh": "1jehuang /jcode",
+      "summary_zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -33,13 +75,43 @@
       }
     },
     {
-      "id": "096f75ff35d4",
-      "title_zh": "HiveForensics-AI /knolo-core",
-      "summary_zh": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "id": "fed9e93b0bd2",
+      "title_zh": "SnailSploit /Claude-Red",
+      "summary_zh": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode,...",
       "tags_zh": [
+        "Claude"
+      ],
+      "oneliner": "claude-red is a curated library of offensive security skills designed for the Claude skills system. ",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "c7ac67186a6f",
+      "title_zh": "fastrepl /anarlog",
+      "summary_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "tags_zh": [
+        "GPU"
+      ],
+      "oneliner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "8180cadb413d",
+      "title_zh": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summary_zh": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs.\nThe post Google Research...",
+      "tags_zh": [
+        "Google",
+        "LLM",
         "Agent"
       ],
-      "oneliner": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable",
+      "oneliner": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes b",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -66,20 +138,6 @@
       "summary_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "tags_zh": [],
       "oneliner": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system o",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "c7ac67186a6f",
-      "title_zh": "fastrepl /anarlog",
-      "summary_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "tags_zh": [
-        "GPU"
-      ],
-      "oneliner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -217,64 +275,6 @@
       "summary_zh": "Open, Multi-modal Catalog for Data & AI",
       "tags_zh": [],
       "oneliner": "Open, Multi-modal Catalog for Data & AI",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "ccdc906b6774",
-      "title_zh": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-      "summary_zh": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.\nThe post Meta Releases Muse...",
-      "tags_zh": [
-        "Meta"
-      ],
-      "oneliner": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks whil",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "03c64c58fb9b",
-      "title_zh": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary_zh": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "tags_zh": [
-        "Google",
-        "Agent"
-      ],
-      "oneliner": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemin",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "9e9fcab5df8b",
-      "title_zh": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
-      "summary_zh": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.\nThe post Google DeepMind...",
-      "tags_zh": [
-        "Google",
-        "Embedding"
-      ],
-      "oneliner": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "e1d56f3fa2b6",
-      "title_zh": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "summary_zh": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.\nThe post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost.",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with ",
       "key_facts": [],
       "notable_quote": {
         "text": "",
