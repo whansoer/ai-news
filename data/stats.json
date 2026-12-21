@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T04:32:13Z",
-  "total": 267,
+  "updated": "2026-12-21T17:46:37Z",
+  "total": 306,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 90
     },
     {
       "name": "GitHub Trending",
-      "count": 31
+      "count": 36
     },
     {
       "name": "MarkTechPost",
@@ -20,11 +20,11 @@
     },
     {
       "name": "OpenAI",
-      "count": 19
+      "count": 22
     },
     {
       "name": "Hugging Face",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Google AI",
@@ -38,11 +38,11 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 66
+      "count": 74
     },
     {
       "name": "LLM",
-      "count": 30
+      "count": 39
     },
     {
       "name": "Benchmark",
@@ -58,6 +58,14 @@
     },
     {
       "name": "Claude",
+      "count": 7
+    },
+    {
+      "name": "OpenAI",
+      "count": 6
+    },
+    {
+      "name": "GPT",
       "count": 6
     },
     {
@@ -65,11 +73,7 @@
       "count": 6
     },
     {
-      "name": "OpenAI",
-      "count": 5
-    },
-    {
-      "name": "GPT",
+      "name": "Prompt",
       "count": 5
     },
     {
@@ -85,15 +89,15 @@
       "count": 4
     },
     {
-      "name": "Prompt",
-      "count": 4
-    },
-    {
       "name": "Meta",
       "count": 3
     },
     {
       "name": "GPU",
+      "count": 2
+    },
+    {
+      "name": "Diffusion",
       "count": 2
     },
     {
@@ -116,15 +120,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 184
+      "count": 214
     },
     {
       "name": "开源项目",
-      "count": 49
+      "count": 55
     },
     {
       "name": "模型发布",
-      "count": 34
+      "count": 37
     }
   ],
   "dailyTrend": [
@@ -154,16 +158,10 @@
     },
     {
       "date": "12-21",
-      "count": 8
+      "count": 47
     }
   ],
   "top10": [
-    {
-      "id": "096f75ff35d4",
-      "title": "HiveForensics-AI /knolo-core",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
     {
       "id": "b396c7653e12",
       "title": "Leonxlnx /cinetic",
@@ -171,26 +169,8 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "dc6cbbda1a8c",
-      "title": "ag-ui-protocol /ag-ui",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "7d0e9c89c3e6",
-      "title": "1jehuang /jcode",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "ff1ceb5a331e",
-      "title": "sickn33 /agentic-awesome-skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "fed9e93b0bd2",
-      "title": "SnailSploit /Claude-Red",
+      "id": "ec9e66be4f03",
+      "title": "openhackai /OpenHack",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -201,22 +181,46 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "e7afd40c788f",
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "id": "3888eecb3f45",
+      "title": "HKUDS /Vibe-Trading",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
     },
     {
-      "id": "ce635343279f",
-      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "id": "2ca86b154494",
+      "title": "NVIDIA /garak",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
     },
     {
-      "id": "8180cadb413d",
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "id": "1b3010101444",
+      "title": "scenario-labs /skills",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "a90d342e2181",
+      "title": "affaan-m /ECC",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "7d0e9c89c3e6",
+      "title": "1jehuang /jcode",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "0c400399be14",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "score": 5,
+      "source": "Hugging Face"
+    },
+    {
+      "id": "6ec55bfb4cfd",
+      "title": "Introducing OpenAI Voyager",
+      "score": 5,
+      "source": "OpenAI"
     }
   ]
 }
