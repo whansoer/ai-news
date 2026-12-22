@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T05:54:27Z",
-  "total": 269,
+  "updated": "2026-12-22T15:43:47Z",
+  "total": 270,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -12,15 +12,15 @@
     },
     {
       "name": "GitHub Trending",
-      "count": 33
+      "count": 34
     },
     {
       "name": "MarkTechPost",
-      "count": 23
+      "count": 22
     },
     {
       "name": "OpenAI",
-      "count": 20
+      "count": 21
     },
     {
       "name": "Hugging Face",
@@ -38,15 +38,15 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 67
+      "count": 70
     },
     {
       "name": "LLM",
-      "count": 36
+      "count": 33
     },
     {
       "name": "Google",
-      "count": 9
+      "count": 10
     },
     {
       "name": "Benchmark",
@@ -54,10 +54,6 @@
     },
     {
       "name": "GPT",
-      "count": 8
-    },
-    {
-      "name": "RAG",
       "count": 8
     },
     {
@@ -69,20 +65,20 @@
       "count": 6
     },
     {
-      "name": "Prompt",
+      "name": "OpenAI",
       "count": 6
     },
     {
-      "name": "OpenAI",
-      "count": 5
-    },
-    {
       "name": "Embedding",
-      "count": 5
+      "count": 6
     },
     {
-      "name": "API",
-      "count": 4
+      "name": "RAG",
+      "count": 6
+    },
+    {
+      "name": "Prompt",
+      "count": 5
     },
     {
       "name": "DeepSeek",
@@ -93,7 +89,19 @@
       "count": 2
     },
     {
+      "name": "API",
+      "count": 2
+    },
+    {
+      "name": "Anthropic",
+      "count": 1
+    },
+    {
       "name": "GPU",
+      "count": 1
+    },
+    {
+      "name": "Fine-tune",
       "count": 1
     },
     {
@@ -116,15 +124,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 183
+      "count": 182
     },
     {
       "name": "开源项目",
-      "count": 51
+      "count": 52
     },
     {
       "name": "模型发布",
-      "count": 35
+      "count": 36
     }
   ],
   "dailyTrend": [
@@ -154,13 +162,49 @@
     },
     {
       "date": "12-22",
-      "count": 8
+      "count": 43
     }
   ],
   "top10": [
     {
+      "id": "1e6d88cc54b7",
+      "title": "NVIDIA /NOCA",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "8cb2696cd213",
+      "title": "deepseek-ai /3FS",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "69c7eb76fe0b",
+      "title": "google /skills",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
       "id": "ff1ceb5a331e",
       "title": "sickn33 /agentic-awesome-skills",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "3888eecb3f45",
+      "title": "HKUDS /Vibe-Trading",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "2ca86b154494",
+      "title": "NVIDIA /garak",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "9cd514d03f14",
+      "title": "alibaba /open-code-review",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -181,42 +225,6 @@
       "title": "fastrepl /anarlog",
       "score": 5,
       "source": "GitHub Trending"
-    },
-    {
-      "id": "3888eecb3f45",
-      "title": "HKUDS /Vibe-Trading",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "2ca86b154494",
-      "title": "NVIDIA /garak",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "1b3010101444",
-      "title": "scenario-labs /skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "a90d342e2181",
-      "title": "affaan-m /ECC",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "7d0e9c89c3e6",
-      "title": "1jehuang /jcode",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "7d88de92a2df",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "score": 5,
-      "source": "Hugging Face"
     }
   ]
 }

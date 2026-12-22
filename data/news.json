@@ -1,8 +1,96 @@
 {
-  "updated": "2026-12-22T05:54:37Z",
-  "total": 216,
-  "new_count": 18,
+  "updated": "2026-12-22T15:43:56Z",
+  "total": 244,
+  "new_count": 54,
   "items": [
+    {
+      "id": "1e6d88cc54b7",
+      "title": "NVIDIA /NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "published": "2026-12-22T15:41:51Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "2ca86b154494",
+          "58b170177d99"
+        ],
+        "score": 7
+      },
+      "title_zh": "NVIDIA /NOCA",
+      "summary_zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w"
+    },
+    {
+      "id": "8cb2696cd213",
+      "title": "deepseek-ai /3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "published": "2026-12-22T15:41:51Z",
+      "tags": [
+        "DeepSeek"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "deepseek-ai /3FS",
+      "summary_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "tags_zh": [
+        "DeepSeek"
+      ],
+      "oneliner": "A high-performance distributed file system designed to address the challenges of AI training and inf"
+    },
+    {
+      "id": "69c7eb76fe0b",
+      "title": "google /skills",
+      "url": "https://github.com/google/skills",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "Agent Skills for Google products and technologies",
+      "published": "2026-12-22T15:41:51Z",
+      "tags": [
+        "Google",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "bccd4b4a288c"
+        ],
+        "score": 5
+      },
+      "title_zh": "google /skills",
+      "summary_zh": "Agent Skills for Google products and technologies",
+      "tags_zh": [
+        "Google",
+        "Agent"
+      ],
+      "oneliner": "Agent Skills for Google products and technologies"
+    },
     {
       "id": "ff1ceb5a331e",
       "title": "sickn33 /agentic-awesome-skills",
@@ -10,7 +98,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "published": "2026-12-22T05:52:31Z",
+      "published": "2026-12-22T15:41:51Z",
       "tags": [
         "Claude",
         "Gemini",
@@ -33,6 +121,96 @@
         "Agent"
       ],
       "oneliner": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c"
+    },
+    {
+      "id": "3888eecb3f45",
+      "title": "HKUDS /Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "published": "2026-12-22T15:41:51Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "HKUDS /Vibe-Trading",
+      "summary_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "id": "2ca86b154494",
+      "title": "NVIDIA /garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "the LLM vulnerability scanner",
+      "published": "2026-12-22T15:41:51Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "1e6d88cc54b7",
+          "58b170177d99"
+        ],
+        "score": 7
+      },
+      "title_zh": "NVIDIA /garak",
+      "summary_zh": "the LLM vulnerability scanner",
+      "tags_zh": [
+        "LLM"
+      ],
+      "oneliner": "the LLM vulnerability scanner"
+    },
+    {
+      "id": "9cd514d03f14",
+      "title": "alibaba /open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
+      "published": "2026-12-22T15:41:51Z",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "alibaba /open-code-review",
+      "summary_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
+      "tags_zh": [
+        "OpenAI",
+        "Anthropic",
+        "LLM",
+        "Agent"
+      ],
+      "oneliner": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: det"
     },
     {
       "id": "b396c7653e12",
@@ -112,62 +290,6 @@
       "oneliner": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust"
     },
     {
-      "id": "3888eecb3f45",
-      "title": "HKUDS /Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "published": "2026-12-22T05:52:31Z",
-      "tags": [
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "HKUDS /Vibe-Trading",
-      "summary_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "\"Vibe-Trading: Your Personal Trading Agent\""
-    },
-    {
-      "id": "2ca86b154494",
-      "title": "NVIDIA /garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "the LLM vulnerability scanner",
-      "published": "2026-12-22T05:52:31Z",
-      "tags": [
-        "LLM"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "58b170177d99"
-        ],
-        "score": 5
-      },
-      "title_zh": "NVIDIA /garak",
-      "summary_zh": "the LLM vulnerability scanner",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "the LLM vulnerability scanner"
-    },
-    {
       "id": "1b3010101444",
       "title": "scenario-labs /skills",
       "url": "https://github.com/scenario-labs/skills",
@@ -224,6 +346,754 @@
       "oneliner": "The agent harness performance optimization system. Skills, instincts, memory, security, and research"
     },
     {
+      "id": "8f8f8c004d13",
+      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.31549",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31549v1 Announce Type: new \nAbstract: Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential,...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "summary_zh": "arXiv:2612.31549v1 Announce Type: new \nAbstract: Large language models (LLMs) present an approach to automate systematic reviews of literature by taking away the burden of manually screening papers and extracting data. Despite their potential,...",
+      "tags_zh": [
+        "LLM",
+        "Agent"
+      ],
+      "oneliner": "arXiv:2612.31549v1 Announce Type: new \nAbstract: Large language models (LLMs) present an approach to"
+    },
+    {
+      "id": "1966507b44b4",
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "url": "https://arxiv.org/abs/2612.31572",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31572v1 Announce Type: new \nAbstract: AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "summary_zh": "arXiv:2612.31572v1 Announce Type: new \nAbstract: AutoResearch agents increasingly run the experimental loop of recommender-systems research: they implement a method, tune it on validation data and report its gain over baselines. Such a report is...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.31572v1 Announce Type: new \nAbstract: AutoResearch agents increasingly run the experiment"
+    },
+    {
+      "id": "4246e7e27866",
+      "title": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
+      "url": "https://arxiv.org/abs/2612.31590",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31590v1 Announce Type: new \nAbstract: AI engineering and formal verification share a doctrine: trust a model only where a machine can check it. We test it in AI-assisted peer review, a practice some venues now conditionally allow. In...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
+      "summary_zh": "arXiv:2612.31590v1 Announce Type: new \nAbstract: AI engineering and formal verification share a doctrine: trust a model only where a machine can check it. We test it in AI-assisted peer review, a practice some venues now conditionally allow. In...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.31590v1 Announce Type: new \nAbstract: AI engineering and formal verification share a doct"
+    },
+    {
+      "id": "2cdc172c27cf",
+      "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.31614",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31614v1 Announce Type: new \nAbstract: Reasoning models now solve olympiad mathematics, yet their answers can change when a problem is reworded or padded with irrelevant text. The AIMO Interpretability Challenge asks whether such...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+      "summary_zh": "arXiv:2612.31614v1 Announce Type: new \nAbstract: Reasoning models now solve olympiad mathematics, yet their answers can change when a problem is reworded or padded with irrelevant text. The AIMO Interpretability Challenge asks whether such...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.31614v1 Announce Type: new \nAbstract: Reasoning models now solve olympiad mathematics, ye"
+    },
+    {
+      "id": "b5767c3e6fb1",
+      "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+      "url": "https://arxiv.org/abs/2612.31619",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31619v1 Announce Type: new \nAbstract: Increasing the number of agents in a multi-agent team is a promising new axis for scaling, but most prior attempts have scaled only proprietary models, making teams costly to run and hard to...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+      "summary_zh": "arXiv:2612.31619v1 Announce Type: new \nAbstract: Increasing the number of agents in a multi-agent team is a promising new axis for scaling, but most prior attempts have scaled only proprietary models, making teams costly to run and hard to...",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "arXiv:2612.31619v1 Announce Type: new \nAbstract: Increasing the number of agents in a multi-agent te"
+    },
+    {
+      "id": "872571f0c77f",
+      "title": "Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training",
+      "url": "https://arxiv.org/abs/2612.31639",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31639v1 Announce Type: new \nAbstract: Preference data based on real-user queries capture how people use language models in various tasks and contexts. Many examples, however, have limited value for post-training in their original form....",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "Beyond Selection: Recycling Noisy Real-World Preference Data for Post-Training",
+      "summary_zh": "arXiv:2612.31639v1 Announce Type: new \nAbstract: Preference data based on real-user queries capture how people use language models in various tasks and contexts. Many examples, however, have limited value for post-training in their original form....",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.31639v1 Announce Type: new \nAbstract: Preference data based on real-user queries capture "
+    },
+    {
+      "id": "7e1f34e3ba5e",
+      "title": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+      "url": "https://arxiv.org/abs/2612.31640",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31640v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+      "summary_zh": "arXiv:2612.31640v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.31640v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce harmful co"
+    },
+    {
+      "id": "6fdc833db3e0",
+      "title": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+      "url": "https://arxiv.org/abs/2612.31653",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31653v1 Announce Type: new \nAbstract: Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
+      "summary_zh": "arXiv:2612.31653v1 Announce Type: new \nAbstract: Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large...",
+      "tags_zh": [
+        "LLM"
+      ],
+      "oneliner": "arXiv:2612.31653v1 Announce Type: new \nAbstract: Idiomatic expressions pose a persistent challenge i"
+    },
+    {
+      "id": "39e79c250c4d",
+      "title": "Unrelated Is Not Opposed: A Signed Scale for Meaning Preservation",
+      "url": "https://arxiv.org/abs/2612.31726",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31726v1 Announce Type: new \nAbstract: Meaning preservation metrics output a non-negative score and cannot represent opposition: MeaningBERT scores \"The price of gas rose this week\" and \"The price of gas fell this week\" at 76.42 out of...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "596cb209123e",
+      "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks",
+      "url": "https://arxiv.org/abs/2612.31735",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31735v1 Announce Type: new \nAbstract: Production Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "7ae84036732d",
+      "title": "The Effect of Data Ordering on Encoder Pre-Training",
+      "url": "https://arxiv.org/abs/2612.31812",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31812v1 Announce Type: new \nAbstract: A fixed pre-training corpus can be shuffled across domains or presented one domain at a time. We study how this choice affects what an encoder retains from each domain and its downstream...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9650fac9bc84",
+      "title": "Latent-R1: Learning Efficient Hybrid Reasoning with Discrete Latent Codes",
+      "url": "https://arxiv.org/abs/2612.31836",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31836v1 Announce Type: new \nAbstract: Chain-of-thought reasoning improves the problem-solving capabilities of large language models (LLMs) at the expense of substantial generation cost. Latent reasoning offers a promising approach to...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b44b04b395cb",
+      "title": "Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing",
+      "url": "https://arxiv.org/abs/2612.31887",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31887v1 Announce Type: new \nAbstract: When a language model edits a human draft, the finished document mostly reflects the human author; the change between versions is where the editor acted. This makes edit-category prediction a...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "384d8f5d70d1",
+      "title": "Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation",
+      "url": "https://arxiv.org/abs/2612.31934",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31934v1 Announce Type: new \nAbstract: Personalized text generation requires large language models (LLMs) to produce responses that reflect individual users' preferences, which are typically inferred from their historical interactions....",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "7aef6381aadb",
+      "title": "Can Your Large Language Model Play Rock Paper Scissors with You?",
+      "url": "https://arxiv.org/abs/2612.31981",
+      "source": "ArXiv (cs.CL)",
+      "category": "research",
+      "summary": "arXiv:2612.31981v1 Announce Type: new \nAbstract: Full-duplex spoken language models can process user speech and generate responses concurrently, but most do not incorporate visual information from the surrounding environment. We propose D2-Omni,...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "9fcd5386513d",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31364v1 Announce Type: new \nAbstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as materials...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "450b3ce98d98",
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "url": "https://arxiv.org/abs/2612.31382",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31382v1 Announce Type: new \nAbstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "25dd21c69453",
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31455v1 Announce Type: new \nAbstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Benchmark"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "6a96fc0bb1c9",
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31466v1 Announce Type: new \nAbstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual curation, focus on incidents...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "008dc132c0cf",
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31511v1 Announce Type: new \nAbstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "bba5e4d4ae52",
+      "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+      "url": "https://arxiv.org/abs/2612.31537",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31537v1 Announce Type: new \nAbstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "d104e8016b81",
+      "title": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+      "url": "https://arxiv.org/abs/2612.31555",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31555v1 Announce Type: new \nAbstract: Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming clinical resources. Existing screening pipelines often rely on...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "596b09d99e12",
+      "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+      "url": "https://arxiv.org/abs/2612.31562",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31562v1 Announce Type: new \nAbstract: Evaluating LLM-based agents in conflict settings requires environments that can simulate adversarial dynamics and imperfect information, as well as frameworks that stress test not just the backbone...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "8442aa36690a",
+      "title": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
+      "url": "https://arxiv.org/abs/2612.31608",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31608v1 Announce Type: new \nAbstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "3239f8ba734e",
+      "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+      "url": "https://arxiv.org/abs/2612.31618",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31618v1 Announce Type: new \nAbstract: DNA barcodes are widely used to assign specimens to taxa, but existing barcode encoders learn embeddings that do not reflect the taxonomic hierarchy. We embed taxonomic labels and DNA barcodes in a...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Embedding"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "5f6aa9b38ed7",
+      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+      "url": "https://arxiv.org/abs/2612.31632",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31632v1 Announce Type: new \nAbstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "50e75c3287ce",
+      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+      "url": "https://arxiv.org/abs/2612.31674",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31674v1 Announce Type: new \nAbstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "8b311b49402f",
+      "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+      "url": "https://arxiv.org/abs/2612.31696",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31696v1 Announce Type: new \nAbstract: Membership inference attacks on language models detect whether a specific text was included in the training data. Fine-tuning on a domain complicates this task: an increase in a token's...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [
+        "LLM",
+        "Fine-tune"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 8
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "a541b620ee10",
+      "title": "Interactions between tree search and task simplification in planning",
+      "url": "https://arxiv.org/abs/2612.31704",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31704v1 Announce Type: new \nAbstract: Humans can flexibly solve novel, complex problems by planning. This involves forming an internal model of a task, reasoning about possibilities in that model, and selecting effective actions....",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "60f880ff28d3",
+      "title": "RIPPLE: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision",
+      "url": "https://arxiv.org/abs/2612.31742",
+      "source": "ArXiv (cs.AI)",
+      "category": "research",
+      "summary": "arXiv:2612.31742v1 Announce Type: new \nAbstract: We study how a language agent improves its own weights in new environments without supervision: no labelled tasks, given verifier, or stronger teacher. Previous recursive improvement methods have...",
+      "published": "2026-12-22T05:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b1d8e2fc810a",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published": "2026-12-22T00:00:00Z",
+      "tags": [
+        "OpenAI"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "6ec55bfb4cfd"
+        ],
+        "score": 5
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
       "id": "7d0e9c89c3e6",
       "title": "1jehuang /jcode",
       "url": "https://github.com/1jehuang/jcode",
@@ -243,12 +1113,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "1jehuang /jcode",
-      "summary_zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "7d88de92a2df",
@@ -268,7 +1136,7 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "title_zh": "",
       "summary_zh": "",
       "tags_zh": [],
       "oneliner": ""
@@ -294,12 +1162,9 @@
         "corroborating_ids": [],
         "score": 6
       },
-      "title_zh": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "title_zh": "",
       "summary_zh": "",
-      "tags_zh": [
-        "Agent",
-        "Prompt"
-      ],
+      "tags_zh": [],
       "oneliner": ""
     },
     {
@@ -322,12 +1187,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "70 of our most helpful tips and prompts of 2026",
-      "summary_zh": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "tags_zh": [
-        "Prompt"
-      ],
-      "oneliner": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D ever"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "6ec55bfb4cfd",
@@ -347,16 +1210,15 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "b1d8e2fc810a",
           "ce635343279f"
         ],
-        "score": 5
+        "score": 7
       },
-      "title_zh": "Introducing OpenAI Voyager",
-      "summary_zh": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "tags_zh": [
-        "OpenAI"
-      ],
-      "oneliner": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in A"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "da1f23461aa4",
@@ -378,12 +1240,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary_zh": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "tags_zh": [
-        "GPT"
-      ],
-      "oneliner": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and mov"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "0b22b90d4ddf",
@@ -403,10 +1263,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "The next generation of game development",
-      "summary_zh": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and bui"
+      "oneliner": ""
     },
     {
       "id": "71a431fbd8e6",
@@ -428,12 +1288,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
-      "summary_zh": "arXiv:2612.29567v1 Announce Type: new \nAbstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion...",
-      "tags_zh": [
-        "Diffusion"
-      ],
-      "oneliner": "arXiv:2612.29567v1 Announce Type: new \nAbstract: Standard autoregressive (AR) decoding generates one"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "0390f4de9d6a",
@@ -455,12 +1313,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "LLMs Judge You Harshly When You Speak Figuratively",
-      "summary_zh": "arXiv:2612.29571v1 Announce Type: new \nAbstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given...",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.29571v1 Announce Type: new \nAbstract: LLMs are increasingly used to judge people and thei"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "e3fa1e8db3f6",
@@ -482,12 +1338,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
-      "summary_zh": "arXiv:2612.29610v1 Announce Type: new \nAbstract: Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry...",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.29610v1 Announce Type: new \nAbstract: Item Response Theory (IRT) is increasingly used to "
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "1d7dfbeff6a9",
@@ -509,12 +1363,10 @@
         "corroborating_ids": [],
         "score": 6
       },
-      "title_zh": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
-      "summary_zh": "arXiv:2612.29724v1 Announce Type: new \nAbstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second...",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.29724v1 Announce Type: new \nAbstract: Routing queries across 22 Scheduled Languages to ty"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "78db3fa7ed01",
@@ -536,12 +1388,10 @@
         "corroborating_ids": [],
         "score": 6
       },
-      "title_zh": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
-      "summary_zh": "arXiv:2612.29853v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures....",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.29853v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used "
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "7dbd5f2c711a",
@@ -1404,9 +2254,10 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "1e6d88cc54b7",
           "2ca86b154494"
         ],
-        "score": 5
+        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
@@ -1526,11 +2377,9 @@
       "difficulty": "intermediate",
       "narrative_angles": [],
       "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "e60f6498c318"
-        ],
-        "score": 5
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
       },
       "title_zh": "",
       "summary_zh": "",
@@ -1558,10 +2407,11 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "69c7eb76fe0b",
           "03c64c58fb9b",
           "9e9fcab5df8b"
         ],
-        "score": 7
+        "score": 9
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5118,172 +5968,6 @@
       "category": "oss",
       "summary": "",
       "published": "2026-12-15T15:47:52Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "d027c1ff9cab",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-15T15:13:08Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 8
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "4d213521725e",
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "source": "Google AI",
-      "category": "model",
-      "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "published": "2026-12-15T15:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "8e10f9bd78b7",
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "source": "Google AI",
-      "category": "model",
-      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-      "published": "2026-12-15T14:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "946e5fbb51d2",
-      "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-      "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-      "source": "MarkTechPost",
-      "category": "research",
-      "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.\nThe post Genmo Introduces Mochi 2: A 45B World Model...",
-      "published": "2026-12-15T12:30:29Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 7
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "0dc5e581af6a",
-      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-      "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-      "source": "MarkTechPost",
-      "category": "research",
-      "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice...",
-      "published": "2026-12-15T11:01:02Z",
-      "tags": [
-        "GPT",
-        "OpenAI"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "e60f6498c318"
-        ],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "d059abd9c049",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "published": "2026-12-15T08:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "59b3a083abc8",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "published": "2026-12-15T06:00:00Z",
       "tags": [],
       "score": 5,
       "relations": [],
