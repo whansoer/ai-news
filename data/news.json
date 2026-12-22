@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T15:43:56Z",
-  "total": 244,
-  "new_count": 54,
+  "updated": "2026-12-22T21:21:22Z",
+  "total": 240,
+  "new_count": 24,
   "items": [
     {
       "id": "1e6d88cc54b7",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "published": "2026-12-22T15:41:51Z",
+      "published": "2026-12-22T21:19:14Z",
       "tags": [
         "Agent"
       ],
@@ -40,7 +40,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "published": "2026-12-22T15:41:51Z",
+      "published": "2026-12-22T21:19:14Z",
       "tags": [
         "DeepSeek"
       ],
@@ -67,7 +67,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Agent Skills for Google products and technologies",
-      "published": "2026-12-22T15:41:51Z",
+      "published": "2026-12-22T21:19:14Z",
       "tags": [
         "Google",
         "Agent"
@@ -90,6 +90,146 @@
         "Agent"
       ],
       "oneliner": "Agent Skills for Google products and technologies"
+    },
+    {
+      "id": "3888eecb3f45",
+      "title": "HKUDS /Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "published": "2026-12-22T21:19:14Z",
+      "tags": [
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "HKUDS /Vibe-Trading",
+      "summary_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "\"Vibe-Trading: Your Personal Trading Agent\""
+    },
+    {
+      "id": "2ca86b154494",
+      "title": "NVIDIA /garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "the LLM vulnerability scanner",
+      "published": "2026-12-22T21:19:14Z",
+      "tags": [
+        "LLM"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "1e6d88cc54b7",
+          "58b170177d99"
+        ],
+        "score": 7
+      },
+      "title_zh": "NVIDIA /garak",
+      "summary_zh": "the LLM vulnerability scanner",
+      "tags_zh": [
+        "LLM"
+      ],
+      "oneliner": "the LLM vulnerability scanner"
+    },
+    {
+      "id": "9cd514d03f14",
+      "title": "alibaba /open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
+      "published": "2026-12-22T21:19:14Z",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "LLM",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "alibaba /open-code-review",
+      "summary_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
+      "tags_zh": [
+        "OpenAI",
+        "Anthropic",
+        "LLM",
+        "Agent"
+      ],
+      "oneliner": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: det"
+    },
+    {
+      "id": "ec9e66be4f03",
+      "title": "openhackai /OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "The #1 Open Source Pentest Harness",
+      "published": "2026-12-22T21:19:14Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "openhackai /OpenHack",
+      "summary_zh": "The #1 Open Source Pentest Harness",
+      "tags_zh": [],
+      "oneliner": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "id": "84e64b8c45ed",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "published": "2026-12-22T19:00:00Z",
+      "tags": [
+        "GPT"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary_zh": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "tags_zh": [
+        "GPT"
+      ],
+      "oneliner": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, imp"
     },
     {
       "id": "ff1ceb5a331e",
@@ -123,42 +263,15 @@
       "oneliner": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c"
     },
     {
-      "id": "3888eecb3f45",
-      "title": "HKUDS /Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "published": "2026-12-22T15:41:51Z",
+      "id": "41c378d804a4",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "published": "2026-12-22T12:00:00Z",
       "tags": [
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "HKUDS /Vibe-Trading",
-      "summary_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "\"Vibe-Trading: Your Personal Trading Agent\""
-    },
-    {
-      "id": "2ca86b154494",
-      "title": "NVIDIA /garak",
-      "url": "https://github.com/NVIDIA/garak",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "the LLM vulnerability scanner",
-      "published": "2026-12-22T15:41:51Z",
-      "tags": [
-        "LLM"
+        "OpenAI"
       ],
       "score": 5,
       "relations": [],
@@ -167,50 +280,17 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "1e6d88cc54b7",
-          "58b170177d99"
+          "b1d8e2fc810a",
+          "6ec55bfb4cfd"
         ],
         "score": 7
       },
-      "title_zh": "NVIDIA /garak",
-      "summary_zh": "the LLM vulnerability scanner",
+      "title_zh": "An update on OpenAI’s approach to safety cases",
+      "summary_zh": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "tags_zh": [
-        "LLM"
+        "OpenAI"
       ],
-      "oneliner": "the LLM vulnerability scanner"
-    },
-    {
-      "id": "9cd514d03f14",
-      "title": "alibaba /open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
-      "published": "2026-12-22T15:41:51Z",
-      "tags": [
-        "OpenAI",
-        "Anthropic",
-        "LLM",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "alibaba /open-code-review",
-      "summary_zh": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
-      "tags_zh": [
-        "OpenAI",
-        "Anthropic",
-        "LLM",
-        "Agent"
-      ],
-      "oneliner": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: det"
+      "oneliner": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams asses"
     },
     {
       "id": "b396c7653e12",
@@ -238,29 +318,6 @@
         "Agent"
       ],
       "oneliner": "Cinematic launch films and motion design from code, directed by your coding agent."
-    },
-    {
-      "id": "ec9e66be4f03",
-      "title": "openhackai /OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "The #1 Open Source Pentest Harness",
-      "published": "2026-12-22T05:52:31Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "openhackai /OpenHack",
-      "summary_zh": "The #1 Open Source Pentest Harness",
-      "tags_zh": [],
-      "oneliner": "The #1 Open Source Pentest Harness"
     },
     {
       "id": "c7ac67186a6f",
@@ -511,10 +568,10 @@
         "corroborating_ids": [],
         "score": 10
       },
-      "title_zh": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
-      "summary_zh": "arXiv:2612.31640v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We...",
+      "title_zh": "",
+      "summary_zh": "",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.31640v1 Announce Type: new \nAbstract: Large language models (LLMs) can produce harmful co"
+      "oneliner": ""
     },
     {
       "id": "6fdc833db3e0",
@@ -536,12 +593,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation",
-      "summary_zh": "arXiv:2612.31653v1 Announce Type: new \nAbstract: Idiomatic expressions pose a persistent challenge in machine translation due to their non-compositional semantics, cultural grounding and contextual dependence. Despite recent advances in large...",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.31653v1 Announce Type: new \nAbstract: Idiomatic expressions pose a persistent challenge i"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "39e79c250c4d",
@@ -1084,9 +1139,10 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "41c378d804a4",
           "6ec55bfb4cfd"
         ],
-        "score": 5
+        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
@@ -1210,10 +1266,11 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "41c378d804a4",
           "b1d8e2fc810a",
           "ce635343279f"
         ],
-        "score": 7
+        "score": 9
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5824,155 +5881,6 @@
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "published": "2026-12-16T00:00:00Z",
       "tags": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "ef464003f511",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-15T18:00:53Z",
-      "tags": [
-        "LLM"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "7fdd6ad70b13"
-        ],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "61961e365163",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI",
-      "category": "model",
-      "summary": "a video showing the flow launch film",
-      "published": "2026-12-15T18:00:00Z",
-      "tags": [
-        "Google",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "cb9747854df7"
-        ],
-        "score": 5
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "37f7608a38e3",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "published": "2026-12-15T18:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "d270f1b1fec6",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "category": "model",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "published": "2026-12-15T18:00:00Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "2c8b16221969",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI",
-      "category": "model",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "published": "2026-12-15T17:30:00Z",
-      "tags": [
-        "Gemini"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "f2cc550cf54d",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face",
-      "category": "oss",
-      "summary": "",
-      "published": "2026-12-15T15:47:52Z",
-      "tags": [],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
       "verification": {
         "level": "single-source",
         "corroborating_ids": [],
