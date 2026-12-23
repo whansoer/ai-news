@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T15:40:59Z",
-  "total": 229,
-  "new_count": 56,
+  "updated": "2026-12-23T21:11:44Z",
+  "total": 230,
+  "new_count": 29,
   "items": [
     {
       "id": "1e6d88cc54b7",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [
         "Agent"
       ],
@@ -40,7 +40,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [
         "DeepSeek"
       ],
@@ -67,7 +67,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Agent Skills for Google products and technologies",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [
         "Google",
         "Agent"
@@ -79,9 +79,10 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
+          "9159bcbcf037",
           "bccd4b4a288c"
         ],
-        "score": 5
+        "score": 7
       },
       "title_zh": "google /skills",
       "summary_zh": "Agent Skills for Google products and technologies",
@@ -92,44 +93,13 @@
       "oneliner": "Agent Skills for Google products and technologies"
     },
     {
-      "id": "ff1ceb5a331e",
-      "title": "sickn33 /agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub Trending",
-      "category": "oss",
-      "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "published": "2026-12-23T15:38:57Z",
-      "tags": [
-        "Claude",
-        "Gemini",
-        "Agent"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 10
-      },
-      "title_zh": "sickn33 /agentic-awesome-skills",
-      "summary_zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "tags_zh": [
-        "Claude",
-        "Gemini",
-        "Agent"
-      ],
-      "oneliner": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c"
-    },
-    {
       "id": "3888eecb3f45",
       "title": "HKUDS /Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [
         "Agent"
       ],
@@ -156,7 +126,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "the LLM vulnerability scanner",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [
         "LLM"
       ],
@@ -186,7 +156,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &...",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [
         "OpenAI",
         "Anthropic",
@@ -219,7 +189,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "The #1 Open Source Pentest Harness",
-      "published": "2026-12-23T15:38:57Z",
+      "published": "2026-12-23T21:09:36Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -234,6 +204,68 @@
       "summary_zh": "The #1 Open Source Pentest Harness",
       "tags_zh": [],
       "oneliner": "The #1 Open Source Pentest Harness"
+    },
+    {
+      "id": "9159bcbcf037",
+      "title": "MengTo /Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "published": "2026-12-23T21:09:36Z",
+      "tags": [
+        "Claude",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "multi-source",
+        "corroborating_ids": [
+          "69c7eb76fe0b"
+        ],
+        "score": 5
+      },
+      "title_zh": "MengTo /Skills",
+      "summary_zh": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "tags_zh": [
+        "Claude",
+        "Agent"
+      ],
+      "oneliner": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At "
+    },
+    {
+      "id": "ff1ceb5a331e",
+      "title": "sickn33 /agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending",
+      "category": "oss",
+      "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "published": "2026-12-23T15:38:57Z",
+      "tags": [
+        "Claude",
+        "Gemini",
+        "Agent"
+      ],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
+      },
+      "title_zh": "sickn33 /agentic-awesome-skills",
+      "summary_zh": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "tags_zh": [
+        "Claude",
+        "Gemini",
+        "Agent"
+      ],
+      "oneliner": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c"
     },
     {
       "id": "58cf8698b30c",
@@ -518,12 +550,10 @@
         "corroborating_ids": [],
         "score": 8
       },
-      "title_zh": "Villanova2: Building Competitive Open LLMs for Five European Languages",
-      "summary_zh": "arXiv:2612.35911v1 Announce Type: new \nAbstract: We present Villanova2, a fully open-source family of language models for English, French, German, Italian and Spanish. The family has two models, both trained from scratch: Villanova2-2B, a dense...",
-      "tags_zh": [
-        "LLM"
-      ],
-      "oneliner": "arXiv:2612.35911v1 Announce Type: new \nAbstract: We present Villanova2, a fully open-source family o"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "2306c46c0588",
@@ -953,6 +983,29 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "b8db9f7af6da",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "model",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "published": "2026-12-23T00:00:00Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 10
       },
       "title_zh": "",
       "summary_zh": "",
@@ -4435,10 +4488,9 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "ebca92d3eca8",
-          "7fdd6ad70b13"
+          "ebca92d3eca8"
         ],
-        "score": 7
+        "score": 5
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5513,10 +5565,9 @@
       "verification": {
         "level": "multi-source",
         "corroborating_ids": [
-          "68f78e444117",
-          "cb9747854df7"
+          "68f78e444117"
         ],
-        "score": 7
+        "score": 5
       },
       "title_zh": "",
       "summary_zh": "",
@@ -5578,31 +5629,6 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 10
-      },
-      "title_zh": "",
-      "summary_zh": "",
-      "tags_zh": [],
-      "oneliner": ""
-    },
-    {
-      "id": "cc6d3e1dfc0d",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI",
-      "category": "model",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "published": "2026-12-16T16:00:00Z",
-      "tags": [
-        "Gemini"
-      ],
-      "score": 5,
-      "relations": [],
-      "difficulty": "intermediate",
-      "narrative_angles": [],
-      "verification": {
-        "level": "single-source",
-        "corroborating_ids": [],
-        "score": 9
       },
       "title_zh": "",
       "summary_zh": "",
