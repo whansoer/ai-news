@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T05:17:25Z",
-  "total": 264,
+  "updated": "2026-12-24T15:35:59Z",
+  "total": 265,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -12,19 +12,19 @@
     },
     {
       "name": "GitHub Trending",
-      "count": 37
+      "count": 38
     },
     {
       "name": "OpenAI",
-      "count": 19
+      "count": 18
+    },
+    {
+      "name": "MarkTechPost",
+      "count": 17
     },
     {
       "name": "Hugging Face",
       "count": 17
-    },
-    {
-      "name": "MarkTechPost",
-      "count": 16
     },
     {
       "name": "Google AI",
@@ -38,11 +38,15 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 67
+      "count": 66
     },
     {
       "name": "LLM",
-      "count": 34
+      "count": 33
+    },
+    {
+      "name": "GPT",
+      "count": 10
     },
     {
       "name": "Google",
@@ -50,22 +54,18 @@
     },
     {
       "name": "Benchmark",
-      "count": 8
-    },
-    {
-      "name": "GPT",
-      "count": 8
+      "count": 9
     },
     {
       "name": "Claude",
       "count": 7
     },
     {
-      "name": "Prompt",
+      "name": "OpenAI",
       "count": 7
     },
     {
-      "name": "OpenAI",
+      "name": "Prompt",
       "count": 6
     },
     {
@@ -73,23 +73,35 @@
       "count": 5
     },
     {
-      "name": "Embedding",
-      "count": 5
+      "name": "Diffusion",
+      "count": 4
     },
     {
       "name": "DeepSeek",
       "count": 4
     },
     {
-      "name": "RAG",
-      "count": 4
-    },
-    {
-      "name": "Diffusion",
+      "name": "Embedding",
       "count": 3
     },
     {
+      "name": "API",
+      "count": 2
+    },
+    {
+      "name": "RAG",
+      "count": 2
+    },
+    {
       "name": "Anthropic",
+      "count": 1
+    },
+    {
+      "name": "Microsoft",
+      "count": 1
+    },
+    {
+      "name": "Transformer",
       "count": 1
     },
     {
@@ -98,10 +110,6 @@
     },
     {
       "name": "Fine-tune",
-      "count": 1
-    },
-    {
-      "name": "API",
       "count": 1
     },
     {
@@ -120,15 +128,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 176
+      "count": 177
     },
     {
       "name": "开源项目",
-      "count": 54
+      "count": 55
     },
     {
       "name": "模型发布",
-      "count": 34
+      "count": 33
     }
   ],
   "dailyTrend": [
@@ -154,53 +162,17 @@
     },
     {
       "date": "12-23",
-      "count": 41
+      "count": 38
     },
     {
       "date": "12-24",
-      "count": 5
+      "count": 45
     }
   ],
   "top10": [
     {
-      "id": "d29312cdd3b3",
-      "title": "mlflow /mlflow",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "7ee4908d4f0b",
-      "title": "dmlc /xgboost",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "6caed060135f",
-      "title": "vllm-project /vllm",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "feb34faf0b30",
-      "title": "n8n-io /n8n",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "6e7bfea2850d",
-      "title": "electron /electron",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "1e6d88cc54b7",
-      "title": "NVIDIA /NOCA",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "8cb2696cd213",
-      "title": "deepseek-ai /3FS",
+      "id": "ab2a47c969d4",
+      "title": "nextlevelbuilder /ui-ux-pro-max-skill",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -211,16 +183,52 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "3888eecb3f45",
-      "title": "HKUDS /Vibe-Trading",
+      "id": "1e6d88cc54b7",
+      "title": "NVIDIA /NOCA",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "2ca86b154494",
-      "title": "NVIDIA /garak",
+      "id": "d37649da1014",
+      "title": "earendil-works /pi",
       "score": 5,
       "source": "GitHub Trending"
+    },
+    {
+      "id": "d7dc32f00be2",
+      "title": "stablyai /orca",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "f4dc7845d5a0",
+      "title": "f /prompts.chat",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "9cd514d03f14",
+      "title": "alibaba /open-code-review",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "a34f11df471c",
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "c05e0b0514e1",
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "57ec5fef90ec",
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "score": 5,
+      "source": "MarkTechPost"
     }
   ]
 }
