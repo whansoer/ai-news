@@ -1,7 +1,72 @@
 {
-  "updated": "2026-12-23T21:11:44Z",
+  "updated": "2026-12-24T05:17:35Z",
   "total": 20,
   "items": [
+    {
+      "id": "d29312cdd3b3",
+      "title_zh": "mlflow /mlflow",
+      "summary_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "tags_zh": [
+        "LLM",
+        "Agent"
+      ],
+      "oneliner": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "7ee4908d4f0b",
+      "title_zh": "dmlc /xgboost",
+      "summary_zh": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "tags_zh": [],
+      "oneliner": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Jav",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "6caed060135f",
+      "title_zh": "vllm-project /vllm",
+      "summary_zh": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "tags_zh": [
+        "LLM"
+      ],
+      "oneliner": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "feb34faf0b30",
+      "title_zh": "n8n-io /n8n",
+      "summary_zh": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "tags_zh": [],
+      "oneliner": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with cus",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "6e7bfea2850d",
+      "title_zh": "electron /electron",
+      "summary_zh": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "tags_zh": [],
+      "oneliner": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
     {
       "id": "1e6d88cc54b7",
       "title_zh": "NVIDIA /NOCA",
@@ -203,66 +268,6 @@
       "summary_zh": "arXiv:2612.35741v1 Announce Type: new \nAbstract: While prior work has produced effective models for detecting cyberbullying content, less attention has been given to identifying the distinct roles: bully, bully assistant, victim, victim defender,...",
       "tags_zh": [],
       "oneliner": "arXiv:2612.35741v1 Announce Type: new \nAbstract: While prior work has produced effective models for ",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "20239506c48a",
-      "title_zh": "Just-in-Time Speculative Decoding",
-      "summary_zh": "arXiv:2612.35758v1 Announce Type: new \nAbstract: Speculative decoding accelerates generation from large language models (LLMs) by using a draft model that iteratively proposes continuations that can be verified in parallel by the target model....",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.35758v1 Announce Type: new \nAbstract: Speculative decoding accelerates generation from la",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "c126b9f56b24",
-      "title_zh": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
-      "summary_zh": "arXiv:2612.35764v1 Announce Type: new \nAbstract: Products that deploy conversational AI for or around minors face a maintenance gap: youth language, trends, and probing behavior can shift quickly, while retraining, blocklists, and hand-tuned...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.35764v1 Announce Type: new \nAbstract: Products that deploy conversational AI for or aroun",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "e9c53c128bee",
-      "title_zh": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
-      "summary_zh": "arXiv:2612.35787v1 Announce Type: new \nAbstract: Language models that carry out long tasks condition on their own earlier answers, mistakes included. When does a model repeat such a mistake? We insert errors into chat histories whose system...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.35787v1 Announce Type: new \nAbstract: Language models that carry out long tasks condition",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "acdcbb20752f",
-      "title_zh": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
-      "summary_zh": "arXiv:2612.35812v1 Announce Type: new \nAbstract: Multilingual LLMs have expanded the reach of useful language technology to hundreds of languages but their effectiveness remains largely defined by the availability of language- and task-specific...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.35812v1 Announce Type: new \nAbstract: Multilingual LLMs have expanded the reach of useful",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "daa4b6661fc0",
-      "title_zh": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
-      "summary_zh": "arXiv:2612.35831v1 Announce Type: new \nAbstract: Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.35831v1 Announce Type: new \nAbstract: Across physics and chess experiments, the expertise",
       "key_facts": [],
       "notable_quote": {
         "text": "",

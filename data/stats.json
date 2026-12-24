@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T21:11:33Z",
-  "total": 258,
+  "updated": "2026-12-24T05:17:25Z",
+  "total": 264,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -12,11 +12,11 @@
     },
     {
       "name": "GitHub Trending",
-      "count": 32
+      "count": 37
     },
     {
       "name": "OpenAI",
-      "count": 18
+      "count": 19
     },
     {
       "name": "Hugging Face",
@@ -38,11 +38,11 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 66
+      "count": 67
     },
     {
       "name": "LLM",
-      "count": 32
+      "count": 34
     },
     {
       "name": "Google",
@@ -124,18 +124,14 @@
     },
     {
       "name": "开源项目",
-      "count": 49
+      "count": 54
     },
     {
       "name": "模型发布",
-      "count": 33
+      "count": 34
     }
   ],
   "dailyTrend": [
-    {
-      "date": "12-17",
-      "count": 48
-    },
     {
       "date": "12-18",
       "count": 47
@@ -158,10 +154,44 @@
     },
     {
       "date": "12-23",
-      "count": 40
+      "count": 41
+    },
+    {
+      "date": "12-24",
+      "count": 5
     }
   ],
   "top10": [
+    {
+      "id": "d29312cdd3b3",
+      "title": "mlflow /mlflow",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "7ee4908d4f0b",
+      "title": "dmlc /xgboost",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "6caed060135f",
+      "title": "vllm-project /vllm",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "feb34faf0b30",
+      "title": "n8n-io /n8n",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "6e7bfea2850d",
+      "title": "electron /electron",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
     {
       "id": "1e6d88cc54b7",
       "title": "NVIDIA /NOCA",
@@ -191,36 +221,6 @@
       "title": "NVIDIA /garak",
       "score": 5,
       "source": "GitHub Trending"
-    },
-    {
-      "id": "9cd514d03f14",
-      "title": "alibaba /open-code-review",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "ec9e66be4f03",
-      "title": "openhackai /OpenHack",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "9159bcbcf037",
-      "title": "MengTo /Skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "ff1ceb5a331e",
-      "title": "sickn33 /agentic-awesome-skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "58cf8698b30c",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "score": 5,
-      "source": "ArXiv (cs.CL)"
     }
   ]
 }
