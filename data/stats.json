@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T05:00:58Z",
-  "total": 261,
+  "updated": "2026-12-25T15:37:09Z",
+  "total": 255,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
@@ -12,15 +12,15 @@
     },
     {
       "name": "GitHub Trending",
-      "count": 38
+      "count": 37
     },
     {
       "name": "OpenAI",
-      "count": 17
+      "count": 15
     },
     {
       "name": "Hugging Face",
-      "count": 17
+      "count": 15
     },
     {
       "name": "Google AI",
@@ -28,7 +28,7 @@
     },
     {
       "name": "MarkTechPost",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Synced",
@@ -38,14 +38,14 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 66
+      "count": 59
     },
     {
       "name": "LLM",
-      "count": 33
+      "count": 30
     },
     {
-      "name": "GPT",
+      "name": "Benchmark",
       "count": 10
     },
     {
@@ -53,20 +53,24 @@
       "count": 9
     },
     {
-      "name": "Benchmark",
+      "name": "GPT",
       "count": 9
     },
     {
       "name": "Claude",
-      "count": 7
+      "count": 8
     },
     {
       "name": "OpenAI",
       "count": 7
     },
     {
+      "name": "DeepSeek",
+      "count": 5
+    },
+    {
       "name": "Prompt",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Gemini",
@@ -74,10 +78,6 @@
     },
     {
       "name": "Diffusion",
-      "count": 4
-    },
-    {
-      "name": "DeepSeek",
       "count": 4
     },
     {
@@ -89,11 +89,11 @@
       "count": 2
     },
     {
-      "name": "RAG",
-      "count": 2
+      "name": "Anthropic",
+      "count": 1
     },
     {
-      "name": "Anthropic",
+      "name": "RAG",
       "count": 1
     },
     {
@@ -128,15 +128,15 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 174
+      "count": 173
     },
     {
       "name": "开源项目",
-      "count": 55
+      "count": 52
     },
     {
       "name": "模型发布",
-      "count": 32
+      "count": 30
     }
   ],
   "dailyTrend": [
@@ -162,47 +162,17 @@
     },
     {
       "date": "12-24",
-      "count": 38
+      "count": 37
     },
     {
       "date": "12-25",
-      "count": 7
+      "count": 40
     }
   ],
   "top10": [
     {
-      "id": "ab2a47c969d4",
-      "title": "nextlevelbuilder /ui-ux-pro-max-skill",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "69c7eb76fe0b",
-      "title": "google /skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "1e6d88cc54b7",
-      "title": "NVIDIA /NOCA",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "d37649da1014",
-      "title": "earendil-works /pi",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "d7dc32f00be2",
-      "title": "stablyai /orca",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "f4dc7845d5a0",
-      "title": "f /prompts.chat",
+      "id": "0b7e73ee563e",
+      "title": "ccch1mneyyy /dsh-Go",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -213,22 +183,52 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "a34f11df471c",
-      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "id": "d29312cdd3b3",
+      "title": "mlflow /mlflow",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
     },
     {
-      "id": "c05e0b0514e1",
-      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "id": "ab2a47c969d4",
+      "title": "nextlevelbuilder /ui-ux-pro-max-skill",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
     },
     {
-      "id": "57ec5fef90ec",
-      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "id": "1487f491e0bf",
+      "title": "pydantic /monty",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "ec7438cc9b7d",
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "score": 5,
+      "source": "ArXiv (cs.CL)"
+    },
+    {
+      "id": "e5d6df78c171",
+      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+      "score": 5,
+      "source": "ArXiv (cs.CL)"
+    },
+    {
+      "id": "d5cd616d0297",
+      "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation",
+      "score": 5,
+      "source": "ArXiv (cs.CL)"
+    },
+    {
+      "id": "fabc27bae3d2",
+      "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
+      "score": 5,
+      "source": "ArXiv (cs.CL)"
+    },
+    {
+      "id": "90a52d5ac89f",
+      "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+      "score": 5,
+      "source": "ArXiv (cs.CL)"
     }
   ]
 }
