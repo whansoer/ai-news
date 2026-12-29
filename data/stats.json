@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T06:19:42Z",
+  "updated": "2026-12-29T16:22:36Z",
   "total": 222,
   "sources": [
     {
@@ -38,23 +38,19 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 51
+      "count": 50
     },
     {
       "name": "LLM",
-      "count": 22
+      "count": 21
     },
     {
       "name": "Benchmark",
-      "count": 10
+      "count": 11
     },
     {
       "name": "GPT",
       "count": 9
-    },
-    {
-      "name": "Claude",
-      "count": 6
     },
     {
       "name": "Google",
@@ -63,6 +59,10 @@
     {
       "name": "OpenAI",
       "count": 6
+    },
+    {
+      "name": "Claude",
+      "count": 5
     },
     {
       "name": "Gemini",
@@ -81,7 +81,15 @@
       "count": 3
     },
     {
+      "name": "GPU",
+      "count": 3
+    },
+    {
       "name": "Diffusion",
+      "count": 3
+    },
+    {
+      "name": "RAG",
       "count": 2
     },
     {
@@ -93,11 +101,11 @@
       "count": 1
     },
     {
-      "name": "Anthropic",
+      "name": "Meta",
       "count": 1
     },
     {
-      "name": "RAG",
+      "name": "Anthropic",
       "count": 1
     },
     {
@@ -106,14 +114,6 @@
     },
     {
       "name": "Transformer",
-      "count": 1
-    },
-    {
-      "name": "GPU",
-      "count": 1
-    },
-    {
-      "name": "Fine-tune",
       "count": 1
     },
     {
@@ -162,13 +162,19 @@
     },
     {
       "date": "12-29",
-      "count": 9
+      "count": 43
     }
   ],
   "top10": [
     {
       "id": "5b5da3d72e6c",
       "title": "0x0funky /agent-sprite-forge",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "c1274a372826",
+      "title": "BitterSecurity /Decepticon",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -185,20 +191,14 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "c1274a372826",
-      "title": "BitterSecurity /Decepticon",
+      "id": "3e548f05b945",
+      "title": "shinyobjectz /raea",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "73717d6489b4",
-      "title": "lusor-ai /lusor",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "e97d3d71d693",
-      "title": "yushui2022 /Moltskin-Browser",
+      "id": "d7078bd14038",
+      "title": "infiniflow /ragflow",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -209,22 +209,22 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "0882c05ca703",
-      "title": "opendatalab /MinerU",
+      "id": "1ae169fb23a9",
+      "title": "mattpocock /skills",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "4b54eebf689c",
-      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+      "id": "be8acfaf1118",
+      "title": "pbakaus /impeccable",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
     },
     {
-      "id": "826dcbe249df",
-      "title": "What Is a Token Factory? How It Works, Costs and Limits",
+      "id": "73717d6489b4",
+      "title": "lusor-ai /lusor",
       "score": 5,
-      "source": "MarkTechPost"
+      "source": "GitHub Trending"
     }
   ]
 }
