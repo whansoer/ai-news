@@ -1,18 +1,22 @@
 {
-  "updated": "2026-12-30T05:26:34Z",
-  "total": 253,
+  "updated": "2026-12-30T15:57:28Z",
+  "total": 226,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 60
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 60
     },
     {
       "name": "GitHub Trending",
-      "count": 35
+      "count": 36
+    },
+    {
+      "name": "MarkTechPost",
+      "count": 15
     },
     {
       "name": "Google AI",
@@ -27,10 +31,6 @@
       "count": 15
     },
     {
-      "name": "MarkTechPost",
-      "count": 13
-    },
-    {
       "name": "Synced",
       "count": 10
     }
@@ -38,23 +38,27 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 58
+      "count": 54
     },
     {
       "name": "LLM",
-      "count": 28
+      "count": 25
     },
     {
       "name": "Benchmark",
-      "count": 11
+      "count": 10
     },
     {
       "name": "GPT",
       "count": 9
     },
     {
+      "name": "Claude",
+      "count": 6
+    },
+    {
       "name": "Prompt",
-      "count": 8
+      "count": 6
     },
     {
       "name": "Google",
@@ -65,10 +69,6 @@
       "count": 6
     },
     {
-      "name": "Claude",
-      "count": 5
-    },
-    {
       "name": "Gemini",
       "count": 5
     },
@@ -77,15 +77,11 @@
       "count": 5
     },
     {
-      "name": "Diffusion",
-      "count": 4
-    },
-    {
-      "name": "API",
+      "name": "GPU",
       "count": 3
     },
     {
-      "name": "GPU",
+      "name": "Diffusion",
       "count": 3
     },
     {
@@ -93,12 +89,16 @@
       "count": 2
     },
     {
-      "name": "Embedding",
+      "name": "Qwen",
       "count": 2
     },
     {
-      "name": "开源",
-      "count": 1
+      "name": "API",
+      "count": 2
+    },
+    {
+      "name": "Embedding",
+      "count": 2
     },
     {
       "name": "Meta",
@@ -115,20 +115,16 @@
     {
       "name": "Transformer",
       "count": 1
-    },
-    {
-      "name": "Qwen",
-      "count": 1
     }
   ],
   "categories": [
     {
       "name": "学术研究",
-      "count": 173
+      "count": 145
     },
     {
       "name": "开源项目",
-      "count": 50
+      "count": 51
     },
     {
       "name": "模型发布",
@@ -158,53 +154,17 @@
     },
     {
       "date": "12-29",
-      "count": 37
+      "count": 36
     },
     {
       "date": "12-30",
-      "count": 39
+      "count": 43
     }
   ],
   "top10": [
     {
       "id": "5b5da3d72e6c",
       "title": "0x0funky /agent-sprite-forge",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "c1274a372826",
-      "title": "BitterSecurity /Decepticon",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "2a4f190b580c",
-      "title": "Thysrael /Horizon",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "22c7fc098d61",
-      "title": "thisnick /agent-wechat",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "3e548f05b945",
-      "title": "shinyobjectz /raea",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "d7078bd14038",
-      "title": "infiniflow /ragflow",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "81fb0b6406ba",
-      "title": "Panniantong /Agent-Reach",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -221,10 +181,46 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "20accc6a796f",
-      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "id": "c1274a372826",
+      "title": "BitterSecurity /Decepticon",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "d7078bd14038",
+      "title": "infiniflow /ragflow",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "22c7fc098d61",
+      "title": "thisnick /agent-wechat",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "7344796a1c66",
+      "title": "coreyhaines31 /marketingskills",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "0882c05ca703",
+      "title": "opendatalab /MinerU",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "bfc3e0889dd7",
+      "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "768ae9b3b5ec",
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "score": 5,
+      "source": "MarkTechPost"
     }
   ]
 }
