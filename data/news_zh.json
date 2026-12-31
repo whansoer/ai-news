@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:58:19Z",
+  "updated": "2026-12-31T05:28:36Z",
   "total": 20,
   "items": [
     {
@@ -118,54 +118,11 @@
       }
     },
     {
-      "id": "8db42e1c50b7",
-      "title_zh": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-      "summary_zh": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.\nThe post Google Cloud Open-Sources SpannerCG, a Code...",
-      "tags_zh": [
-        "Google",
-        "Agent"
-      ],
-      "oneliner": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instea",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "bfc3e0889dd7",
-      "title_zh": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
-      "summary_zh": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails.\nThe post What Is...",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives th",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "768ae9b3b5ec",
-      "title_zh": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
-      "summary_zh": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available.\nThe post...",
-      "tags_zh": [
-        "Qwen"
-      ],
-      "oneliner": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores ",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "2a4f190b580c",
-      "title_zh": "Thysrael /Horizon",
-      "summary_zh": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "id": "5500238fdfeb",
+      "title_zh": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "summary_zh": "arXiv:2612.45468v1 Announce Type: new \nAbstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation...",
       "tags_zh": [],
-      "oneliner": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "oneliner": "arXiv:2612.45468v1 Announce Type: new \nAbstract: Elicitation procedures in multi-criteria decision a",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -173,13 +130,14 @@
       }
     },
     {
-      "id": "3e548f05b945",
-      "title_zh": "shinyobjectz /raea",
-      "summary_zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "id": "c3f922982377",
+      "title_zh": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "summary_zh": "arXiv:2612.45484v1 Announce Type: new \nAbstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native...",
       "tags_zh": [
-        "GPU"
+        "LLM",
+        "Agent"
       ],
-      "oneliner": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScri",
+      "oneliner": "arXiv:2612.45484v1 Announce Type: new \nAbstract: With the rapid increase in sub-agents (tools, or sk",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -187,14 +145,67 @@
       }
     },
     {
-      "id": "81fb0b6406ba",
-      "title_zh": "Panniantong /Agent-Reach",
-      "summary_zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "id": "fb7035eae822",
+      "title_zh": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "summary_zh": "arXiv:2612.45506v1 Announce Type: new \nAbstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from...",
+      "tags_zh": [
+        "LLM",
+        "Agent"
+      ],
+      "oneliner": "arXiv:2612.45506v1 Announce Type: new \nAbstract: Reliable LLM judges are potential building blocks f",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "6930e539e8b1",
+      "title_zh": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "summary_zh": "arXiv:2612.45519v1 Announce Type: new \nAbstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to...",
+      "tags_zh": [
+        "Diffusion"
+      ],
+      "oneliner": "arXiv:2612.45519v1 Announce Type: new \nAbstract: Pocket-conditioned diffusion models such as DiffSBD",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "def5d0741a0b",
+      "title_zh": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "summary_zh": "arXiv:2612.45553v1 Announce Type: new \nAbstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.45553v1 Announce Type: new \nAbstract: In commercial buildings, the preventive maintenance",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "dc34479802b1",
+      "title_zh": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "summary_zh": "arXiv:2612.45556v1 Announce Type: new \nAbstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.45556v1 Announce Type: new \nAbstract: This paper presents ORPilot 0.2, which extends ORPi",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "4d7eb5a83361",
+      "title_zh": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "summary_zh": "arXiv:2612.45560v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may...",
       "tags_zh": [
         "Agent",
-        "API"
+        "Prompt"
       ],
-      "oneliner": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, ",
+      "oneliner": "arXiv:2612.45560v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown success in ",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -202,13 +213,25 @@
       }
     },
     {
-      "id": "20accc6a796f",
-      "title_zh": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
-      "summary_zh": "arXiv:2612.45520v1 Announce Type: new \nAbstract: What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution...",
+      "id": "c5e1095b892a",
+      "title_zh": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "summary_zh": "arXiv:2612.45601v1 Announce Type: new \nAbstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.45601v1 Announce Type: new \nAbstract: Multi-tenant serving of large language models (LLMs",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "d7fefe571656",
+      "title_zh": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "summary_zh": "arXiv:2612.45611v1 Announce Type: new \nAbstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while...",
       "tags_zh": [
         "LLM"
       ],
-      "oneliner": "arXiv:2612.45520v1 Announce Type: new \nAbstract: What can a teacher still improve when the student a",
+      "oneliner": "arXiv:2612.45611v1 Announce Type: new \nAbstract: Cloud platforms have become the primary infrastruct",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -216,11 +239,11 @@
       }
     },
     {
-      "id": "45f8a850cea5",
-      "title_zh": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
-      "summary_zh": "arXiv:2612.45557v1 Announce Type: new \nAbstract: Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and...",
+      "id": "1b5a860f6063",
+      "title_zh": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "summary_zh": "arXiv:2612.45685v1 Announce Type: new \nAbstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations...",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.45557v1 Announce Type: new \nAbstract: Can steering with a single token change a language ",
+      "oneliner": "arXiv:2612.45685v1 Announce Type: new \nAbstract: A random screening rule decides whether a training ",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -228,11 +251,13 @@
       }
     },
     {
-      "id": "44ad0c3d57eb",
-      "title_zh": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
-      "summary_zh": "arXiv:2612.45573v1 Announce Type: new \nAbstract: KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation,...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.45573v1 Announce Type: new \nAbstract: KV-cache memory is a major bottleneck for long-cont",
+      "id": "c98e13d7fac5",
+      "title_zh": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "summary_zh": "arXiv:2612.45692v1 Announce Type: new \nAbstract: Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they...",
+      "tags_zh": [
+        "Agent"
+      ],
+      "oneliner": "arXiv:2612.45692v1 Announce Type: new \nAbstract: Tool-using language agents can automate business pr",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -240,35 +265,11 @@
       }
     },
     {
-      "id": "0c7ec74e4518",
-      "title_zh": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
-      "summary_zh": "arXiv:2612.45603v1 Announce Type: new \nAbstract: When people navigate together, they acquire knowledge from the environment and communicate through language to build a shared mental model of it. How they do so when neither knows where the other...",
+      "id": "1ae6c0e30e75",
+      "title_zh": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "summary_zh": "arXiv:2612.45710v1 Announce Type: new \nAbstract: The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational,...",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.45603v1 Announce Type: new \nAbstract: When people navigate together, they acquire knowled",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "2dce350a337a",
-      "title_zh": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
-      "summary_zh": "arXiv:2612.45621v1 Announce Type: new \nAbstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.45621v1 Announce Type: new \nAbstract: When an AI answer engine composes an answer from se",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "f5ecd2c360b3",
-      "title_zh": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges",
-      "summary_zh": "arXiv:2612.45628v1 Announce Type: new \nAbstract: Language models are increasingly used as judges of whether a text carries new information, or originality. We report ten preregistered experiments on such LLM-as-a-judge novelty scores, built on a...",
-      "tags_zh": [],
-      "oneliner": "arXiv:2612.45628v1 Announce Type: new \nAbstract: Language models are increasingly used as judges of ",
+      "oneliner": "arXiv:2612.45710v1 Announce Type: new \nAbstract: The rapid advancement of artificial intelligence (A",
       "key_facts": [],
       "notable_quote": {
         "text": "",
