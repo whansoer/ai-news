@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T16:12:25Z",
-  "total": 170,
-  "new_count": 89,
+  "updated": "2026-12-31T21:48:29Z",
+  "total": 172,
+  "new_count": 53,
   "items": [
     {
       "id": "5b5da3d72e6c",
@@ -10,7 +10,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "Agent"
       ],
@@ -37,7 +37,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "Agent"
       ],
@@ -64,7 +64,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "API"
       ],
@@ -91,7 +91,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "LLM",
         "Agent"
@@ -120,7 +120,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [],
       "score": 5,
       "relations": [],
@@ -143,7 +143,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "Agent"
       ],
@@ -170,7 +170,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "GPU"
       ],
@@ -197,7 +197,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "Agent"
       ],
@@ -224,7 +224,7 @@
       "source": "GitHub Trending",
       "category": "oss",
       "summary": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "published": "2026-12-31T16:10:18Z",
+      "published": "2026-12-31T21:46:25Z",
       "tags": [
         "Agent",
         "RAG"
@@ -245,6 +245,29 @@
         "RAG"
       ],
       "oneliner": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of"
+    },
+    {
+      "id": "6fede921355b",
+      "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "source": "MarkTechPost",
+      "category": "research",
+      "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU&#8217;s...",
+      "published": "2026-12-31T17:58:14Z",
+      "tags": [],
+      "score": 5,
+      "relations": [],
+      "difficulty": "intermediate",
+      "narrative_angles": [],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
+      },
+      "title_zh": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "summary_zh": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU&#8217;s...",
+      "tags_zh": [],
+      "oneliner": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM "
     },
     {
       "id": "ff81cf38061d",
@@ -538,12 +561,10 @@
         "corroborating_ids": [],
         "score": 7
       },
-      "title_zh": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-      "summary_zh": "arXiv:2612.45519v1 Announce Type: new \nAbstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to...",
-      "tags_zh": [
-        "Diffusion"
-      ],
-      "oneliner": "arXiv:2612.45519v1 Announce Type: new \nAbstract: Pocket-conditioned diffusion models such as DiffSBD"
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
     },
     {
       "id": "def5d0741a0b",
@@ -1998,6 +2019,27 @@
         "level": "single-source",
         "corroborating_ids": [],
         "score": 6
+      },
+      "title_zh": "",
+      "summary_zh": "",
+      "tags_zh": [],
+      "oneliner": ""
+    },
+    {
+      "id": "51f128507924",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "oss",
+      "summary": "",
+      "published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Agent"
+      ],
+      "verification": {
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 7
       },
       "title_zh": "",
       "summary_zh": "",
@@ -4018,11 +4060,9 @@
       "difficulty": "intermediate",
       "narrative_angles": [],
       "verification": {
-        "level": "multi-source",
-        "corroborating_ids": [
-          "c05e0b0514e1"
-        ],
-        "score": 5
+        "level": "single-source",
+        "corroborating_ids": [],
+        "score": 9
       },
       "title_zh": "",
       "summary_zh": "",
