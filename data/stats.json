@@ -1,22 +1,22 @@
 {
-  "updated": "2027-01-01T05:49:13Z",
-  "total": 253,
+  "updated": "2027-01-01T16:32:06Z",
+  "total": 222,
   "sources": [
     {
       "name": "ArXiv (cs.CL)",
-      "count": 75
+      "count": 60
     },
     {
       "name": "ArXiv (cs.AI)",
-      "count": 75
+      "count": 60
     },
     {
       "name": "GitHub Trending",
-      "count": 31
+      "count": 28
     },
     {
       "name": "MarkTechPost",
-      "count": 17
+      "count": 19
     },
     {
       "name": "Hugging Face",
@@ -38,30 +38,30 @@
   "tags": [
     {
       "name": "Agent",
-      "count": 61
+      "count": 54
     },
     {
       "name": "LLM",
-      "count": 30
-    },
-    {
-      "name": "Benchmark",
-      "count": 10
+      "count": 28
     },
     {
       "name": "Prompt",
-      "count": 8
+      "count": 7
+    },
+    {
+      "name": "Benchmark",
+      "count": 7
     },
     {
       "name": "GPT",
-      "count": 8
-    },
-    {
-      "name": "Google",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Embedding",
+      "count": 5
+    },
+    {
+      "name": "Google",
       "count": 5
     },
     {
@@ -69,23 +69,15 @@
       "count": 5
     },
     {
-      "name": "RAG",
-      "count": 4
-    },
-    {
-      "name": "Claude",
-      "count": 4
-    },
-    {
       "name": "DeepSeek",
       "count": 4
     },
     {
-      "name": "API",
+      "name": "GPU",
       "count": 3
     },
     {
-      "name": "GPU",
+      "name": "RAG",
       "count": 3
     },
     {
@@ -101,8 +93,16 @@
       "count": 3
     },
     {
+      "name": "Claude",
+      "count": 3
+    },
+    {
       "name": "Gemini",
       "count": 3
+    },
+    {
+      "name": "API",
+      "count": 2
     },
     {
       "name": "Transformer",
@@ -116,11 +116,11 @@
   "categories": [
     {
       "name": "学术研究",
-      "count": 177
+      "count": 149
     },
     {
       "name": "开源项目",
-      "count": 46
+      "count": 43
     },
     {
       "name": "模型发布",
@@ -129,8 +129,8 @@
   ],
   "dailyTrend": [
     {
-      "date": "12-25",
-      "count": 35
+      "date": "12-23",
+      "count": 2
     },
     {
       "date": "12-26",
@@ -159,32 +159,8 @@
   ],
   "top10": [
     {
-      "id": "5b5da3d72e6c",
-      "title": "0x0funky /agent-sprite-forge",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
       "id": "1ae169fb23a9",
       "title": "mattpocock /skills",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "8578f89662f6",
-      "title": "KeygraphHQ /shannon",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "0882c05ca703",
-      "title": "opendatalab /MinerU",
-      "score": 5,
-      "source": "GitHub Trending"
-    },
-    {
-      "id": "32d41bca1d59",
-      "title": "soxoj /maigret",
       "score": 5,
       "source": "GitHub Trending"
     },
@@ -195,28 +171,52 @@
       "source": "GitHub Trending"
     },
     {
-      "id": "3e548f05b945",
-      "title": "shinyobjectz /raea",
+      "id": "cc6198cb8b49",
+      "title": "t8y2 /motty",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "6a3218732e1f",
-      "title": "hatchet-dev /hatchet",
+      "id": "018703fab583",
+      "title": "AlexsJones /llmfit",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "8715d70f7c6f",
-      "title": "bytedance /deer-flow",
+      "id": "8578f89662f6",
+      "title": "KeygraphHQ /shannon",
       "score": 5,
       "source": "GitHub Trending"
     },
     {
-      "id": "15de5e3b2d71",
-      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "id": "32d41bca1d59",
+      "title": "soxoj /maigret",
       "score": 5,
-      "source": "ArXiv (cs.CL)"
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "416ef4c2f66f",
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "402b62bfa63d",
+      "title": "What Is a Distillation Attack? How It Works and Defenses",
+      "score": 5,
+      "source": "MarkTechPost"
+    },
+    {
+      "id": "5b5da3d72e6c",
+      "title": "0x0funky /agent-sprite-forge",
+      "score": 5,
+      "source": "GitHub Trending"
+    },
+    {
+      "id": "0882c05ca703",
+      "title": "opendatalab /MinerU",
+      "score": 5,
+      "source": "GitHub Trending"
     }
   ]
 }
