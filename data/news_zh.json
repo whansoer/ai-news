@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:48:29Z",
+  "updated": "2027-01-01T05:49:22Z",
   "total": 20,
   "items": [
     {
@@ -129,11 +129,41 @@
       }
     },
     {
-      "id": "6fede921355b",
-      "title_zh": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
-      "summary_zh": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU&#8217;s...",
+      "id": "15de5e3b2d71",
+      "title_zh": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "summary_zh": "arXiv:2612.49225v1 Announce Type: new \nAbstract: We test whether asking language models to structure their explanations improves the probabilities they report for binary events. We hold news evidence fixed across prompts on 1,580 resolved...",
+      "tags_zh": [
+        "Meta",
+        "Prompt"
+      ],
+      "oneliner": "arXiv:2612.49225v1 Announce Type: new \nAbstract: We test whether asking language models to structure",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "45d40759ba30",
+      "title_zh": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+      "summary_zh": "arXiv:2612.49230v1 Announce Type: new \nAbstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised...",
+      "tags_zh": [
+        "Prompt",
+        "Embedding"
+      ],
+      "oneliner": "arXiv:2612.49230v1 Announce Type: new \nAbstract: Reducing the number of input tokens a large languag",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "1b3c07881830",
+      "title_zh": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
+      "summary_zh": "arXiv:2612.49266v1 Announce Type: new \nAbstract: Mechanistic investigations of language models require coordination across task construction, circuit discovery, causal validation and representation analysis. Existing tools typically address these...",
       "tags_zh": [],
-      "oneliner": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM ",
+      "oneliner": "arXiv:2612.49266v1 Announce Type: new \nAbstract: Mechanistic investigations of language models requi",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -141,11 +171,11 @@
       }
     },
     {
-      "id": "ff81cf38061d",
-      "title_zh": "AI in 2027: What to Expect, and How We Got Here From 2020",
-      "summary_zh": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which 2027...",
+      "id": "8b24e87065c4",
+      "title_zh": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+      "summary_zh": "arXiv:2612.49345v1 Announce Type: new \nAbstract: Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single...",
       "tags_zh": [],
-      "oneliner": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checkin",
+      "oneliner": "arXiv:2612.49345v1 Announce Type: new \nAbstract: Post-training for large language models (LLMs) usua",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -153,97 +183,11 @@
       }
     },
     {
-      "id": "8799db628898",
-      "title_zh": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
-      "summary_zh": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control.\nThe post...",
-      "tags_zh": [
-        "Qwen"
-      ],
-      "oneliner": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "be8acfaf1118",
-      "title_zh": "pbakaus /impeccable",
-      "summary_zh": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and ",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "c1274a372826",
-      "title_zh": "BitterSecurity /Decepticon",
-      "summary_zh": "Autonomous Hacking Agent for Red Team",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "Autonomous Hacking Agent for Red Team",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "d7078bd14038",
-      "title_zh": "infiniflow /ragflow",
-      "summary_zh": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "tags_zh": [
-        "Agent",
-        "RAG"
-      ],
-      "oneliner": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into co",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "22c7fc098d61",
-      "title_zh": "thisnick /agent-wechat",
-      "summary_zh": "Paused. Updates: thisnick.me/updates",
-      "tags_zh": [
-        "Agent"
-      ],
-      "oneliner": "Paused. Updates: thisnick.me/updates",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "7344796a1c66",
-      "title_zh": "coreyhaines31 /marketingskills",
-      "summary_zh": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "tags_zh": [
-        "Claude",
-        "Agent"
-      ],
-      "oneliner": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth enginee",
-      "key_facts": [],
-      "notable_quote": {
-        "text": "",
-        "zh": ""
-      }
-    },
-    {
-      "id": "5500238fdfeb",
-      "title_zh": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "summary_zh": "arXiv:2612.45468v1 Announce Type: new \nAbstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation...",
+      "id": "32bae5a2d7e0",
+      "title_zh": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "summary_zh": "arXiv:2612.49349v1 Announce Type: new \nAbstract: Which parts of reasoning in large language models (LLMs) depend on the question they are asked? This process involves both drawing inferences from a text and turning them into an answer. Using...",
       "tags_zh": [],
-      "oneliner": "arXiv:2612.45468v1 Announce Type: new \nAbstract: Elicitation procedures in multi-criteria decision a",
+      "oneliner": "arXiv:2612.49349v1 Announce Type: new \nAbstract: Which parts of reasoning in large language models (",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -251,14 +195,11 @@
       }
     },
     {
-      "id": "c3f922982377",
-      "title_zh": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "summary_zh": "arXiv:2612.45484v1 Announce Type: new \nAbstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native...",
-      "tags_zh": [
-        "LLM",
-        "Agent"
-      ],
-      "oneliner": "arXiv:2612.45484v1 Announce Type: new \nAbstract: With the rapid increase in sub-agents (tools, or sk",
+      "id": "bbb81c488d91",
+      "title_zh": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "summary_zh": "arXiv:2612.49352v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.49352v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards (RLV",
       "key_facts": [],
       "notable_quote": {
         "text": "",
@@ -266,14 +207,59 @@
       }
     },
     {
-      "id": "fb7035eae822",
-      "title_zh": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-      "summary_zh": "arXiv:2612.45506v1 Announce Type: new \nAbstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from...",
-      "tags_zh": [
-        "LLM",
-        "Agent"
-      ],
-      "oneliner": "arXiv:2612.45506v1 Announce Type: new \nAbstract: Reliable LLM judges are potential building blocks f",
+      "id": "40665b666bd3",
+      "title_zh": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+      "summary_zh": "arXiv:2612.49387v1 Announce Type: new \nAbstract: We measure how often a clinical language model changes its answer when a demographic detail with no diagnostic value is added to a question. MedBias-CF is a set of paired exam questions in English...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.49387v1 Announce Type: new \nAbstract: We measure how often a clinical language model chan",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "c545456cb321",
+      "title_zh": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+      "summary_zh": "arXiv:2612.49388v1 Announce Type: new \nAbstract: Distant languages often put two meanings under one word (colexification), such as moon/month, even when grammars differ. We ask whether 11 decoders of 5 model families build similar maps of 60...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.49388v1 Announce Type: new \nAbstract: Distant languages often put two meanings under one ",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "f6632a61cf28",
+      "title_zh": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research",
+      "summary_zh": "arXiv:2612.49400v1 Announce Type: new \nAbstract: One of the tasks of foresight is to notice early signs of change, and in science these often appear as rare concepts mentioned in only a few papers. Text mining can search far more papers than a...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.49400v1 Announce Type: new \nAbstract: One of the tasks of foresight is to notice early si",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "3b3f57d8d8a6",
+      "title_zh": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "summary_zh": "arXiv:2612.49429v1 Announce Type: new \nAbstract: We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26....",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.49429v1 Announce Type: new \nAbstract: We present a set of 2,150.7 hours of Serbian parlia",
+      "key_facts": [],
+      "notable_quote": {
+        "text": "",
+        "zh": ""
+      }
+    },
+    {
+      "id": "2df3a98d3703",
+      "title_zh": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+      "summary_zh": "arXiv:2612.49453v1 Announce Type: new \nAbstract: Recent work has explored pruning merges from BPE subword tokenisers using corpus data as a signal for which merges to prune. We argue that because a BPE tokeniser contains a rich data structure on...",
+      "tags_zh": [],
+      "oneliner": "arXiv:2612.49453v1 Announce Type: new \nAbstract: Recent work has explored pruning merges from BPE su",
       "key_facts": [],
       "notable_quote": {
         "text": "",
